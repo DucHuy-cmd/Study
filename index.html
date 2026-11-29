@@ -1391,8 +1391,8 @@
 
 
   <!-- ================= JAVASCRIPT LOGIC ================= -->
-  <script src="toeic_course_data.js?v=30"></script>
-  <script src="toeic_grammar_data.js?v=30"></script>
+  <script src="toeic_course_data.js?v=31"></script>
+  <script src="toeic_grammar_data.js?v=31"></script>
   <script>
     /* =========================================================================
        1. DATASETS TOEIC (MỤC TIÊU 450+, 600+, COLLOCATIONS PART 5)
@@ -4405,9 +4405,12 @@ let currentSynonymItem = null;
         if (loaded.length === 0 && typeof TOEIC_GRAMMAR_DATA !== 'undefined' && TOEIC_GRAMMAR_DATA.practiceQuestions) {
           loaded = [...TOEIC_GRAMMAR_DATA.practiceQuestions];
         } else if (typeof TOEIC_GRAMMAR_DATA !== 'undefined' && TOEIC_GRAMMAR_DATA.practiceQuestions) {
-          // Merge any newly introduced default questions
+          // Merge or update default questions
           TOEIC_GRAMMAR_DATA.practiceQuestions.forEach(dq => {
-            if (!loaded.some(lq => (lq.id && lq.id === dq.id) || lq.question === dq.question)) {
+            const existingIdx = loaded.findIndex(lq => lq.id && lq.id === dq.id);
+            if (existingIdx !== -1) {
+              loaded[existingIdx] = dq;
+            } else if (!loaded.some(lq => lq.question === dq.question)) {
               loaded.push(dq);
             }
           });

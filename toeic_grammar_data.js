@@ -838,102 +838,205 @@ var TOEIC_GRAMMAR_DATA = {
       category: "dai_tu",
       categoryLabel: "📙 Đại từ & Bất định",
       icon: "🧩",
-      title: "3. Toàn Bộ Đại Từ Bất Định (Indefinite Pronouns) & 3 Quy Tắc Vàng Part 5",
-      badge: "Đại từ bất định",
+      title: "3. Đại Từ Bất Định (Indefinite Pronouns) - Bảng Phân Loại & Chia Động Từ",
+      badge: "Giáo trình AGENA TOEIC",
       contentHtml: `
         <div class="space-y-4 text-xs sm:text-sm text-slate-700 leading-relaxed">
-          <!-- Bảng 4 họ đại từ bất định -->
-          <div class="p-3.5 bg-white rounded-2xl border border-slate-200 space-y-2">
-            <h5 class="font-extrabold text-slate-900 flex items-center gap-1.5">
-              <span>📋</span> <span>1. 4 Họ Đại Từ Bất Định Thông Dụng:</span>
-            </h5>
-            <div class="overflow-x-auto">
-              <table class="w-full text-xs text-left bg-slate-50 rounded-xl overflow-hidden border border-slate-200">
-                <thead class="bg-slate-200/80 text-slate-800 font-bold">
+          <!-- ĐỊNH NGHĨA CHUẨN GIÁO TRÌNH -->
+          <div class="p-3.5 bg-blue-50/80 rounded-2xl border border-blue-200 space-y-1">
+            <div class="flex items-center gap-2">
+              <span class="text-base">📘</span>
+              <h5 class="font-extrabold text-blue-950 text-xs sm:text-sm">b. Đại từ bất định (Indefinite Pronouns)</h5>
+            </div>
+            <p class="text-xs text-blue-900 font-medium">
+              ■ <strong>Định nghĩa:</strong> Đây là những đại từ thay thế cho các đối tượng <strong>chưa xác định cụ thể</strong>.
+            </p>
+          </div>
+
+          <!-- BẢNG ĐẠI TỪ BẤT ĐỊNH CỐT LÕI (THEO SÁCH AGENA TOEIC) -->
+          <div class="p-4 bg-white rounded-3xl border-2 border-indigo-200 shadow-xs space-y-3">
+            <div class="flex items-center justify-between pb-1 border-b border-slate-100">
+              <h5 class="font-black text-xs sm:text-sm text-indigo-950 flex items-center gap-1.5">
+                <span>📋</span> <span>Bảng Phân Loại Đại Từ Bất Định & Cách Chia Động Từ</span>
+              </h5>
+              <span class="px-2 py-0.5 bg-indigo-50 text-indigo-700 font-bold text-[10px] rounded-lg border border-indigo-200">Chuẩn bài giảng</span>
+            </div>
+
+            <div class="overflow-x-auto rounded-2xl border border-slate-200 shadow-2xs">
+              <table class="w-full text-xs text-left border-collapse bg-white">
+                <thead class="bg-slate-100 text-slate-800 font-bold border-b border-slate-200">
                   <tr>
-                    <th class="p-2">Họ</th>
-                    <th class="p-2">Chỉ người (-one / -body)</th>
-                    <th class="p-2">Chỉ vật (-thing)</th>
-                    <th class="p-2">Lưu ý sử dụng</th>
+                    <th class="p-3 w-1/3 min-w-[150px] text-slate-900">Phân loại & Dạng động từ</th>
+                    <th class="p-3 text-slate-900">Các đại từ bất định</th>
                   </tr>
                 </thead>
-                <tbody class="divide-y divide-slate-200 bg-white">
-                  <tr>
-                    <td class="p-2 font-bold font-mono text-blue-700">Some-</td>
-                    <td class="p-2">someone, somebody (ai đó)</td>
-                    <td class="p-2">something (cái gì đó)</td>
-                    <td class="p-2 text-slate-600">Câu khẳng định hoặc câu mời/đề nghị lịch sự</td>
+                <tbody class="divide-y divide-slate-100">
+                  <!-- Hàng 1: Số ít -->
+                  <tr class="hover:bg-amber-50/30 transition-colors">
+                    <td class="p-3 align-middle bg-slate-50/60">
+                      <div class="font-extrabold text-amber-900 flex items-center gap-1.5">
+                        <span class="w-2 h-2 rounded-full bg-amber-500"></span>
+                        <span>Số ít (N<sub>đ</sub>)</span>
+                      </div>
+                      <div class="text-[11px] font-bold text-amber-700 mt-0.5">
+                        ➔ Đi với động từ <code>V<sub>s</sub></code> (số ít)
+                      </div>
+                    </td>
+                    <td class="p-3 align-middle">
+                      <div class="flex flex-wrap items-center gap-2">
+                        <span class="px-2.5 py-1 rounded-xl bg-amber-50 text-amber-950 border border-amber-200 font-mono font-bold">one</span>
+                        <span class="px-2.5 py-1 rounded-xl bg-amber-50 text-amber-950 border border-amber-200 font-mono font-bold flex items-center gap-1">
+                          <span>each</span> <span class="text-[10px] font-sans font-medium text-amber-700">(mỗi)</span>
+                        </span>
+                        <span class="px-2.5 py-1 rounded-xl bg-amber-50 text-amber-950 border border-amber-200 font-mono font-bold flex items-center gap-1">
+                          <span>either</span> <span class="text-[10px] font-sans font-medium text-amber-700">(cái này)</span>
+                        </span>
+                        <span class="px-2.5 py-1 rounded-xl bg-amber-50 text-amber-950 border border-amber-200 font-mono font-bold flex items-center gap-1">
+                          <span>another</span> <span class="text-[10px] font-sans font-medium text-amber-700">(khác)</span>
+                        </span>
+                      </div>
+                    </td>
                   </tr>
-                  <tr>
-                    <td class="p-2 font-bold font-mono text-indigo-700">Any-</td>
-                    <td class="p-2">anyone, anybody (bất kỳ ai)</td>
-                    <td class="p-2">anything (bất kỳ thứ gì)</td>
-                    <td class="p-2 text-slate-600">Câu phủ định, nghi vấn, hoặc mang nghĩa "bất kỳ"</td>
+
+                  <!-- Hàng 2: Số nhiều -->
+                  <tr class="hover:bg-blue-50/30 transition-colors">
+                    <td class="p-3 align-middle bg-slate-50/60">
+                      <div class="font-extrabold text-blue-900 flex items-center gap-1.5">
+                        <span class="w-2 h-2 rounded-full bg-blue-500"></span>
+                        <span>Số nhiều (N<sub>s</sub>)</span>
+                      </div>
+                      <div class="text-[11px] font-bold text-blue-700 mt-0.5">
+                        ➔ Đi với động từ nguyên mẫu <code>V<sub>o</sub></code>
+                      </div>
+                    </td>
+                    <td class="p-3 align-middle">
+                      <div class="flex flex-wrap items-center gap-2">
+                        <span class="px-2.5 py-1 rounded-xl bg-blue-50 text-blue-950 border border-blue-200 font-mono font-bold">a few</span>
+                        <span class="px-2.5 py-1 rounded-xl bg-blue-50 text-blue-950 border border-blue-200 font-mono font-bold">both</span>
+                        <span class="px-2.5 py-1 rounded-xl bg-blue-50 text-blue-950 border border-blue-200 font-mono font-bold">several</span>
+                        <span class="px-2.5 py-1 rounded-xl bg-blue-50 text-blue-950 border border-blue-200 font-mono font-bold">many</span>
+                      </div>
+                    </td>
                   </tr>
-                  <tr>
-                    <td class="p-2 font-bold font-mono text-emerald-700">Every-</td>
-                    <td class="p-2">everyone, everybody (mọi người)</td>
-                    <td class="p-2">everything (mọi thứ)</td>
-                    <td class="p-2 text-slate-600">Động từ theo sau LUÔN chia số ít</td>
+
+                  <!-- Hàng 3: Không đếm được -->
+                  <tr class="hover:bg-rose-50/30 transition-colors">
+                    <td class="p-3 align-middle bg-slate-50/60">
+                      <div class="font-extrabold text-rose-900 flex items-center gap-1.5">
+                        <span class="w-2 h-2 rounded-full bg-rose-500"></span>
+                        <span>Không đếm được (N<sub>kđđ</sub>)</span>
+                      </div>
+                      <div class="text-[11px] font-bold text-rose-700 mt-0.5">
+                        ➔ Đi với động từ <code>V<sub>s</sub></code> (số ít)
+                      </div>
+                    </td>
+                    <td class="p-3 align-middle">
+                      <div class="flex flex-wrap items-center gap-2">
+                        <span class="px-2.5 py-1 rounded-xl bg-rose-50 text-rose-950 border border-rose-200 font-mono font-bold">a little</span>
+                        <span class="px-2.5 py-1 rounded-xl bg-rose-50 text-rose-950 border border-rose-200 font-mono font-bold">much</span>
+                      </div>
+                    </td>
                   </tr>
-                  <tr>
-                    <td class="p-2 font-bold font-mono text-rose-700">No-</td>
-                    <td class="p-2">no one, nobody (không ai)</td>
-                    <td class="p-2">nothing (không có gì)</td>
-                    <td class="p-2 text-slate-600">Đã mang nghĩa phủ định, không dùng thêm 'not'</td>
+
+                  <!-- Hàng 4: Số nhiều hoặc Không đếm được -->
+                  <tr class="hover:bg-emerald-50/30 transition-colors">
+                    <td class="p-3 align-middle bg-slate-50/60">
+                      <div class="font-extrabold text-emerald-900 flex items-center gap-1.5">
+                        <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                        <span>Số nhiều HOẶC Không đếm được</span>
+                      </div>
+                      <div class="text-[11px] font-bold text-emerald-700 mt-0.5">
+                        ➔ Chia V theo danh từ đi cùng
+                      </div>
+                    </td>
+                    <td class="p-3 align-middle">
+                      <div class="flex flex-wrap items-center gap-2">
+                        <span class="px-2.5 py-1 rounded-xl bg-emerald-50 text-emerald-950 border border-emerald-200 font-mono font-bold">all</span>
+                        <span class="px-2.5 py-1 rounded-xl bg-emerald-50 text-emerald-950 border border-emerald-200 font-mono font-bold">most</span>
+                        <span class="px-2.5 py-1 rounded-xl bg-emerald-50 text-emerald-950 border border-emerald-200 font-mono font-bold">none</span>
+                        <span class="px-2.5 py-1 rounded-xl bg-emerald-50 text-emerald-950 border border-emerald-200 font-mono font-bold">half</span>
+                        <span class="px-2.5 py-1 rounded-xl bg-emerald-50 text-emerald-950 border border-emerald-200 font-mono font-bold">some</span>
+                        <span class="px-2.5 py-1 rounded-xl bg-emerald-50 text-emerald-950 border border-emerald-200 font-mono font-bold">any</span>
+                      </div>
+                    </td>
                   </tr>
                 </tbody>
               </table>
             </div>
+
+            <!-- GHI CHÚ VIẾT TAY CỦA GIÁO VIÊN -->
+            <div class="p-3 bg-indigo-50/80 rounded-2xl border border-indigo-200 flex items-start gap-2.5">
+              <span class="text-base flex-shrink-0">✍️</span>
+              <div class="text-xs text-indigo-950 space-y-0.5">
+                <div class="font-bold">Ghi chú viết tay quan trọng:</div>
+                <p class="font-mono font-extrabold text-indigo-900 text-xs sm:text-sm">
+                  ĐTBD: anyone, everyone, everything, someone + V<sub>s/es</sub>
+                </p>
+                <p class="text-[11px] text-slate-600">
+                  (Tất cả các đại từ bất định tận cùng bằng <em>-one, -body, -thing</em> luôn chia động từ ở dạng <strong>số ít V<sub>s/es</sub></strong>).
+                </p>
+              </div>
+            </div>
           </div>
 
-          <!-- Phân biệt another / other / others -->
-          <div class="p-3.5 bg-blue-50/70 rounded-2xl border border-blue-200 space-y-2">
-            <h5 class="font-extrabold text-blue-900 flex items-center gap-1.5">
-              <span>⚖️</span> <span>2. Phân biệt Another, Other, Others, The Other, The Others:</span>
+          <!-- CỤM ĐẠI TỪ CHỈ ĐỊNH ĐẶC BIỆT (EXAMPLE 01 TỪ BÀI GIẢNG) -->
+          <div class="p-3.5 bg-amber-50/80 rounded-2xl border border-amber-200 space-y-2">
+            <h5 class="font-extrabold text-amber-950 text-xs sm:text-sm flex items-center gap-1.5">
+              <span>🎯</span> <span>Đại Từ Chỉ Định & Cụm Thi Cử Kinh Điển (Example 01):</span>
             </h5>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
-              <div class="p-2 bg-white rounded-xl border border-blue-100 space-y-0.5">
-                <code class="font-bold text-blue-700">another + N_số ít:</code>
-                <p>Một cái khác, một người khác (không xác định). <em>VD: another cup of coffee</em>.</p>
+              <div class="p-2.5 bg-white rounded-xl border border-amber-200 space-y-0.5">
+                <div class="font-bold text-amber-900 font-mono">This (~ cái)</div>
+                <p class="text-slate-600 italic">"This is the last announcement for Train 101 to Da Nang."</p>
               </div>
-              <div class="p-2 bg-white rounded-xl border border-blue-100 space-y-0.5">
-                <code class="font-bold text-blue-700">other + N_số nhiều / không đếm được:</code>
-                <p>Những cái khác, những người khác. <em>VD: other employees, other information</em>.</p>
+              <div class="p-2.5 bg-white rounded-xl border border-amber-200 space-y-0.5">
+                <div class="font-bold text-amber-900 font-mono">Those (~ những cái)</div>
+                <p class="text-slate-600 italic">"Those with red tags are on sale."</p>
               </div>
-              <div class="p-2 bg-white rounded-xl border border-blue-100 space-y-0.5">
-                <code class="font-bold text-purple-700">others (có -s, đứng độc lập):</code>
-                <p>Nhiều người/vật khác (không có N theo sau). <em>VD: Some agree, others disagree</em>.</p>
+            </div>
+            <div class="p-2.5 bg-indigo-900 text-white rounded-xl border border-indigo-800 space-y-1">
+              <div class="font-mono font-black text-amber-300 text-xs sm:text-sm flex items-center gap-1">
+                <span>⭐ BẪY PART 5:</span> <span>Those who (= People who) + V<sub>o</sub></span>
               </div>
-              <div class="p-2 bg-white rounded-xl border border-blue-100 space-y-0.5">
-                <code class="font-bold text-emerald-700">the other / the others:</code>
-                <p><strong>the other:</strong> Cái/người còn lại duy nhất.<br><strong>the others:</strong> Những người/vật còn lại trong nhóm.</p>
-              </div>
+              <p class="text-xs text-indigo-100">
+                <em>"<strong>Those who</strong> use the parking area must obtain a permit."</em><br>
+                ➔ Dịch: <strong>Những người mà</strong> sử dụng khu vực đỗ xe phải xin giấy phép.
+              </p>
             </div>
           </div>
 
-          <!-- 3 QUY TẮC VÀNG PART 5 -->
-          <div class="p-4 bg-gradient-to-r from-purple-700 via-indigo-700 to-blue-700 rounded-3xl text-white shadow-md space-y-2.5">
-            <div class="flex items-center gap-2">
-              <span class="text-xl">🏆</span>
-              <h5 class="font-black text-sm sm:text-base text-white">3 "QUY TẮC VÀNG" VỀ ĐẠI TỪ BẤT ĐỊNH TRONG PART 5:</h5>
+          <!-- VÍ DỤ MINH HỌA & BÀI TẬP ÁP DỤNG TRONG SÁCH -->
+          <div class="p-3.5 bg-slate-50 rounded-2xl border border-slate-200 space-y-2 text-xs">
+            <h5 class="font-extrabold text-slate-900 flex items-center gap-1.5">
+              <span>📝</span> <span>Ví Dụ & Bài Tập Vận Dụng (Example 02 & Exercise 05):</span>
+            </h5>
+            
+            <div class="p-2.5 bg-white rounded-xl border border-slate-200 space-y-1">
+              <div class="font-bold text-slate-800">Example 02 (Bản chất đại từ bất định):</div>
+              <p class="text-slate-700 italic">"<strong>Most of the employees</strong> who have attended the seminar rate it highly."</p>
+              <p class="text-[11px] text-slate-600 bg-slate-50 p-1.5 rounded-lg border border-slate-100">
+                ➔ <em>Most of employees</em> (Hầu hết những nhân viên) trong câu trên chưa xác định cụ thể là những nhân viên nào.
+              </p>
             </div>
-            <div class="space-y-2 text-xs">
-              <div class="p-2.5 bg-white/10 rounded-2xl border border-white/20 backdrop-blur-xs">
-                <strong class="text-amber-300 block mb-0.5">1. Động từ theo sau LUÔN CHIA SỐ ÍT:</strong>
-                Tất cả đại từ tận cùng bằng <code>-one, -body, -thing, each, every</code> luôn đi với động từ số ít (is, was, has, V_s/es).<br>
-                <em>VD: Everyone <strong>is</strong> required to submit the report. Nothing <strong>was</strong> found.</em>
-              </div>
 
-              <div class="p-2.5 bg-white/10 rounded-2xl border border-white/20 backdrop-blur-xs">
-                <strong class="text-amber-300 block mb-0.5">2. Tính từ ĐỨNG SAU Đại từ bất định:</strong>
-                Khác với vị trí thông thường (Adj + N), tính từ bổ nghĩa cho đại từ bất định phải đứng ngay phía sau nó.<br>
-                <em>VD: something <strong>special</strong>, someone <strong>new</strong>, anything <strong>wrong</strong></em> (KHÔNG dùng special something).
-              </div>
+            <div class="p-2.5 bg-white rounded-xl border border-slate-200 space-y-2">
+              <div class="font-bold text-slate-800">Exercise 05: Chọn đáp án đúng (Đã phân tích từ vựng & cấu trúc):</div>
+              <div class="space-y-1.5">
+                <div class="p-2.5 bg-white rounded-lg border border-slate-200">
+                  <p class="font-semibold text-slate-800">1. <span class="underline font-bold text-blue-700">All</span> need to renew their subscription before it expires next month.</p>
+                  <p class="text-[11px] text-emerald-800 font-bold mt-0.5">
+                    ✓ Chọn (A) All vì sau chỗ trống là động từ nguyên mẫu <code>need (V<sub>o</sub>)</code> ➔ loại Anyone, Each, Everyone (chỉ đi với V<sub>s</sub>).<br>
+                    <span class="text-slate-500 font-normal">Từ vựng: subscription (sự đăng ký), expire (hết hạn).</span>
+                  </p>
+                </div>
 
-              <div class="p-2.5 bg-white/10 rounded-2xl border border-white/20 backdrop-blur-xs">
-                <strong class="text-amber-300 block mb-0.5">3. Tránh phủ định kép:</strong>
-                Khi câu đã có từ thuộc họ <code>No-</code> (nobody, nothing, no one, nowhere), tuyệt đối KHÔNG thêm trợ động từ phủ định (don't, doesn't, didn't).
+                <div class="p-2.5 bg-white rounded-lg border border-slate-200">
+                  <p class="font-semibold text-slate-800">2. <span class="underline font-bold text-blue-700">None</span> of the proposals met the client's expectations, so we need to revise them.</p>
+                  <p class="text-[11px] text-emerald-800 font-bold mt-0.5">
+                    ✓ Chọn (C) None vì <em>proposals</em> là danh từ số nhiều ➔ loại Much, Little (chỉ đi với danh từ không đếm được).<br>
+                    <span class="text-slate-500 font-normal">Từ vựng: meet client's expectations (đáp ứng kỳ vọng của khách hàng).</span>
+                  </p>
+                </div>
               </div>
             </div>
           </div>
@@ -1457,58 +1560,58 @@ var TOEIC_GRAMMAR_DATA = {
       question: "Động từ theo sau các đại từ bất định (everyone, someone, nothing...) được chia ở số ít hay số nhiều?",
       correctAnswer: "số ít",
       acceptableAnswers: [
-        "số ít", "so it", "singular", "dạng số ít", "dang so it"
+        "số ít", "so it", "singular", "dạng số ít", "dang so it", "V_s", "Vs"
       ],
       hint: "Ví dụ: Everyone is / was / has...",
-      explanation: "Tất cả đại từ bất định tận cùng bằng -one, -body, -thing luôn đi với ĐỘNG TỪ SỐ ÍT."
+      explanation: "Tất cả đại từ bất định tận cùng bằng -one, -body, -thing luôn đi với ĐỘNG TỪ SỐ ÍT (V_s/es)."
     },
     {
       id: "gq_44",
       category: "dai_tu",
-      topic: "Đại từ bất định",
-      question: "Trong cụm 'something special', tính từ 'special' đứng trước hay đứng sau đại từ bất định 'something'?",
-      correctAnswer: "đứng sau",
+      topic: "Đại từ chỉ định",
+      question: "Cụm 'Those who' trong đề thi TOEIC có ý nghĩa tương đương với cụm từ nào?",
+      correctAnswer: "People who",
       acceptableAnswers: [
-        "đứng sau", "dung sau", "sau", "ở phía sau"
+        "People who", "people who", "những người mà", "nhung nguoi ma"
       ],
-      hint: "something (đại từ bất định) + special (tính từ)",
-      explanation: "Quy tắc vàng: Tính từ bổ nghĩa cho Đại từ bất định thì ĐỨNG PHÍA SAU đại từ đó."
+      hint: "Những người mà: People ...",
+      explanation: "Those who (= People who): Những người mà... Đi với động từ nguyên mẫu V_o (Ví dụ: Those who use the parking area...)."
     },
     {
       id: "gq_45",
       category: "dai_tu",
-      topic: "Phân lượng",
-      question: "Từ 'another' đi kèm với danh từ đếm được số ít hay số nhiều?",
-      correctAnswer: "số ít",
+      topic: "Đại từ bất định",
+      question: "Các đại từ bất định số ít (one, each, either, another) đi với động từ chia ở dạng nào?",
+      correctAnswer: "V_s",
       acceptableAnswers: [
-        "số ít", "so it", "danh từ số ít", "danh tu so it", "N số ít"
+        "V_s", "Vs", "số ít", "so it", "V số ít", "động từ số ít", "dong tu so it"
       ],
-      hint: "an + other ➔ đi với N số...",
-      explanation: "'Another' luôn đi kèm với Danh từ đếm được số ít (Ví dụ: another cup of coffee, another opportunity)."
+      hint: "Số ít (N_đ) ➔ V_...",
+      explanation: "Số ít (one, each, either, another) luôn đi với động từ số ít (V_s/es)."
     },
     {
       id: "gq_46",
       category: "dai_tu",
-      topic: "Phân lượng",
-      question: "Từ 'other' thường đi kèm với danh từ loại nào?",
-      correctAnswer: "danh từ số nhiều",
+      topic: "Đại từ bất định",
+      question: "Các đại từ 'a little', 'much' đi kèm với danh từ đếm được hay không đếm được?",
+      correctAnswer: "không đếm được",
       acceptableAnswers: [
-        "danh từ số nhiều", "danh tu so nhieu", "N số nhiều", "danh từ số nhiều hoặc không đếm được", "danh từ số nhiều và không đếm được"
+        "không đếm được", "khong dem duoc", "N không đếm được", "N_kdd", "N_kđđ"
       ],
-      hint: "other + N_s/es (ví dụ: other employees)",
-      explanation: "'Other' thường đi với Danh từ số nhiều (other students) hoặc Danh từ không đếm được (other information)."
+      hint: "a little water, much time... ➔ N...",
+      explanation: "a little và much đi kèm với danh từ Không đếm được (N_kđđ) và động từ chia số ít (V_s)."
     },
     {
       id: "gq_47",
       category: "dai_tu",
-      topic: "Phân lượng",
-      question: "Từ 'others' (có s ở cuối) có danh từ đi kèm phía sau không?",
-      correctAnswer: "không",
+      topic: "Đại từ bất định",
+      question: "Kể ít nhất 3 đại từ bất định đi được với CẢ danh từ số nhiều HOẶC không đếm được?",
+      correctAnswer: "all, most, some",
       acceptableAnswers: [
-        "không", "khong", "no", "không có", "khong co", "đứng độc lập", "dung doc lap"
+        "all, most, some", "all most some", "all, most, none", "all most none", "all", "some", "most", "none", "half", "any"
       ],
-      hint: "others = other + N_số nhiều (đã có s)",
-      explanation: "'Others' là đại từ độc lập, mang nghĩa 'những người/vật khác', KHÔNG có danh từ đi sau."
+      hint: "all, most, none, half, some, any...",
+      explanation: "Các đại từ đi được với cả danh từ số nhiều và không đếm được: all, most, none, half, some, any."
     },
     {
       id: "gq_48",
@@ -1538,25 +1641,25 @@ var TOEIC_GRAMMAR_DATA = {
       id: "gq_50",
       category: "dai_tu",
       topic: "Đại từ bất định",
-      question: "Trong câu phủ định hoặc câu nghi vấn, ta thường dùng đại từ bất định thuộc họ 'some-' hay 'any-'?",
-      correctAnswer: "any-",
+      question: "Động từ theo sau các đại từ số nhiều (a few, both, several, many) chia ở dạng nào?",
+      correctAnswer: "V_o",
       acceptableAnswers: [
-        "any-", "any", "họ any", "ho any", "nhóm any"
+        "V_o", "Vo", "V nguyên mẫu", "nguyên mẫu", "nguyen mau", "số nhiều", "so nhieu"
       ],
-      hint: "Phủ định / nghi vấn dùng: anyone, anything...",
-      explanation: "Trong câu phủ định (not) và câu hỏi nghi vấn, ưu tiên dùng đại từ thuộc họ 'any-' (anyone, anything)."
+      hint: "Số nhiều (N_s) ➔ V_...",
+      explanation: "Các đại từ số nhiều (a few, both, several, many) luôn đi với động từ nguyên mẫu V_o."
     },
     {
       id: "gq_51",
       category: "dai_tu",
       topic: "Đại từ bất định",
-      question: "Điền từ thích hợp vào chỗ trống: 'Would you like ... to drink?' (something / anything)?",
-      correctAnswer: "something",
+      question: "Trong câu: '... need to renew their subscription', chọn 'All' hay 'Everyone' khi 'need' là động từ nguyên mẫu (V_o)?",
+      correctAnswer: "All",
       acceptableAnswers: [
-        "something"
+        "All", "all"
       ],
-      hint: "Đây là câu mời / đề nghị lịch sự, mong đợi câu trả lời 'Yes'",
-      explanation: "Dù là câu hỏi nhưng mang ý mời / đề nghị lịch sự, ta dùng 'something' (Would you like something to drink?)."
+      hint: "All đi với V_o (số nhiều), Everyone chỉ đi với V_s (số ít)",
+      explanation: "Động từ 'need' ở dạng nguyên mẫu V_o nên chọn 'All'. (Everyone chỉ đi với động từ số ít V_s/es)."
     },
     {
       id: "gq_52",
