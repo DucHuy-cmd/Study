@@ -1043,6 +1043,271 @@ var TOEIC_GRAMMAR_DATA = {
         </div>
       `
     }
+,
+    {
+      id: "topic_6_buoc_xac_dinh_dai_tu",
+      category: "dai_tu",
+      categoryLabel: "📙 Đại từ & Bất định",
+      icon: "🎯",
+      title: "4. 6 Bước Vàng Xác Định Đại Từ & Bí Kíp Chọn Đúng Part 5",
+      badge: "Mẹo giải đề TOEIC",
+      contentHtml: `
+        <div class="space-y-4 text-xs sm:text-sm text-slate-700 leading-relaxed">
+          <!-- Banner giới thiệu -->
+          <div class="p-3.5 bg-gradient-to-r from-blue-700 via-indigo-700 to-purple-700 text-white rounded-2xl shadow-xs space-y-1">
+            <div class="flex items-center gap-2">
+              <span class="text-lg">🎯</span>
+              <h5 class="font-extrabold text-white text-xs sm:text-sm">6 BƯỚC VÀNG XÁC ĐỊNH ĐẠI TỪ TƯƠNG ỨNG TRONG TOEIC PART 5</h5>
+            </div>
+            <p class="text-xs text-blue-100">
+              Bí kíp độc quyền từ bài giảng: Nhìn nhanh vị trí trước/sau chỗ trống để chọn ngay <strong>Chủ ngữ (S), Tân ngữ (O), Tính từ sở hữu (TTSH), Đại từ sở hữu (ĐTSH) hay Đại từ phản thân (ĐTPT)</strong>.
+            </p>
+          </div>
+
+          <!-- BẢNG TỔNG QUAN 6 BƯỚC -->
+          <div class="p-4 bg-white rounded-3xl border-2 border-indigo-200 shadow-xs space-y-3">
+            <div class="flex items-center justify-between pb-1 border-b border-slate-100">
+              <h5 class="font-black text-xs sm:text-sm text-indigo-950 flex items-center gap-1.5">
+                <span>📋</span> <span>Bảng Tổng Hợp 6 Dạng Vị Trí Điển Hình</span>
+              </h5>
+              <span class="px-2 py-0.5 bg-indigo-50 text-indigo-700 font-bold text-[10px] rounded-lg border border-indigo-200">Ghi chú lớp học</span>
+            </div>
+
+            <div class="overflow-x-auto rounded-2xl border border-slate-200 shadow-2xs">
+              <table class="w-full text-xs text-left border-collapse bg-white">
+                <thead class="bg-slate-100 text-slate-800 font-bold border-b border-slate-200">
+                  <tr>
+                    <th class="p-2.5 sm:p-3 w-16 text-center">Bước</th>
+                    <th class="p-2.5 sm:p-3 w-1/3 min-w-[140px]">Vị trí chỗ trống</th>
+                    <th class="p-2.5 sm:p-3">Loại đại từ cần chọn</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100">
+                  <!-- Bước 1 -->
+                  <tr class="hover:bg-blue-50/40 transition-colors">
+                    <td class="p-2.5 sm:p-3 text-center font-black text-blue-700 bg-blue-50/50">1</td>
+                    <td class="p-2.5 sm:p-3 font-mono font-bold text-slate-900 bg-slate-50/40">
+                      <code>___ V</code> (Trước Động từ)
+                    </td>
+                    <td class="p-2.5 sm:p-3 font-bold text-blue-800">
+                      ➔ Chọn <span class="px-2 py-0.5 rounded-lg bg-blue-100 text-blue-900 font-extrabold">S</span> hoặc <span class="px-2 py-0.5 rounded-lg bg-purple-100 text-purple-900 font-extrabold">ĐTSH</span>
+                    </td>
+                  </tr>
+                  <!-- Bước 2 -->
+                  <tr class="hover:bg-emerald-50/40 transition-colors">
+                    <td class="p-2.5 sm:p-3 text-center font-black text-emerald-700 bg-emerald-50/50">2</td>
+                    <td class="p-2.5 sm:p-3 font-mono font-bold text-slate-900 bg-slate-50/40">
+                      <code>___ NP</code> (Trước Cụm Danh Từ)
+                    </td>
+                    <td class="p-2.5 sm:p-3 font-bold text-emerald-800">
+                      ➔ Chọn <span class="px-2 py-0.5 rounded-lg bg-emerald-100 text-emerald-900 font-extrabold">TTSH</span> (Tính từ sở hữu + N)
+                    </td>
+                  </tr>
+                  <!-- Bước 3 -->
+                  <tr class="hover:bg-amber-50/40 transition-colors">
+                    <td class="p-2.5 sm:p-3 text-center font-black text-amber-700 bg-amber-50/50">3</td>
+                    <td class="p-2.5 sm:p-3 font-mono font-bold text-slate-900 bg-slate-50/40">
+                      <code>V ___ N</code> (Sau Động từ, trước N)
+                    </td>
+                    <td class="p-2.5 sm:p-3 font-bold text-amber-800">
+                      ➔ Chọn <span class="px-2 py-0.5 rounded-lg bg-amber-100 text-amber-900 font-extrabold">O</span> hoặc <span class="px-2 py-0.5 rounded-lg bg-purple-100 text-purple-900 font-extrabold">ĐTSH</span>
+                    </td>
+                  </tr>
+                  <!-- Bước 4 -->
+                  <tr class="hover:bg-rose-50/40 transition-colors">
+                    <td class="p-2.5 sm:p-3 text-center font-black text-rose-700 bg-rose-50/50">4</td>
+                    <td class="p-2.5 sm:p-3 font-mono font-bold text-slate-900 bg-slate-50/40">
+                      <code>by ___</code> (Sau giới từ 'by')
+                    </td>
+                    <td class="p-2.5 sm:p-3 font-bold text-rose-800">
+                      ➔ Chọn <span class="px-2 py-0.5 rounded-lg bg-rose-100 text-rose-900 font-extrabold">ĐTPT</span> (by + oneself = tự mình)
+                    </td>
+                  </tr>
+                  <!-- Bước 5 -->
+                  <tr class="hover:bg-indigo-50/40 transition-colors">
+                    <td class="p-2.5 sm:p-3 text-center font-black text-indigo-700 bg-indigo-50/50">5</td>
+                    <td class="p-2.5 sm:p-3 font-mono font-bold text-slate-900 bg-slate-50/40">
+                      <code>giới từ ___</code> (at, for, with, to...)
+                    </td>
+                    <td class="p-2.5 sm:p-3 font-bold text-indigo-800">
+                      ➔ Chọn <span class="px-2 py-0.5 rounded-lg bg-indigo-100 text-indigo-900 font-extrabold">O</span> (Tân ngữ của giới từ)
+                    </td>
+                  </tr>
+                  <!-- Bước 6 -->
+                  <tr class="hover:bg-teal-50/40 transition-colors">
+                    <td class="p-2.5 sm:p-3 text-center font-black text-teal-700 bg-teal-50/50">6</td>
+                    <td class="p-2.5 sm:p-3 font-mono font-bold text-slate-900 bg-slate-50/40">
+                      <code>Câu chữ</code> (Nhấn mạnh chủ thể)
+                    </td>
+                    <td class="p-2.5 sm:p-3 font-bold text-teal-800">
+                      ➔ Chọn <span class="px-2 py-0.5 rounded-lg bg-teal-100 text-teal-900 font-extrabold">ĐTPT</span> (Đứng cuối câu hoặc sau S)
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- PHÂN TÍCH CHI TIẾT TỪNG TRƯỜNG HỢP: KHI NÀO CHỌN GÌ? -->
+          <div class="space-y-3">
+            <h5 class="font-black text-sm text-slate-900 flex items-center gap-1.5 pt-1">
+              <span>🔍</span> <span>Phân Tích Chi Tiết Cách Nhận Biết Từng Bước:</span>
+            </h5>
+
+            <!-- Phân tích Bước 1 -->
+            <div class="p-3.5 bg-blue-50/70 rounded-2xl border border-blue-200 space-y-2">
+              <div class="flex items-center justify-between">
+                <span class="font-extrabold text-blue-950 text-xs sm:text-sm flex items-center gap-1.5">
+                  <span class="w-5 h-5 rounded-full bg-blue-600 text-white flex items-center justify-center text-[10px] font-black">1</span>
+                  <span>Bước 1: ___ V ➔ Lúc nào chọn S? Lúc nào chọn ĐTSH?</span>
+                </span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+                <div class="p-2.5 bg-white rounded-xl border border-blue-200 space-y-1">
+                  <div class="font-bold text-blue-900 flex items-center gap-1">
+                    <span>✅ Chọn S (Chủ ngữ):</span>
+                  </div>
+                  <p class="text-slate-600">
+                    Khi câu đang <strong>thiếu người thực hiện hành động chính</strong>. Đây là trường hợp phổ biến nhất (90%).
+                  </p>
+                  <p class="text-blue-800 font-mono text-[11px] bg-blue-50/50 p-1 rounded">
+                    <strong>He</strong> found that the meeting was canceled.
+                  </p>
+                </div>
+                <div class="p-2.5 bg-white rounded-xl border border-blue-200 space-y-1">
+                  <div class="font-bold text-purple-900 flex items-center gap-1">
+                    <span>✅ Chọn ĐTSH (mine, hers, theirs...):</span>
+                  </div>
+                  <p class="text-slate-600">
+                    Khi câu có <strong>sự đối chiếu hoặc so sánh</strong> với 1 đối tượng đã nêu ở vế trước (thay cho TTSH + N).
+                  </p>
+                  <p class="text-purple-800 font-mono text-[11px] bg-purple-50/50 p-1 rounded">
+                    Your car is fast, but <strong>mine</strong> (= my car) is faster.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Phân tích Bước 2 -->
+            <div class="p-3.5 bg-emerald-50/70 rounded-2xl border border-emerald-200 space-y-1.5">
+              <span class="font-extrabold text-emerald-950 text-xs sm:text-sm flex items-center gap-1.5">
+                <span class="w-5 h-5 rounded-full bg-emerald-600 text-white flex items-center justify-center text-[10px] font-black">2</span>
+                <span>Bước 2: ___ NP (Noun Phrase) ➔ Luôn chọn TTSH (my, your, his, her, its...)</span>
+              </span>
+              <p class="text-xs text-slate-700">
+                Bất cứ khi nào nhìn thấy phía sau chỗ trống là một <strong>Danh từ hoặc Cụm danh từ</strong>, 99% đáp án là <strong>Tính từ sở hữu</strong> vì TTSH bắt buộc phải có Danh từ theo sau để bổ nghĩa (<em>TTSH + N</em>).
+              </p>
+              <div class="p-2 bg-white rounded-xl border border-emerald-200 font-mono text-xs text-emerald-900">
+                ... workshop at <strong class="text-emerald-700">her</strong> studio. (studio là Danh từ ➔ chọn her)
+              </div>
+            </div>
+
+            <!-- Phân tích Bước 3 -->
+            <div class="p-3.5 bg-amber-50/70 rounded-2xl border border-amber-200 space-y-2">
+              <span class="font-extrabold text-amber-950 text-xs sm:text-sm flex items-center gap-1.5">
+                <span class="w-5 h-5 rounded-full bg-amber-600 text-white flex items-center justify-center text-[10px] font-black">3</span>
+                <span>Bước 3: V ___ (N) ➔ Khi nào chọn O? Khi nào chọn ĐTSH?</span>
+              </span>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+                <div class="p-2.5 bg-white rounded-xl border border-amber-200 space-y-1">
+                  <div class="font-bold text-amber-900">✅ Chọn O (Tân ngữ - me, him, them...):</div>
+                  <p class="text-slate-600">
+                    Đứng ngay sau Ngoại động từ để làm đối tượng chịu tác động trực tiếp của hành động.
+                  </p>
+                  <p class="text-amber-800 font-mono text-[11px] bg-amber-50/50 p-1 rounded">
+                    Mr. Poole organized <strong>them</strong> by subject. (V + O)
+                  </p>
+                </div>
+                <div class="p-2.5 bg-white rounded-xl border border-amber-200 space-y-1">
+                  <div class="font-bold text-purple-900">✅ Chọn ĐTSH (mine, yours...):</div>
+                  <p class="text-slate-600">
+                    Khi động từ tác động lên đồ vật thuộc quyền sở hữu đã được nhắc ở câu trước để tránh lặp từ.
+                  </p>
+                  <p class="text-purple-800 font-mono text-[11px] bg-purple-50/50 p-1 rounded">
+                    I forgot my pen, so can I borrow <strong>yours</strong> (= your pen)?
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Phân tích Bước 4 & 5 & 6 -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs">
+              <!-- Bước 4 -->
+              <div class="p-3 bg-rose-50/70 rounded-2xl border border-rose-200 space-y-1">
+                <div class="font-extrabold text-rose-950 flex items-center gap-1.5">
+                  <span class="w-4 h-4 rounded-full bg-rose-600 text-white flex items-center justify-center text-[9px] font-black">4</span>
+                  <span>by ___ ➔ ĐTPT</span>
+                </div>
+                <p class="text-slate-600">
+                  Cụm cố định mang nghĩa <em>tự mình làm</em>:
+                </p>
+                <p class="font-mono font-bold text-rose-900 bg-white p-1 rounded border border-rose-100">
+                  by + oneself = on one's own
+                </p>
+                <p class="text-[11px] italic text-slate-500">He solved it by himself.</p>
+              </div>
+
+              <!-- Bước 5 -->
+              <div class="p-3 bg-indigo-50/70 rounded-2xl border border-indigo-200 space-y-1">
+                <div class="font-extrabold text-indigo-950 flex items-center gap-1.5">
+                  <span class="w-4 h-4 rounded-full bg-indigo-600 text-white flex items-center justify-center text-[9px] font-black">5</span>
+                  <span>Giới từ ___ ➔ Tân ngữ O</span>
+                </div>
+                <p class="text-slate-600">
+                  Sau các giới từ (<em>at, for, with, to, among...</em>) mà phía sau không có N thì chọn <strong>Tân ngữ</strong>.
+                </p>
+                <p class="font-mono font-bold text-indigo-900 bg-white p-1 rounded border border-indigo-100">
+                  Prep + O (me, him, them...)
+                </p>
+                <p class="text-[11px] italic text-slate-500">Send the email to them.</p>
+              </div>
+
+              <!-- Bước 6 -->
+              <div class="p-3 bg-teal-50/70 rounded-2xl border border-teal-200 space-y-1">
+                <div class="font-extrabold text-teal-950 flex items-center gap-1.5">
+                  <span class="w-4 h-4 rounded-full bg-teal-600 text-white flex items-center justify-center text-[9px] font-black">6</span>
+                  <span>Câu chữ ➔ ĐTPT</span>
+                </div>
+                <p class="text-slate-600">
+                  Câu đã đủ S + V + O nhưng muốn <strong>nhấn mạnh chính bản thân chủ ngữ tự làm</strong>.
+                </p>
+                <p class="font-mono font-bold text-teal-900 bg-white p-1 rounded border border-teal-100">
+                  S + V + O + oneself
+                </p>
+                <p class="text-[11px] italic text-slate-500">The CEO called me himself.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- VÍ DỤ THỰC HÀNH TỪ BÀI HỌC CỦA BẠN -->
+          <div class="p-3.5 bg-slate-100 rounded-2xl border border-slate-200 space-y-2 text-xs">
+            <h5 class="font-black text-slate-900 flex items-center gap-1.5">
+              <span>📝</span> <span>Các Câu Ví Dụ Thực Chiến Trong Bài Giảng (Từ ảnh chụp):</span>
+            </h5>
+            <div class="space-y-1.5">
+              <div class="p-2.5 bg-white rounded-xl border border-slate-200">
+                <p class="font-bold text-slate-800">1. <span class="text-blue-700 underline">______</span> found that the meeting had been canceled.</p>
+                <p class="text-[11px] text-slate-600 mt-0.5">
+                  ➔ Áp dụng <strong>Bước 1</strong>: Chỗ trống đứng trước động từ <code>found (V)</code> và làm chủ thể hành động ➔ Chọn <strong>Chủ ngữ S</strong> (<em>He / She / They</em>).
+                </p>
+              </div>
+              <div class="p-2.5 bg-white rounded-xl border border-slate-200">
+                <p class="font-bold text-slate-800">2. ...-week workshop at <span class="text-emerald-700 underline">______</span> studio.</p>
+                <p class="text-[11px] text-slate-600 mt-0.5">
+                  ➔ Áp dụng <strong>Bước 2</strong>: Phía sau chỗ trống là danh từ <code>studio (NP)</code> ➔ Cần <strong>Tính từ sở hữu TTSH</strong> để bổ nghĩa (<em>TTSH + N</em>) ➔ Chọn <strong>her / his / their</strong> (Gạch bỏ phương án giới từ + O).
+                </p>
+              </div>
+              <div class="p-2.5 bg-white rounded-xl border border-slate-200">
+                <p class="font-bold text-slate-800">3. ... Mr. Poole organized <span class="text-amber-700 underline">______</span> by subject.</p>
+                <p class="text-[11px] text-slate-600 mt-0.5">
+                  ➔ Áp dụng <strong>Bước 3</strong>: Chỗ trống đứng sau ngoại động từ <code>organized (V)</code> ➔ Chọn <strong>Tân ngữ O</strong> (<em>them / it</em>).
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      `
+    }
   ],
 
   // 2. BỘ CÂU HỎI LUYỆN GÕ PHẢN XẠ (20 CÂU CỐT LÕI)
@@ -1672,6 +1937,79 @@ var TOEIC_GRAMMAR_DATA = {
       ],
       hint: "Chủ ngữ là 'she' ➔ by ...",
       explanation: "Chủ ngữ 'she' tương ứng với đại từ phản thân 'herself' (by herself = tự cô ấy làm)."
+    }
+,
+    {
+      id: "gq_53",
+      category: "dai_tu",
+      topic: "6 Bước làm bài",
+      question: "Khi chỗ trống đứng trước động từ (___ V), ta ưu tiên chọn loại đại từ nào?",
+      correctAnswer: "S",
+      acceptableAnswers: [
+        "S", "Chủ ngữ", "chu ngu", "S hoặc ĐTSH", "đại từ chủ ngữ", "dai tu chu ngu", "chu ngu S"
+      ],
+      hint: "___ + V (ví dụ: He found, She called...)",
+      explanation: "Vị trí '___ V' (trước động từ) thường chọn Chủ ngữ (S), hoặc chọn ĐTSH nếu mang tính đối chiếu so sánh."
+    },
+    {
+      id: "gq_54",
+      category: "dai_tu",
+      topic: "6 Bước làm bài",
+      question: "Khi chỗ trống đứng trước Cụm danh từ (___ NP), ta bắt buộc chọn loại từ nào?",
+      correctAnswer: "TTSH",
+      acceptableAnswers: [
+        "TTSH", "Tính từ sở hữu", "tinh tu so huu", "tính từ sở hữu"
+      ],
+      hint: "___ + studio, ___ + report... (TTSH + N)",
+      explanation: "Vị trí '___ NP' luôn chọn Tính từ sở hữu (TTSH) vì quy tắc TTSH + Noun (ví dụ: her studio)."
+    },
+    {
+      id: "gq_55",
+      category: "dai_tu",
+      topic: "6 Bước làm bài",
+      question: "Khi chỗ trống đứng sau 'by' (by ___), ta chọn loại đại từ nào?",
+      correctAnswer: "ĐTPT",
+      acceptableAnswers: [
+        "ĐTPT", "DTPT", "Đại từ phản thân", "dai tu phan than", "phản thân", "phan than"
+      ],
+      hint: "by + oneself (tự mình làm)",
+      explanation: "Cụm 'by + ĐTPT' mang ý nghĩa tự bản thân làm (ví dụ: by himself, by herself)."
+    },
+    {
+      id: "gq_56",
+      category: "dai_tu",
+      topic: "6 Bước làm bài",
+      question: "Sau các giới từ như at, for, with, to (trừ by) và không có danh từ theo sau, ta chọn loại đại từ nào?",
+      correctAnswer: "O",
+      acceptableAnswers: [
+        "O", "Tân ngữ", "tan ngu", "Đại từ tân ngữ", "dai tu tan ngu"
+      ],
+      hint: "Giới từ + Tân ngữ (for him, with them...)",
+      explanation: "Sau giới từ (ngoài cụm by + oneself) cần một Tân ngữ (O) làm bổ ngữ cho giới từ."
+    },
+    {
+      id: "gq_57",
+      category: "dai_tu",
+      topic: "6 Bước làm bài",
+      question: "Trong câu '... workshop at [ ? ] studio', ta chọn 'she', 'her' hay 'hers'?",
+      correctAnswer: "her",
+      acceptableAnswers: [
+        "her", "Her"
+      ],
+      hint: "studio là Danh từ ➔ cần Tính từ sở hữu + N",
+      explanation: "Phía sau là danh từ 'studio' nên cần Tính từ sở hữu 'her' (her studio). Không chọn she (S) hay hers (ĐTSH)."
+    },
+    {
+      id: "gq_58",
+      category: "dai_tu",
+      topic: "6 Bước làm bài",
+      question: "Khi câu đã đầy đủ thành phần S + V + O nhưng muốn nhấn mạnh chính chủ thể tự làm, ta chọn loại đại từ nào đặt ở cuối câu?",
+      correctAnswer: "ĐTPT",
+      acceptableAnswers: [
+        "ĐTPT", "DTPT", "Đại từ phản thân", "dai tu phan than", "phản thân", "phan than"
+      ],
+      hint: "Ví dụ: The director signed the contract [ himself ]",
+      explanation: "Đại từ phản thân (ĐTPT) có chức năng nhấn mạnh khi đặt sau S hoặc cuối câu (Ví dụ: The CEO called me himself)."
     }
   ],
 
