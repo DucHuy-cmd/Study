@@ -5,11 +5,70 @@
 
 var TOEIC_GRAMMAR_DATA = {
   unitId: "unit_5_simple_sentences_and_nouns",
-  unitTitle: "Unit 5: Câu Đơn & Danh Từ",
-  unitSubtitle: "Simple Sentences and Nouns (Part 5)",
-  description: "Toàn bộ lý thuyết từ bài giảng: 3 mẫu câu đơn, nội/ngoại động từ, các đuôi danh từ, bẫy đuôi -al, -ive, cụm danh từ, quy tắc dịch câu và 6 vị trí danh từ trong Part 5.",
+  unitTitle: "Unit 5: Ngữ Pháp Cốt Lõi TOEIC",
+  unitSubtitle: "Câu Đơn, Danh Từ, Tính Từ, Trạng Từ & Đại Từ (Part 5)",
+  description: "Toàn bộ lý thuyết bài giảng: 3 mẫu câu đơn, Động danh từ, Tính từ & Trạng từ, Bảng 4 loại Đại từ tương tác, Đại từ bất định & Luyện gõ phản xạ.",
 
   // 1. NỘI DUNG LÝ THUYẾT (5 CHUYÊN ĐỀ BÀI HỌC TỪ 6 TRANG ẢNH)
+  // 1.1 DỮ LIỆU BẢNG ĐẠI TỪ TƯƠNG TÁC
+  pronounTableData: [
+    {
+      person: "Tôi (Ngôi 1 số ít)",
+      subject: "I",
+      object: "me",
+      posAdj: "my",
+      posPro: "mine",
+      reflexive: "myself"
+    },
+    {
+      person: "Bạn / Các bạn (Ngôi 2)",
+      subject: "you",
+      object: "you",
+      posAdj: "your",
+      posPro: "yours",
+      reflexive: "yourself"
+    },
+    {
+      person: "Anh ấy (Ngôi 3 nam ít)",
+      subject: "he",
+      object: "him",
+      posAdj: "his",
+      posPro: "his",
+      reflexive: "himself"
+    },
+    {
+      person: "Cô ấy (Ngôi 3 nữ ít)",
+      subject: "she",
+      object: "her",
+      posAdj: "her",
+      posPro: "hers",
+      reflexive: "herself"
+    },
+    {
+      person: "Nó (Ngôi 3 vật/sự việc)",
+      subject: "it",
+      object: "it",
+      posAdj: "its",
+      posPro: "its",
+      reflexive: "itself"
+    },
+    {
+      person: "Chúng tôi (Ngôi 1 nhiều)",
+      subject: "we",
+      object: "us",
+      posAdj: "our",
+      posPro: "ours",
+      reflexive: "ourselves"
+    },
+    {
+      person: "Họ / Chúng nó (Ngôi 3 nhiều)",
+      subject: "they",
+      object: "them",
+      posAdj: "their",
+      posPro: "theirs",
+      reflexive: "themselves"
+    }
+  ],
   theoryTopics: [
     {
       id: "topic_cau_don",
@@ -585,6 +644,302 @@ var TOEIC_GRAMMAR_DATA = {
         </div>
       `
     }
+,
+    {
+      id: "topic_bang_dai_tu_tuong_tac",
+      category: "dai_tu",
+      categoryLabel: "📙 Đại từ & Bất định",
+      icon: "📊",
+      title: "1. Bảng 4 Loại Đại Từ Cốt Lõi & Bảng Luyện Điền Khuyết Tương Tác",
+      badge: "Bảng tương tác & 4 Loại",
+      contentHtml: `
+        <div class="space-y-4 text-xs sm:text-sm text-slate-700 leading-relaxed">
+          <div class="p-3.5 bg-amber-50/80 rounded-2xl border border-amber-200">
+            <h5 class="font-extrabold text-amber-950 mb-1 flex items-center gap-1.5">
+              <span>🎯</span> <span>Bảng 4 loại Đại từ cốt lõi trong tiếng Anh:</span>
+            </h5>
+            <p class="text-slate-700 text-xs">
+              4 Cột đại từ bắt buộc phải phân biệt chính xác: <strong>Chủ ngữ (S), Tân ngữ (O), Tính từ sở hữu (TTSH)</strong> và <strong>Đại từ sở hữu (ĐTSH)</strong> (kèm Đại từ phản thân).
+            </p>
+          </div>
+
+          <!-- WIDGET BẢNG ĐIỀN KHUYẾT TƯƠNG TÁC -->
+          <div class="p-4 bg-white rounded-3xl border-2 border-indigo-200 shadow-sm space-y-3.5">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-2 border-b border-slate-100">
+              <div>
+                <h4 class="font-black text-sm sm:text-base text-indigo-950 flex items-center gap-1.5">
+                  <span>🎮</span> <span>Thực Hành: Điền Khuyết Bảng Đại Từ</span>
+                </h4>
+                <p class="text-[11px] text-slate-500">
+                  Chọn 1 hoặc 2 hàng dọc (cột) bên dưới để ẩn đi, sau đó gõ đáp án vào các ô trống!
+                </p>
+              </div>
+              <div id="pronoun-score-badge" class="px-3 py-1 bg-indigo-50 border border-indigo-200 text-indigo-800 rounded-xl font-extrabold text-xs flex items-center gap-1 self-start sm:self-auto">
+                <span>🎯 Đúng:</span> <span id="pronoun-correct-count">0</span> / <span id="pronoun-total-count">0</span>
+              </div>
+            </div>
+
+            <!-- CHỌN CỘT ĐỂ ẨN (HÀNG DỌC) -->
+            <div class="space-y-1.5">
+              <span class="text-[11px] font-bold text-slate-700 block">👇 Chọn cột (hàng dọc) bạn muốn làm trống để điền:</span>
+              <div class="flex flex-wrap items-center gap-1.5 text-xs font-semibold">
+                <button type="button" onclick="setPronounColumnPreset('object')" class="pronoun-preset-btn px-2.5 py-1 rounded-xl border border-slate-200 bg-slate-50 hover:bg-slate-100 transition active:scale-95" data-preset="object">
+                  Ẩn 1 cột: Tân ngữ
+                </button>
+                <button type="button" onclick="setPronounColumnPreset('posAdj')" class="pronoun-preset-btn px-2.5 py-1 rounded-xl border border-slate-200 bg-slate-50 hover:bg-slate-100 transition active:scale-95" data-preset="posAdj">
+                  Ẩn 1 cột: Tính từ sở hữu
+                </button>
+                <button type="button" onclick="setPronounColumnPreset('posPro')" class="pronoun-preset-btn px-2.5 py-1 rounded-xl border border-slate-200 bg-slate-50 hover:bg-slate-100 transition active:scale-95" data-preset="posPro">
+                  Ẩn 1 cột: Đại từ sở hữu
+                </button>
+                <button type="button" onclick="setPronounColumnPreset('random1')" class="pronoun-preset-btn px-2.5 py-1 rounded-xl border border-indigo-200 bg-indigo-50 text-indigo-700 hover:bg-indigo-100 transition active:scale-95" data-preset="random1">
+                  🎲 Ngẫu nhiên 1 cột
+                </button>
+                <button type="button" onclick="setPronounColumnPreset('random2')" class="pronoun-preset-btn px-2.5 py-1 rounded-xl border border-indigo-200 bg-indigo-50 text-indigo-700 hover:bg-indigo-100 transition active:scale-95" data-preset="random2">
+                  🎲 Ngẫu nhiên 2 cột
+                </button>
+                <button type="button" onclick="setPronounColumnPreset('all4')" class="pronoun-preset-btn px-2.5 py-1 rounded-xl border border-amber-300 bg-amber-50 text-amber-900 hover:bg-amber-100 transition active:scale-95 font-bold" data-preset="all4">
+                  🔥 Ẩn cả 4 cột
+                </button>
+              </div>
+
+              <!-- Hoặc chọn từng checkbox tự do -->
+              <div class="pt-1 flex flex-wrap items-center gap-3 text-[11px] text-slate-600 bg-slate-50 p-2 rounded-xl border border-slate-200">
+                <span class="font-bold text-slate-800">Tùy chọn tự do:</span>
+                <label class="flex items-center gap-1 cursor-pointer">
+                  <input type="checkbox" id="chk-col-subject" onchange="togglePronounCustomCol('subject')" class="rounded text-blue-600">
+                  <span>Chủ ngữ (S)</span>
+                </label>
+                <label class="flex items-center gap-1 cursor-pointer">
+                  <input type="checkbox" id="chk-col-object" onchange="togglePronounCustomCol('object')" class="rounded text-blue-600">
+                  <span>Tân ngữ (O)</span>
+                </label>
+                <label class="flex items-center gap-1 cursor-pointer">
+                  <input type="checkbox" id="chk-col-posAdj" onchange="togglePronounCustomCol('posAdj')" class="rounded text-blue-600">
+                  <span>Tính từ sở hữu</span>
+                </label>
+                <label class="flex items-center gap-1 cursor-pointer">
+                  <input type="checkbox" id="chk-col-posPro" onchange="togglePronounCustomCol('posPro')" class="rounded text-blue-600">
+                  <span>Đại từ sở hữu</span>
+                </label>
+                <label class="flex items-center gap-1 cursor-pointer">
+                  <input type="checkbox" id="chk-col-reflexive" onchange="togglePronounCustomCol('reflexive')" class="rounded text-blue-600">
+                  <span>Phản thân</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- BẢNG TƯƠNG TÁC -->
+            <div class="overflow-x-auto rounded-2xl border border-slate-200 shadow-2xs">
+              <table class="w-full text-xs text-center border-collapse bg-white" id="interactive-pronoun-table">
+                <thead class="bg-slate-100/90 text-slate-800 font-bold border-b border-slate-200">
+                  <tr>
+                    <th class="p-2.5 text-left whitespace-nowrap">Ngôi</th>
+                    <th class="p-2.5 whitespace-nowrap">1. Chủ ngữ (S)</th>
+                    <th class="p-2.5 whitespace-nowrap">2. Tân ngữ (O)</th>
+                    <th class="p-2.5 whitespace-nowrap">3. Tính từ sở hữu</th>
+                    <th class="p-2.5 whitespace-nowrap">4. Đại từ sở hữu</th>
+                    <th class="p-2.5 whitespace-nowrap">5. Phản thân</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100" id="interactive-pronoun-tbody">
+                  <!-- Injected via JavaScript -->
+                </tbody>
+              </table>
+            </div>
+
+            <!-- CÁC NÚT ĐIỀU KHIỂN & CHẤM ĐIỂM -->
+            <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+              <div class="flex items-center gap-2">
+                <button type="button" onclick="checkAllPronounInputs()" class="px-4 py-2 bg-blue-600 hover:bg-blue-700 active:scale-95 text-white font-bold rounded-xl transition shadow-xs text-xs flex items-center gap-1">
+                  <span>✓</span> <span>Kiểm tra</span>
+                </button>
+                <button type="button" onclick="revealAllPronounInputs()" class="px-3.5 py-2 bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold rounded-xl transition active:scale-95 text-xs flex items-center gap-1">
+                  <span>👁️</span> <span>Xem đáp án</span>
+                </button>
+                <button type="button" onclick="resetPronounTable()" class="px-3.5 py-2 bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold rounded-xl transition active:scale-95 text-xs flex items-center gap-1">
+                  <span>🔄</span> <span>Làm lại</span>
+                </button>
+              </div>
+              <div class="text-[11px] text-slate-500 font-medium">
+                💡 Ô đúng sẽ đổi <strong class="text-emerald-700">Màu Xanh</strong>, ô sai sẽ đổi <strong class="text-rose-700">Màu Đỏ</strong>.
+              </div>
+            </div>
+          </div>
+        </div>
+      `
+    },
+    {
+      id: "topic_phan_biet_ttsh_dtsh_phan_than",
+      category: "dai_tu",
+      categoryLabel: "📙 Đại từ & Bất định",
+      icon: "⚖️",
+      title: "2. Phân Biệt Tính Từ Sở Hữu vs Đại Từ Sở Hữu & Đại Từ Phản Thân",
+      badge: "Vị trí & Bẫy Part 5",
+      contentHtml: `
+        <div class="space-y-4 text-xs sm:text-sm text-slate-700 leading-relaxed">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+            <!-- Tính từ sở hữu -->
+            <div class="p-3.5 bg-blue-50/70 rounded-2xl border border-blue-200 space-y-1.5">
+              <span class="font-extrabold text-blue-900 text-xs uppercase tracking-wider block">1. Tính từ sở hữu (Possessive Adjectives)</span>
+              <div class="font-mono font-bold text-blue-800 bg-white p-2 rounded-xl border border-blue-200 text-center">
+                TTSH + NOUN (Bắt buộc có Danh từ)
+              </div>
+              <ul class="text-xs space-y-1 text-slate-700 pt-1">
+                <li>• Bao gồm: <em>my, your, his, her, its, our, their</em>.</li>
+                <li>• <strong>Quy tắc vàng:</strong> Luôn luôn phải có Danh từ đi liền phía sau để làm rõ chủ sở hữu!</li>
+                <li>• VD: <em>This is <strong>my</strong> report. <strong>Her</strong> presentation was excellent.</em></li>
+              </ul>
+            </div>
+
+            <!-- Đại từ sở hữu -->
+            <div class="p-3.5 bg-purple-50/70 rounded-2xl border border-purple-200 space-y-1.5">
+              <span class="font-extrabold text-purple-900 text-xs uppercase tracking-wider block">2. Đại từ sở hữu (Possessive Pronouns)</span>
+              <div class="font-mono font-bold text-purple-800 bg-white p-2 rounded-xl border border-purple-200 text-center">
+                ĐTSH = TTSH + N (Đứng ĐỘC LẬP)
+              </div>
+              <ul class="text-xs space-y-1 text-slate-700 pt-1">
+                <li>• Bao gồm: <em>mine, yours, his, hers, its, ours, theirs</em>.</li>
+                <li>• <strong>Quy tắc vàng:</strong> Tuyệt đối <strong>KHÔNG</strong> có Danh từ theo sau! Đứng độc lập làm S hoặc O để tránh lặp từ đã nêu trước đó.</li>
+                <li>• VD: <em>Your car is fast, but <strong>mine</strong> (= my car) is faster.</em></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Đại từ phản thân -->
+          <div class="p-3.5 bg-emerald-50/80 rounded-2xl border border-emerald-200 space-y-2">
+            <h5 class="font-extrabold text-emerald-950 flex items-center gap-1.5">
+              <span>🛡️</span> <span>3. Đại từ phản thân (Reflexive Pronouns):</span>
+            </h5>
+            <p class="text-xs text-slate-700">
+              Kết thúc bằng <code>-self</code> (số ít: <em>myself, yourself, himself, herself, itself</em>) hoặc <code>-selves</code> (số nhiều: <em>ourselves, yourselves, themselves</em>).
+            </p>
+            <div class="space-y-2 text-xs pt-1">
+              <div class="p-2.5 bg-white rounded-xl border border-emerald-200">
+                <strong>1. Khi Chủ ngữ và Tân ngữ cùng là 1 người (S = O):</strong><br>
+                <em>She introduced <strong>herself</strong> to the new manager.</em>
+              </div>
+              <div class="p-2.5 bg-white rounded-xl border border-emerald-200">
+                <strong>2. Đứng sau động từ hoặc cuối câu để nhấn mạnh tự thân làm:</strong><br>
+                <em>The director signed the contract <strong>himself</strong>.</em>
+              </div>
+              <div class="p-2.5 bg-white rounded-xl border border-emerald-200">
+                <strong>3. Cụm thi cử kinh điển:</strong><br>
+                <code class="font-mono font-bold text-emerald-800">by + oneself = on + one's + own = independently</code> (tự mình làm, độc lập).<br>
+                VD: <em>He solved the problem <strong>by himself</strong> (= on his own).</em>
+              </div>
+            </div>
+          </div>
+        </div>
+      `
+    },
+    {
+      id: "topic_dai_tu_bat_dinh",
+      category: "dai_tu",
+      categoryLabel: "📙 Đại từ & Bất định",
+      icon: "🧩",
+      title: "3. Toàn Bộ Đại Từ Bất Định (Indefinite Pronouns) & 3 Quy Tắc Vàng Part 5",
+      badge: "Đại từ bất định",
+      contentHtml: `
+        <div class="space-y-4 text-xs sm:text-sm text-slate-700 leading-relaxed">
+          <!-- Bảng 4 họ đại từ bất định -->
+          <div class="p-3.5 bg-white rounded-2xl border border-slate-200 space-y-2">
+            <h5 class="font-extrabold text-slate-900 flex items-center gap-1.5">
+              <span>📋</span> <span>1. 4 Họ Đại Từ Bất Định Thông Dụng:</span>
+            </h5>
+            <div class="overflow-x-auto">
+              <table class="w-full text-xs text-left bg-slate-50 rounded-xl overflow-hidden border border-slate-200">
+                <thead class="bg-slate-200/80 text-slate-800 font-bold">
+                  <tr>
+                    <th class="p-2">Họ</th>
+                    <th class="p-2">Chỉ người (-one / -body)</th>
+                    <th class="p-2">Chỉ vật (-thing)</th>
+                    <th class="p-2">Lưu ý sử dụng</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200 bg-white">
+                  <tr>
+                    <td class="p-2 font-bold font-mono text-blue-700">Some-</td>
+                    <td class="p-2">someone, somebody (ai đó)</td>
+                    <td class="p-2">something (cái gì đó)</td>
+                    <td class="p-2 text-slate-600">Câu khẳng định hoặc câu mời/đề nghị lịch sự</td>
+                  </tr>
+                  <tr>
+                    <td class="p-2 font-bold font-mono text-indigo-700">Any-</td>
+                    <td class="p-2">anyone, anybody (bất kỳ ai)</td>
+                    <td class="p-2">anything (bất kỳ thứ gì)</td>
+                    <td class="p-2 text-slate-600">Câu phủ định, nghi vấn, hoặc mang nghĩa "bất kỳ"</td>
+                  </tr>
+                  <tr>
+                    <td class="p-2 font-bold font-mono text-emerald-700">Every-</td>
+                    <td class="p-2">everyone, everybody (mọi người)</td>
+                    <td class="p-2">everything (mọi thứ)</td>
+                    <td class="p-2 text-slate-600">Động từ theo sau LUÔN chia số ít</td>
+                  </tr>
+                  <tr>
+                    <td class="p-2 font-bold font-mono text-rose-700">No-</td>
+                    <td class="p-2">no one, nobody (không ai)</td>
+                    <td class="p-2">nothing (không có gì)</td>
+                    <td class="p-2 text-slate-600">Đã mang nghĩa phủ định, không dùng thêm 'not'</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Phân biệt another / other / others -->
+          <div class="p-3.5 bg-blue-50/70 rounded-2xl border border-blue-200 space-y-2">
+            <h5 class="font-extrabold text-blue-900 flex items-center gap-1.5">
+              <span>⚖️</span> <span>2. Phân biệt Another, Other, Others, The Other, The Others:</span>
+            </h5>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+              <div class="p-2 bg-white rounded-xl border border-blue-100 space-y-0.5">
+                <code class="font-bold text-blue-700">another + N_số ít:</code>
+                <p>Một cái khác, một người khác (không xác định). <em>VD: another cup of coffee</em>.</p>
+              </div>
+              <div class="p-2 bg-white rounded-xl border border-blue-100 space-y-0.5">
+                <code class="font-bold text-blue-700">other + N_số nhiều / không đếm được:</code>
+                <p>Những cái khác, những người khác. <em>VD: other employees, other information</em>.</p>
+              </div>
+              <div class="p-2 bg-white rounded-xl border border-blue-100 space-y-0.5">
+                <code class="font-bold text-purple-700">others (có -s, đứng độc lập):</code>
+                <p>Nhiều người/vật khác (không có N theo sau). <em>VD: Some agree, others disagree</em>.</p>
+              </div>
+              <div class="p-2 bg-white rounded-xl border border-blue-100 space-y-0.5">
+                <code class="font-bold text-emerald-700">the other / the others:</code>
+                <p><strong>the other:</strong> Cái/người còn lại duy nhất.<br><strong>the others:</strong> Những người/vật còn lại trong nhóm.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3 QUY TẮC VÀNG PART 5 -->
+          <div class="p-4 bg-gradient-to-r from-purple-700 via-indigo-700 to-blue-700 rounded-3xl text-white shadow-md space-y-2.5">
+            <div class="flex items-center gap-2">
+              <span class="text-xl">🏆</span>
+              <h5 class="font-black text-sm sm:text-base text-white">3 "QUY TẮC VÀNG" VỀ ĐẠI TỪ BẤT ĐỊNH TRONG PART 5:</h5>
+            </div>
+            <div class="space-y-2 text-xs">
+              <div class="p-2.5 bg-white/10 rounded-2xl border border-white/20 backdrop-blur-xs">
+                <strong class="text-amber-300 block mb-0.5">1. Động từ theo sau LUÔN CHIA SỐ ÍT:</strong>
+                Tất cả đại từ tận cùng bằng <code>-one, -body, -thing, each, every</code> luôn đi với động từ số ít (is, was, has, V_s/es).<br>
+                <em>VD: Everyone <strong>is</strong> required to submit the report. Nothing <strong>was</strong> found.</em>
+              </div>
+
+              <div class="p-2.5 bg-white/10 rounded-2xl border border-white/20 backdrop-blur-xs">
+                <strong class="text-amber-300 block mb-0.5">2. Tính từ ĐỨNG SAU Đại từ bất định:</strong>
+                Khác với vị trí thông thường (Adj + N), tính từ bổ nghĩa cho đại từ bất định phải đứng ngay phía sau nó.<br>
+                <em>VD: something <strong>special</strong>, someone <strong>new</strong>, anything <strong>wrong</strong></em> (KHÔNG dùng special something).
+              </div>
+
+              <div class="p-2.5 bg-white/10 rounded-2xl border border-white/20 backdrop-blur-xs">
+                <strong class="text-amber-300 block mb-0.5">3. Tránh phủ định kép:</strong>
+                Khi câu đã có từ thuộc họ <code>No-</code> (nobody, nothing, no one, nowhere), tuyệt đối KHÔNG thêm trợ động từ phủ định (don't, doesn't, didn't).
+              </div>
+            </div>
+          </div>
+        </div>
+      `
+    }
   ],
 
   // 2. BỘ CÂU HỎI LUYỆN GÕ PHẢN XẠ (20 CÂU CỐT LÕI)
@@ -1021,6 +1376,199 @@ var TOEIC_GRAMMAR_DATA = {
       ],
       hint: "Tính từ chỉ bổ nghĩa cho N; trạng từ bổ nghĩa cho V, Adj, Adv khác, cả câu...",
       explanation: "Tính từ duy nhất bổ nghĩa cho Danh từ. Trạng từ bổ nghĩa cho tất cả các thành phần khác TRỪ Danh từ."
+    }
+,
+    {
+      id: "gq_37",
+      category: "dai_tu",
+      topic: "Đại từ tân ngữ",
+      question: "Đại từ tân ngữ của 'they' là từ gì?",
+      correctAnswer: "them",
+      acceptableAnswers: [
+        "them"
+      ],
+      hint: "Chủ ngữ là they ➔ tân ngữ là ...",
+      explanation: "Đại từ tân ngữ của 'they' là 'them' (Ví dụ: The manager called them)."
+    },
+    {
+      id: "gq_38",
+      category: "dai_tu",
+      topic: "Tính từ sở hữu",
+      question: "Tính từ sở hữu của 'he' là từ gì?",
+      correctAnswer: "his",
+      acceptableAnswers: [
+        "his"
+      ],
+      hint: "Của anh ấy: ... car",
+      explanation: "Tính từ sở hữu của 'he' là 'his' (Ví dụ: His presentation was great)."
+    },
+    {
+      id: "gq_39",
+      category: "dai_tu",
+      topic: "Đại từ sở hữu",
+      question: "Đại từ sở hữu của 'she' là từ gì?",
+      correctAnswer: "hers",
+      acceptableAnswers: [
+        "hers"
+      ],
+      hint: "Thêm đuôi -s vào her: ...",
+      explanation: "Đại từ sở hữu của 'she' là 'hers' (Ví dụ: My desk is clean, but hers is messy)."
+    },
+    {
+      id: "gq_40",
+      category: "dai_tu",
+      topic: "Tính từ sở hữu",
+      question: "Tính từ sở hữu (my, your, their...) bắt buộc phải có từ loại nào đi liền phía sau?",
+      correctAnswer: "danh từ",
+      acceptableAnswers: [
+        "danh từ", "danh tu", "N", "noun", "một danh từ"
+      ],
+      hint: "my + [ ? ] (book, report, car...)",
+      explanation: "Tính từ sở hữu LUÔN LUÔN phải có một Danh từ (N) đi liền phía sau (TTSH + N)."
+    },
+    {
+      id: "gq_41",
+      category: "dai_tu",
+      topic: "Đại từ sở hữu",
+      question: "Đại từ sở hữu (mine, yours, hers...) có danh từ đi kèm phía sau không?",
+      correctAnswer: "không",
+      acceptableAnswers: [
+        "không", "khong", "no", "không có", "khong co"
+      ],
+      hint: "ĐTSH đã mang sẵn nghĩa của danh từ (mine = my + N)",
+      explanation: "Đại từ sở hữu ĐỨNG ĐỘC LẬP một mình, tuyệt đối KHÔNG có danh từ đi liền phía sau."
+    },
+    {
+      id: "gq_42",
+      category: "dai_tu",
+      topic: "Đại từ phản thân",
+      question: "Cụm 'by himself' có ý nghĩa tương đương với cụm từ nào bắt đầu bằng 'on'?",
+      correctAnswer: "on his own",
+      acceptableAnswers: [
+        "on his own", "on ones own", "on one's own"
+      ],
+      hint: "on + his + ... (tự bản thân anh ấy)",
+      explanation: "by himself = on his own (tự mình, độc lập, không có ai giúp đỡ)."
+    },
+    {
+      id: "gq_43",
+      category: "dai_tu",
+      topic: "Đại từ bất định",
+      question: "Động từ theo sau các đại từ bất định (everyone, someone, nothing...) được chia ở số ít hay số nhiều?",
+      correctAnswer: "số ít",
+      acceptableAnswers: [
+        "số ít", "so it", "singular", "dạng số ít", "dang so it"
+      ],
+      hint: "Ví dụ: Everyone is / was / has...",
+      explanation: "Tất cả đại từ bất định tận cùng bằng -one, -body, -thing luôn đi với ĐỘNG TỪ SỐ ÍT."
+    },
+    {
+      id: "gq_44",
+      category: "dai_tu",
+      topic: "Đại từ bất định",
+      question: "Trong cụm 'something special', tính từ 'special' đứng trước hay đứng sau đại từ bất định 'something'?",
+      correctAnswer: "đứng sau",
+      acceptableAnswers: [
+        "đứng sau", "dung sau", "sau", "ở phía sau"
+      ],
+      hint: "something (đại từ bất định) + special (tính từ)",
+      explanation: "Quy tắc vàng: Tính từ bổ nghĩa cho Đại từ bất định thì ĐỨNG PHÍA SAU đại từ đó."
+    },
+    {
+      id: "gq_45",
+      category: "dai_tu",
+      topic: "Phân lượng",
+      question: "Từ 'another' đi kèm với danh từ đếm được số ít hay số nhiều?",
+      correctAnswer: "số ít",
+      acceptableAnswers: [
+        "số ít", "so it", "danh từ số ít", "danh tu so it", "N số ít"
+      ],
+      hint: "an + other ➔ đi với N số...",
+      explanation: "'Another' luôn đi kèm với Danh từ đếm được số ít (Ví dụ: another cup of coffee, another opportunity)."
+    },
+    {
+      id: "gq_46",
+      category: "dai_tu",
+      topic: "Phân lượng",
+      question: "Từ 'other' thường đi kèm với danh từ loại nào?",
+      correctAnswer: "danh từ số nhiều",
+      acceptableAnswers: [
+        "danh từ số nhiều", "danh tu so nhieu", "N số nhiều", "danh từ số nhiều hoặc không đếm được", "danh từ số nhiều và không đếm được"
+      ],
+      hint: "other + N_s/es (ví dụ: other employees)",
+      explanation: "'Other' thường đi với Danh từ số nhiều (other students) hoặc Danh từ không đếm được (other information)."
+    },
+    {
+      id: "gq_47",
+      category: "dai_tu",
+      topic: "Phân lượng",
+      question: "Từ 'others' (có s ở cuối) có danh từ đi kèm phía sau không?",
+      correctAnswer: "không",
+      acceptableAnswers: [
+        "không", "khong", "no", "không có", "khong co", "đứng độc lập", "dung doc lap"
+      ],
+      hint: "others = other + N_số nhiều (đã có s)",
+      explanation: "'Others' là đại từ độc lập, mang nghĩa 'những người/vật khác', KHÔNG có danh từ đi sau."
+    },
+    {
+      id: "gq_48",
+      category: "dai_tu",
+      topic: "Đại từ phản thân",
+      question: "Đại từ phản thân của 'they' là từ gì?",
+      correctAnswer: "themselves",
+      acceptableAnswers: [
+        "themselves"
+      ],
+      hint: "them + selves (số nhiều)",
+      explanation: "Đại từ phản thân của 'they' là 'themselves' (tuyệt đối không dùng theirselves)."
+    },
+    {
+      id: "gq_49",
+      category: "dai_tu",
+      topic: "Đại từ phản thân",
+      question: "Đại từ phản thân của 'we' là từ gì?",
+      correctAnswer: "ourselves",
+      acceptableAnswers: [
+        "ourselves"
+      ],
+      hint: "our + selves (số nhiều)",
+      explanation: "Đại từ phản thân của 'we' là 'ourselves'."
+    },
+    {
+      id: "gq_50",
+      category: "dai_tu",
+      topic: "Đại từ bất định",
+      question: "Trong câu phủ định hoặc câu nghi vấn, ta thường dùng đại từ bất định thuộc họ 'some-' hay 'any-'?",
+      correctAnswer: "any-",
+      acceptableAnswers: [
+        "any-", "any", "họ any", "ho any", "nhóm any"
+      ],
+      hint: "Phủ định / nghi vấn dùng: anyone, anything...",
+      explanation: "Trong câu phủ định (not) và câu hỏi nghi vấn, ưu tiên dùng đại từ thuộc họ 'any-' (anyone, anything)."
+    },
+    {
+      id: "gq_51",
+      category: "dai_tu",
+      topic: "Đại từ bất định",
+      question: "Điền từ thích hợp vào chỗ trống: 'Would you like ... to drink?' (something / anything)?",
+      correctAnswer: "something",
+      acceptableAnswers: [
+        "something"
+      ],
+      hint: "Đây là câu mời / đề nghị lịch sự, mong đợi câu trả lời 'Yes'",
+      explanation: "Dù là câu hỏi nhưng mang ý mời / đề nghị lịch sự, ta dùng 'something' (Would you like something to drink?)."
+    },
+    {
+      id: "gq_52",
+      category: "dai_tu",
+      topic: "Đại từ phản thân",
+      question: "Trong câu: 'She finished the report by ...' (cô ấy tự mình làm), điền đại từ phản thân thích hợp?",
+      correctAnswer: "herself",
+      acceptableAnswers: [
+        "herself"
+      ],
+      hint: "Chủ ngữ là 'she' ➔ by ...",
+      explanation: "Chủ ngữ 'she' tương ứng với đại từ phản thân 'herself' (by herself = tự cô ấy làm)."
     }
   ],
 

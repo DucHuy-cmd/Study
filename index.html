@@ -746,7 +746,7 @@
             <!-- Quick stats -->
             <div class="flex items-center gap-2 self-start sm:self-auto flex-shrink-0">
               <span class="px-2.5 py-1 bg-white/15 rounded-xl text-[11px] font-bold border border-white/20 flex items-center gap-1">
-                <span>📖</span> <span>5 Chuyên đề</span>
+                <span>📖</span> <span id="grammar-stat-total-topics">12 Chuyên đề</span>
               </span>
               <span class="px-2.5 py-1 bg-white/15 rounded-xl text-[11px] font-bold border border-white/20 flex items-center gap-1">
                 <span>✍️</span> <span id="grammar-stat-total-q">20 Câu hỏi</span>
@@ -1391,8 +1391,8 @@
 
 
   <!-- ================= JAVASCRIPT LOGIC ================= -->
-  <script src="toeic_course_data.js?v=29"></script>
-  <script src="toeic_grammar_data.js?v=29"></script>
+  <script src="toeic_course_data.js?v=30"></script>
+  <script src="toeic_grammar_data.js?v=30"></script>
   <script>
     /* =========================================================================
        1. DATASETS TOEIC (MỤC TIÊU 450+, 600+, COLLOCATIONS PART 5)
@@ -4388,6 +4388,7 @@ let currentSynonymItem = null;
     globalState.activeTheoryTopicId = 'all';
 
     globalState.activePracticeCategory = 'all';
+    globalState.pronounBlankCols = new Set(['object']);
 
     function initGrammarModuleState() {
       if (globalState.grammarQuestions.length === 0) {
@@ -4450,6 +4451,10 @@ let currentSynonymItem = null;
         if (descEl) descEl.textContent = TOEIC_GRAMMAR_DATA.description || 'Lý thuyết bài giảng & Luyện gõ phản xạ';
       }
       if (totalQEl) totalQEl.textContent = globalState.grammarQuestions.length + ' Câu hỏi';
+      const totalTopicsEl = document.getElementById('grammar-stat-total-topics');
+      if (totalTopicsEl && typeof TOEIC_GRAMMAR_DATA !== 'undefined' && TOEIC_GRAMMAR_DATA.theoryTopics) {
+        totalTopicsEl.textContent = TOEIC_GRAMMAR_DATA.theoryTopics.length + ' Chuyên đề';
+      }
 
       switchGrammarSubTab(globalState.currentGrammarSubTab || 'practice');
     }
@@ -4514,11 +4519,13 @@ let currentSynonymItem = null;
         nav.innerHTML = '';
         const countDong = allQuestions.filter(q => (q.category || 'dong_danh_tu') === 'dong_danh_tu').length;
         const countTinh = allQuestions.filter(q => q.category === 'tinh_trang_tu').length;
+        const countDaiTu = allQuestions.filter(q => q.category === 'dai_tu').length;
 
         const catOptions = [
           { id: 'all', label: `Tất cả (${allQuestions.length})` },
           { id: 'dong_danh_tu', label: `📘 Động danh từ (${countDong})` },
-          { id: 'tinh_trang_tu', label: `📗 Tính từ & Trạng từ (${countTinh})` }
+          { id: 'tinh_trang_tu', label: `📗 Tính từ & Trạng từ (${countTinh})` },
+          { id: 'dai_tu', label: `📙 Đại từ & Bất định (${countDaiTu})` }
         ];
 
         catOptions.forEach(opt => {
@@ -4874,6 +4881,10 @@ let currentSynonymItem = null;
 
         container.appendChild(card);
       });
+
+      if (document.getElementById('interactive-pronoun-tbody')) {
+        renderPronounTableContent();
+      }
     }
 
     function toggleGrammarTheoryCard(topicId) {
@@ -4899,6 +4910,9 @@ let currentSynonymItem = null;
 
     function filterTheoryCategory(catId) {
       globalState.activeTheoryCategory = catId;
+      if (catId === 'dai_tu') {
+        globalState.collapsedTheoryCards['topic_bang_dai_tu_tuong_tac'] = true;
+      }
       renderGrammarTheoryTopics();
     }
 
@@ -4908,6 +4922,277 @@ let currentSynonymItem = null;
         globalState.collapsedTheoryCards[topicId] = true;
       }
       renderGrammarTheoryTopics();
+    }
+
+    // --- PHÂN HỆ BẢNG ĐẠI TỪ TƯƠNG TÁC (PRONOUN INTERACTIVE TABLE) ---
+    function renderPronounTableContent() {
+      const tbody = document.getElementById('interactive-pronoun-tbody');
+      if (!tbody) return;
+
+      if (!globalState.pronounBlankCols || globalState.pronounBlankCols.size === 0) {
+        globalState.pronounBlankCols = new Set(['object']);
+      }
+
+      const cols = [
+        { key: 'subject', label: '1. Chủ ngữ (S)' },
+        { key: 'object', label: '2. Tân ngữ (O)' },
+        { key: 'posAdj', label: '3. Tính từ sở hữu' },
+        { key: 'posPro', label: '4. Đại từ sở hữu' },
+        { key: 'reflexive', label: '5. Phản thân' }
+      ];
+
+      // Đồng bộ trạng thái checkbox
+      cols.forEach(c => {
+        const chk = document.getElementById('chk-col-' + c.key);
+        if (chk) chk.checked = globalState.pronounBlankCols.has(c.key);
+      });
+
+      const data = (typeof TOEIC_GRAMMAR_DATA !== 'undefined' && Array.isArray(TOEIC_GRAMMAR_DATA.pronounTableData))
+        ? TOEIC_GRAMMAR_DATA.pronounTableData
+        : [];
+
+      tbody.innerHTML = '';
+      data.forEach((row, rIdx) => {
+        const tr = document.createElement('tr');
+        tr.className = (rIdx % 2 === 0 ? "bg-white" : "bg-slate-50/70") + " hover:bg-blue-50/30 transition-colors";
+
+        let trHtml = `<td class="p-2 sm:p-2.5 font-bold text-slate-700 text-left align-middle whitespace-nowrap bg-slate-50/80">${row.person}</td>`;
+
+        cols.forEach(c => {
+          const expectedVal = row[c.key] || '';
+          if (globalState.pronounBlankCols.has(c.key)) {
+            trHtml += `
+              <td class="p-1 sm:p-2 align-middle">
+                <input 
+                  type="text" 
+                  autocomplete="off" 
+                  autocapitalize="off" 
+                  spellcheck="false" 
+                  class="pronoun-table-cell w-full min-w-[70px] max-w-[105px] mx-auto px-2 py-1.5 text-center font-extrabold text-xs sm:text-sm rounded-xl border-2 border-slate-300 bg-white text-slate-800 placeholder-slate-300 focus:border-blue-500 focus:outline-none transition-colors shadow-2xs" 
+                  data-row="${rIdx}" 
+                  data-col="${c.key}" 
+                  data-expected="${expectedVal}" 
+                  placeholder="..." 
+                  oninput="onPronounCellInput(this)" 
+                  onkeydown="onPronounCellKeyDown(event, this)"
+                >
+              </td>`;
+          } else {
+            trHtml += `
+              <td class="p-2 sm:p-2.5 font-bold text-slate-800 text-center align-middle whitespace-nowrap">
+                <span class="inline-block px-2.5 py-1 rounded-lg bg-slate-100 text-slate-800 text-xs sm:text-sm font-bold">${expectedVal}</span>
+              </td>`;
+          }
+        });
+
+        tr.innerHTML = trHtml;
+        tbody.appendChild(tr);
+      });
+
+      updatePronounScoreBadge();
+    }
+
+    function setPronounColumnPreset(preset) {
+      if (!globalState.pronounBlankCols) {
+        globalState.pronounBlankCols = new Set();
+      }
+      globalState.pronounBlankCols.clear();
+
+      const core4Cols = ['subject', 'object', 'posAdj', 'posPro'];
+      const allCols = ['subject', 'object', 'posAdj', 'posPro', 'reflexive'];
+
+      if (preset === 'subject') {
+        globalState.pronounBlankCols.add('subject');
+      } else if (preset === 'object') {
+        globalState.pronounBlankCols.add('object');
+      } else if (preset === 'posAdj') {
+        globalState.pronounBlankCols.add('posAdj');
+      } else if (preset === 'posPro') {
+        globalState.pronounBlankCols.add('posPro');
+      } else if (preset === 'reflexive') {
+        globalState.pronounBlankCols.add('reflexive');
+      } else if (preset === 'random1') {
+        const pick = core4Cols[Math.floor(Math.random() * core4Cols.length)];
+        globalState.pronounBlankCols.add(pick);
+      } else if (preset === 'random2') {
+        const shuffled = [...core4Cols].sort(() => Math.random() - 0.5);
+        globalState.pronounBlankCols.add(shuffled[0]);
+        globalState.pronounBlankCols.add(shuffled[1]);
+      } else if (preset === 'all4') {
+        core4Cols.forEach(c => globalState.pronounBlankCols.add(c));
+      } else if (preset === 'all5') {
+        allCols.forEach(c => globalState.pronounBlankCols.add(c));
+      }
+
+      document.querySelectorAll('.pronoun-preset-btn').forEach(btn => {
+        if (btn.dataset.preset === preset) {
+          btn.classList.add('ring-2', 'ring-indigo-500', 'bg-indigo-100', 'text-indigo-900');
+        } else {
+          btn.classList.remove('ring-2', 'ring-indigo-500', 'bg-indigo-100', 'text-indigo-900');
+        }
+      });
+
+      renderPronounTableContent();
+    }
+
+    function togglePronounCustomCol(colKey) {
+      if (!globalState.pronounBlankCols) {
+        globalState.pronounBlankCols = new Set(['object']);
+      }
+      if (globalState.pronounBlankCols.has(colKey)) {
+        if (globalState.pronounBlankCols.size > 1) {
+          globalState.pronounBlankCols.delete(colKey);
+        } else {
+          const chk = document.getElementById('chk-col-' + colKey);
+          if (chk) chk.checked = true;
+          return;
+        }
+      } else {
+        globalState.pronounBlankCols.add(colKey);
+      }
+
+      document.querySelectorAll('.pronoun-preset-btn').forEach(btn => {
+        btn.classList.remove('ring-2', 'ring-indigo-500', 'bg-indigo-100', 'text-indigo-900');
+      });
+
+      renderPronounTableContent();
+    }
+
+    function onPronounCellInput(inputElem) {
+      const val = inputElem.value.trim().toLowerCase();
+      const expected = (inputElem.dataset.expected || '').trim().toLowerCase();
+
+      inputElem.classList.remove('border-emerald-500', 'bg-emerald-50', 'text-emerald-900', 'ring-2', 'ring-emerald-300', 'border-rose-500', 'bg-rose-50', 'text-rose-900', 'ring-2', 'ring-rose-300', 'border-blue-400', 'bg-blue-50/40', 'text-blue-900', 'border-slate-300', 'bg-white', 'text-slate-800', 'pronoun-cell-correct', 'pronoun-cell-wrong');
+
+      if (!val) {
+        inputElem.classList.add('border-slate-300', 'bg-white', 'text-slate-800');
+        updatePronounScoreBadge();
+        return;
+      }
+
+      if (val === expected) {
+        if (!inputElem.dataset.wasCorrect) {
+          playTone('correct');
+          inputElem.dataset.wasCorrect = '1';
+        }
+        delete inputElem.dataset.wasWrong;
+        inputElem.classList.add('border-emerald-500', 'bg-emerald-50', 'text-emerald-900', 'ring-2', 'ring-emerald-300', 'pronoun-cell-correct');
+      } else {
+        delete inputElem.dataset.wasCorrect;
+        if (expected.startsWith(val)) {
+          inputElem.classList.add('border-blue-400', 'bg-blue-50/40', 'text-blue-900');
+        } else {
+          if (!inputElem.dataset.wasWrong) {
+            playTone('wrong');
+            inputElem.dataset.wasWrong = '1';
+          }
+          inputElem.classList.add('border-rose-500', 'bg-rose-50', 'text-rose-900', 'ring-2', 'ring-rose-300', 'pronoun-cell-wrong');
+        }
+      }
+      updatePronounScoreBadge();
+    }
+
+    function onPronounCellKeyDown(e, inputElem) {
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        const val = inputElem.value.trim().toLowerCase();
+        const expected = (inputElem.dataset.expected || '').trim().toLowerCase();
+
+        inputElem.classList.remove('border-emerald-500', 'bg-emerald-50', 'text-emerald-900', 'ring-2', 'ring-emerald-300', 'border-rose-500', 'bg-rose-50', 'text-rose-900', 'ring-2', 'ring-rose-300', 'border-blue-400', 'bg-blue-50/40', 'text-blue-900', 'border-slate-300', 'bg-white', 'text-slate-800', 'pronoun-cell-correct', 'pronoun-cell-wrong');
+
+        if (val === expected) {
+          playTone('correct');
+          inputElem.classList.add('border-emerald-500', 'bg-emerald-50', 'text-emerald-900', 'ring-2', 'ring-emerald-300', 'pronoun-cell-correct');
+        } else {
+          playTone('wrong');
+          inputElem.classList.add('border-rose-500', 'bg-rose-50', 'text-rose-900', 'ring-2', 'ring-rose-300', 'pronoun-cell-wrong');
+        }
+        updatePronounScoreBadge();
+
+        const tbody = document.getElementById('interactive-pronoun-tbody');
+        if (tbody) {
+          const inputs = Array.from(tbody.querySelectorAll('.pronoun-table-cell'));
+          const currIdx = inputs.indexOf(inputElem);
+          if (currIdx !== -1 && currIdx < inputs.length - 1) {
+            inputs[currIdx + 1].focus();
+            inputs[currIdx + 1].select();
+          }
+        }
+      }
+    }
+
+    function checkAllPronounInputs() {
+      const tbody = document.getElementById('interactive-pronoun-tbody');
+      if (!tbody) return;
+      const inputs = Array.from(tbody.querySelectorAll('.pronoun-table-cell'));
+      if (inputs.length === 0) return;
+
+      let allCorrect = true;
+      let hasWrong = false;
+
+      inputs.forEach(input => {
+        const val = input.value.trim().toLowerCase();
+        const expected = (input.dataset.expected || '').trim().toLowerCase();
+
+        input.classList.remove('border-emerald-500', 'bg-emerald-50', 'text-emerald-900', 'ring-2', 'ring-emerald-300', 'border-rose-500', 'bg-rose-50', 'text-rose-900', 'ring-2', 'ring-rose-300', 'border-blue-400', 'bg-blue-50/40', 'text-blue-900', 'border-slate-300', 'bg-white', 'text-slate-800', 'pronoun-cell-correct', 'pronoun-cell-wrong');
+
+        if (val && val === expected) {
+          input.classList.add('border-emerald-500', 'bg-emerald-50', 'text-emerald-900', 'ring-2', 'ring-emerald-300', 'pronoun-cell-correct');
+        } else {
+          allCorrect = false;
+          hasWrong = true;
+          input.classList.add('border-rose-500', 'bg-rose-50', 'text-rose-900', 'ring-2', 'ring-rose-300', 'pronoun-cell-wrong');
+        }
+      });
+
+      updatePronounScoreBadge();
+
+      if (allCorrect) {
+        playTone('correct');
+        if (typeof showToast === 'function') {
+          showToast('Xuất sắc! Bạn đã điền đúng toàn bộ các ô đại từ! 🎉');
+        }
+      } else if (hasWrong) {
+        playTone('wrong');
+      }
+    }
+
+    function revealAllPronounInputs() {
+      const tbody = document.getElementById('interactive-pronoun-tbody');
+      if (!tbody) return;
+      const inputs = Array.from(tbody.querySelectorAll('.pronoun-table-cell'));
+      inputs.forEach(input => {
+        input.value = input.dataset.expected || '';
+        input.classList.remove('border-rose-500', 'bg-rose-50', 'text-rose-900', 'ring-rose-300', 'border-blue-400', 'bg-blue-50/40', 'border-slate-300', 'bg-white', 'pronoun-cell-wrong');
+        input.classList.add('border-emerald-500', 'bg-emerald-50', 'text-emerald-900', 'ring-2', 'ring-emerald-300', 'pronoun-cell-correct');
+      });
+      updatePronounScoreBadge();
+      playTone('correct');
+    }
+
+    function resetPronounTable() {
+      const tbody = document.getElementById('interactive-pronoun-tbody');
+      if (!tbody) return;
+      const inputs = Array.from(tbody.querySelectorAll('.pronoun-table-cell'));
+      inputs.forEach(input => {
+        input.value = '';
+        delete input.dataset.wasCorrect;
+        delete input.dataset.wasWrong;
+        input.className = "pronoun-table-cell w-full min-w-[70px] max-w-[105px] mx-auto px-2 py-1.5 text-center font-extrabold text-xs sm:text-sm rounded-xl border-2 border-slate-300 bg-white text-slate-800 placeholder-slate-300 focus:border-blue-500 focus:outline-none transition-colors shadow-2xs";
+      });
+      updatePronounScoreBadge();
+      if (inputs[0]) inputs[0].focus();
+    }
+
+    function updatePronounScoreBadge() {
+      const tbody = document.getElementById('interactive-pronoun-tbody');
+      if (!tbody) return;
+      const inputs = tbody.querySelectorAll('.pronoun-table-cell');
+      const correct = tbody.querySelectorAll('.pronoun-cell-correct').length;
+      const correctEl = document.getElementById('pronoun-correct-count');
+      const totalEl = document.getElementById('pronoun-total-count');
+      if (correctEl) correctEl.textContent = correct;
+      if (totalEl) totalEl.textContent = inputs.length;
     }
 
     // --- SUB-TAB 3: NẠP DỮ LIỆU & QUẢN LÝ ---
