@@ -7,7 +7,7 @@ var TOEIC_GRAMMAR_DATA = {
   unitId: "unit_5_simple_sentences_and_nouns",
   unitTitle: "Unit 5: Ngữ Pháp Cốt Lõi TOEIC",
   unitSubtitle: "Câu Đơn, Danh Từ, Tính Từ, Trạng Từ & Đại Từ (Part 5)",
-  description: "Toàn bộ lý thuyết bài giảng: 3 mẫu câu đơn, Động danh từ, Tính từ & Trạng từ, Bảng 4 loại Đại từ tương tác, Đại từ bất định & Luyện gõ phản xạ.",
+  description: "Toàn bộ lý thuyết bài giảng: 3 mẫu câu đơn, Động danh từ, Tính từ & Trạng từ, Đại từ & Bất định, và Unit 5.3 Giới từ & Liên từ.",
 
   // 1. NỘI DUNG LÝ THUYẾT (5 CHUYÊN ĐỀ BÀI HỌC TỪ 6 TRANG ẢNH)
   // 1.1 DỮ LIỆU BẢNG ĐẠI TỪ TƯƠNG TÁC
@@ -1308,6 +1308,363 @@ var TOEIC_GRAMMAR_DATA = {
         </div>
       `
     }
+,
+    {
+      id: "topic_gioi_tu_dinh_nghia_vai_tro",
+      category: "gioi_lien_tu",
+      categoryLabel: "📕 Giới từ & Liên từ",
+      icon: "🧭",
+      title: "1. Giới Từ (Prepositions) - Công Thức & 9 Nhóm Bổ Sung Thông Tin",
+      badge: "Unit 5.3 • Page 101-102",
+      contentHtml: `
+        <div class="space-y-4 text-xs sm:text-sm text-slate-700 leading-relaxed">
+          <!-- I. Định nghĩa Giới từ -->
+          <div class="p-3.5 bg-blue-50/80 rounded-2xl border border-blue-200 space-y-2">
+            <h5 class="font-extrabold text-blue-950 flex items-center gap-1.5">
+              <span>📌</span> <span>I. Định nghĩa & Công thức Cụm giới từ:</span>
+            </h5>
+            <div class="p-2.5 bg-white rounded-xl border border-blue-200 font-mono font-black text-blue-900 text-center text-xs sm:text-sm">
+              Giới từ + NP / V-ing / N ➔ Cụm giới từ
+            </div>
+            <ul class="list-disc list-inside text-xs space-y-1 text-slate-700">
+              <li>Giới từ thường đi kèm theo <strong>Cụm danh từ (NP)</strong> hoặc <strong>Danh động từ (V-ing)</strong>, tạo thành cụm giới từ.</li>
+              <li>Cụm giới từ bổ sung thêm ý nghĩa cho các thành phần trong câu.</li>
+              <li><strong>Example 01:</strong> <em>They are going to attend a meeting <strong>at 9 AM</strong>.</em> (Làm rõ thời gian của cuộc họp).</li>
+            </ul>
+          </div>
+
+          <!-- II. Vai trò của Giới từ: 9 nhóm nghĩa -->
+          <div class="p-3.5 bg-white rounded-2xl border border-slate-200 space-y-2.5">
+            <h5 class="font-extrabold text-slate-900 flex items-center gap-1.5">
+              <span>📋</span> <span>II. Bảng 9 Nhóm Cụm Giới Từ Thường Gặp Trong TOEIC:</span>
+            </h5>
+            <div class="overflow-x-auto rounded-2xl border border-slate-200 shadow-2xs">
+              <table class="w-full text-xs text-left border-collapse bg-white">
+                <thead class="bg-slate-100 text-slate-800 font-bold border-b border-slate-200">
+                  <tr>
+                    <th class="p-2.5 w-1/4 min-w-[125px]">Bổ sung thông tin về</th>
+                    <th class="p-2.5">Các cụm giới từ điển hình & Ghi chú bài giảng</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100">
+                  <!-- 1. Thời gian -->
+                  <tr class="hover:bg-blue-50/30">
+                    <td class="p-2.5 font-extrabold text-blue-900 bg-slate-50/70 align-top">1. Thời gian</td>
+                    <td class="p-2.5 space-y-1">
+                      <div>• <strong>At</strong> noon; <strong>At</strong> 9 A.M. <span class="text-blue-700 font-semibold">(giờ cụ thể)</span></div>
+                      <div>• <strong>On</strong> Monday; <strong>On</strong> January 1<sup>st</sup> <span class="text-blue-700 font-semibold">(ngày / thứ)</span></div>
+                      <div>• <strong>In</strong> the morning; <strong>In</strong> February; <strong>In</strong> 2025 <span class="text-blue-700 font-semibold">(buổi, tháng, năm, thế kỷ)</span></div>
+                      <div>• <strong>Before</strong> the meeting; <strong>After</strong> lunch; <strong>By</strong> 5 P.M. <span class="text-blue-700 font-semibold">(trước 5h chiều)</span></div>
+                      <div>• <strong>Since</strong> yesterday <span class="text-indigo-700 font-semibold">(từ hôm qua)</span>; <strong>For</strong> two days <span class="text-indigo-700 font-semibold">(trong 2 ngày — thời gian + số)</span></div>
+                      <div>• <strong>During</strong> Christmas time <span class="text-indigo-700 font-semibold">(trong suốt)</span>; <strong>Till/Until</strong> next Friday <span class="text-indigo-700 font-semibold">(cho đến khi)</span></div>
+                    </td>
+                  </tr>
+
+                  <!-- 2. Nơi chốn -->
+                  <tr class="hover:bg-emerald-50/30">
+                    <td class="p-2.5 font-extrabold text-emerald-900 bg-slate-50/70 align-top">2. Nơi chốn</td>
+                    <td class="p-2.5 space-y-1">
+                      <div>• <strong>At</strong> the office <span class="text-emerald-700 font-semibold">(tại VP)</span>; <strong>On</strong> the highway <span class="text-emerald-700 font-semibold">(trên đường cao tốc)</span>; <strong>In</strong> Vietnam; <strong>In</strong> Europe</div>
+                      <div>• <strong>On</strong> the table <span class="text-emerald-700 font-semibold">(trên bàn — có tiếp xúc)</span> vs <strong>Over/above</strong> the head <span class="text-emerald-700 font-semibold">(bên trên — không tiếp xúc)</span></div>
+                      <div>• <strong>Under/underneath</strong> the desk <span class="text-emerald-700 font-semibold">(dưới bàn)</span>; <strong>Below</strong> this line <span class="text-emerald-700 font-semibold">(dưới dòng này)</span></div>
+                      <div>• <strong>Near</strong> the entrance <span class="text-emerald-700 font-semibold">(gần lối vào)</span>; <strong>By</strong> the truck <span class="text-emerald-700 font-semibold">(bên cạnh xe tải)</span></div>
+                      <div>• <strong>Between</strong> the bank and the bookstore <span class="text-emerald-700 font-semibold">(giữa 2 vật)</span> vs <strong>Among</strong> the trees <span class="text-emerald-700 font-semibold">(giữa nhiều cái cây, từ 3 trở lên / ghi chú: 2↑)</span></div>
+                    </td>
+                  </tr>
+
+                  <!-- 3. Phương hướng -->
+                  <tr class="hover:bg-amber-50/30">
+                    <td class="p-2.5 font-extrabold text-amber-900 bg-slate-50/70 align-top">3. Phương hướng</td>
+                    <td class="p-2.5 space-y-1">
+                      <div>• <strong>To</strong> the meeting room <span class="text-amber-800 font-semibold">(đến phòng họp)</span>; <strong>Into</strong> the building <span class="text-amber-800 font-semibold">(vào trong)</span>; <strong>Onto</strong> the stage <span class="text-amber-800 font-semibold">(lên sân khấu)</span></div>
+                      <div>• <strong>Out of</strong> the office <span class="text-amber-800 font-semibold">(ra khỏi)</span>; <strong>Toward</strong> the exit <span class="text-amber-800 font-semibold">(hướng về)</span></div>
+                    </td>
+                  </tr>
+
+                  <!-- 4. Cách thức -->
+                  <tr class="hover:bg-purple-50/30">
+                    <td class="p-2.5 font-extrabold text-purple-900 bg-slate-50/70 align-top">4. Cách thức</td>
+                    <td class="p-2.5 space-y-1">
+                      <div>• <strong>By</strong> email <span class="text-purple-700 font-semibold">(bằng/qua email)</span>; <strong>With</strong> care <span class="text-purple-700 font-semibold">(với sự cẩn thận)</span></div>
+                      <div>• <strong>Through</strong> hard work <span class="text-purple-700 font-semibold">(bằng sự chăm chỉ)</span>; <strong>By means of</strong> a new strategy <span class="text-purple-700 font-semibold">(bằng cách)</span></div>
+                    </td>
+                  </tr>
+
+                  <!-- 5. Quan hệ, đối tượng -->
+                  <tr class="hover:bg-indigo-50/30">
+                    <td class="p-2.5 font-extrabold text-indigo-900 bg-slate-50/70 align-top">5. Quan hệ, đối tượng</td>
+                    <td class="p-2.5 space-y-1">
+                      <div>• <strong>In terms of</strong> cost / <strong>With regard to</strong> the proposal <span class="text-indigo-700 font-semibold">(liên quan tới)</span></div>
+                      <div>• <strong>According to</strong> company policy <span class="text-indigo-700 font-semibold">(theo chính sách)</span></div>
+                      <div>• <strong>For</strong> the new employee <span class="text-indigo-700 font-semibold">(dành cho)</span>; <strong>To</strong> his supervisor <span class="text-indigo-700 font-semibold">(gửi đến)</span>; <strong>With</strong> the package <span class="text-indigo-700 font-semibold">(với)</span></div>
+                    </td>
+                  </tr>
+
+                  <!-- 6. Mục đích -->
+                  <tr class="hover:bg-teal-50/30">
+                    <td class="p-2.5 font-extrabold text-teal-900 bg-slate-50/70 align-top">6. Mục đích</td>
+                    <td class="p-2.5 space-y-1">
+                      <div>• <strong>For the sake of</strong> clarity <span class="text-teal-700 font-semibold">(để cho rõ ràng)</span>; <strong>With the aim of</strong> increasing sales <span class="text-teal-700 font-semibold">(với mục đích)</span></div>
+                      <div>• <strong>In order to</strong> meet the deadline <span class="text-teal-700 font-semibold">(= to + V<sub>o</sub>: để làm gì)</span></div>
+                    </td>
+                  </tr>
+
+                  <!-- 7. Nhân - quả -->
+                  <tr class="hover:bg-rose-50/30">
+                    <td class="p-2.5 font-extrabold text-rose-900 bg-slate-50/70 align-top">7. Nhân - quả</td>
+                    <td class="p-2.5">
+                      <strong>Because of</strong> the delay; <strong>Due to</strong> unforeseen circumstances; <strong>On account of</strong> the weather <span class="text-rose-700 font-semibold">(vì + NP/V-ing)</span>
+                    </td>
+                  </tr>
+
+                  <!-- 8. Nhượng bộ -->
+                  <tr class="hover:bg-orange-50/30">
+                    <td class="p-2.5 font-extrabold text-orange-900 bg-slate-50/70 align-top">8. Nhượng bộ</td>
+                    <td class="p-2.5">
+                      <strong>Despite</strong> the difficulties; <strong>In spite of</strong> the rain <span class="text-orange-700 font-semibold">(mặc dù + NP/V-ing)</span>
+                    </td>
+                  </tr>
+
+                  <!-- 9. Điều kiện -->
+                  <tr class="hover:bg-slate-50">
+                    <td class="p-2.5 font-extrabold text-slate-900 bg-slate-50/70 align-top">9. Điều kiện / Ngoại trừ</td>
+                    <td class="p-2.5">
+                      <strong>In case of</strong> emergency <span class="text-slate-700 font-semibold">(trong trường hợp khẩn cấp)</span>; <strong>Except for</strong> holidays <span class="text-slate-700 font-semibold">(ngoại trừ)</span>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Exercise 01 & 03 + Lưu ý 'to' -->
+          <div class="p-3.5 bg-amber-50/80 rounded-2xl border border-amber-200 space-y-2 text-xs">
+            <h5 class="font-extrabold text-amber-950 flex items-center gap-1.5">
+              <span>📝</span> <span>Bài Tập Thực Hành & Lưu Ý Chữ "to" (Page 102):</span>
+            </h5>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
+              <div class="p-2 bg-white rounded-xl border border-amber-100"><strong>1. in New York</strong> ➔ Địa điểm</div>
+              <div class="p-2 bg-white rounded-xl border border-amber-100"><strong>2. during the campaign</strong> ➔ Thời gian</div>
+              <div class="p-2 bg-white rounded-xl border border-amber-100"><strong>3. in detail</strong> ➔ Cách thức</div>
+              <div class="p-2 bg-white rounded-xl border border-amber-100"><strong>4. on Monday</strong> ➔ Thời gian</div>
+              <div class="p-2 bg-white rounded-xl border border-amber-100"><strong>5. Despite the high costs</strong> ➔ So sánh nhượng bộ</div>
+              <div class="p-2 bg-white rounded-xl border border-amber-100"><strong>6. on the reimbursement process</strong> <em>(quy trình hoàn tiền)</em> ➔ Đối tượng</div>
+            </div>
+            <div class="p-2.5 bg-white rounded-xl border border-amber-300 text-amber-950">
+              <strong>⚠️ Lưu ý phân biệt "to" có 2 loại:</strong><br>
+              1) <code>to + V<sub>o</sub></code> (chỉ mục đích: <em>để làm gì</em>).<br>
+              2) Giới từ <code>to + NP / V-ing</code> (chỉ phương hướng/đối tượng: <em>tới, đối với</em> — VD: <em>look forward to V-ing, dedicated to NP</em>).
+            </div>
+          </div>
+        </div>
+      `
+    },
+    {
+      id: "topic_lien_tu_7_quan_he_va_phan_loai",
+      category: "gioi_lien_tu",
+      categoryLabel: "📕 Giới từ & Liên từ",
+      icon: "🔗",
+      title: "2. Liên Từ (Conjunctions) - 7 Quan Hệ & Liên Từ Kết Hợp / Tương Quan",
+      badge: "Unit 5.3 • Page 106",
+      contentHtml: `
+        <div class="space-y-4 text-xs sm:text-sm text-slate-700 leading-relaxed">
+          <!-- 7 Quan hệ ý nghĩa -->
+          <div class="p-3.5 bg-indigo-50/80 rounded-2xl border border-indigo-200 space-y-2">
+            <h5 class="font-extrabold text-indigo-950 flex items-center gap-1.5">
+              <span>🎯</span> <span>7 Quan Hệ Ý Nghĩa Của Liên Từ Trong Câu:</span>
+            </h5>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-xs">
+              <div class="p-2 bg-white rounded-xl border border-indigo-100"><strong>1. Quan hệ thời gian:</strong> Once, when, while, before, after, until, by the time...</div>
+              <div class="p-2 bg-white rounded-xl border border-indigo-100"><strong>2. Quan hệ nhân quả:</strong> Because, since, as, now that, for, so, therefore...</div>
+              <div class="p-2 bg-white rounded-xl border border-indigo-100"><strong>3. Quan hệ điều kiện:</strong> If, unless, as long as, providing that, otherwise...</div>
+              <div class="p-2 bg-white rounded-xl border border-indigo-100"><strong>4. Quan hệ lựa chọn:</strong> Or, nor, either...or, neither...nor, whether...or</div>
+              <div class="p-2 bg-white rounded-xl border border-indigo-100"><strong>5. Quan hệ bổ sung:</strong> And, not only...but also, both...and, besides, moreover...</div>
+              <div class="p-2 bg-white rounded-xl border border-indigo-100"><strong>6. Quan hệ tương phản:</strong> While, whereas, on the other hand, but...</div>
+              <div class="p-2 bg-white rounded-xl border border-indigo-100 sm:col-span-2"><strong>7. Quan hệ nhượng bộ:</strong> Although, even though, though, however, nevertheless, yet...</div>
+            </div>
+          </div>
+
+          <!-- Liên từ kết hợp (FANBOYS) -->
+          <div class="p-3.5 bg-white rounded-2xl border border-slate-200 space-y-2">
+            <h5 class="font-extrabold text-slate-900 flex items-center gap-1.5">
+              <span>⚡</span> <span>1. Liên Từ Kết Hợp (FANBOYS):</span>
+            </h5>
+            <div class="overflow-x-auto rounded-xl border border-slate-200">
+              <table class="w-full text-xs text-left border-collapse">
+                <thead class="bg-slate-100 text-slate-800 font-bold">
+                  <tr>
+                    <th class="p-2">Liên từ</th>
+                    <th class="p-2">Nghĩa</th>
+                    <th class="p-2">Ví dụ bài giảng & Quan hệ</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100">
+                  <tr>
+                    <td class="p-2 font-mono font-bold text-blue-700">for</td>
+                    <td class="p-2 font-semibold">vì</td>
+                    <td class="p-2">She cannot join the party, <strong>for</strong> her schedule is tight <em>(bận)</em>. <span class="text-indigo-700 font-bold">(Nhân quả)</span></td>
+                  </tr>
+                  <tr>
+                    <td class="p-2 font-mono font-bold text-blue-700">so</td>
+                    <td class="p-2 font-semibold">vì vậy</td>
+                    <td class="p-2">He is very hard working, <strong>so</strong> he deserves it. <span class="text-indigo-700 font-bold">(Nhân quả)</span></td>
+                  </tr>
+                  <tr>
+                    <td class="p-2 font-mono font-bold text-rose-700">but</td>
+                    <td class="p-2 font-semibold">nhưng</td>
+                    <td class="p-2">He is poor <em>(nghèo)</em> <strong>but</strong> kind-hearted. <span class="text-rose-700 font-bold">(Tương phản)</span></td>
+                  </tr>
+                  <tr>
+                    <td class="p-2 font-mono font-bold text-rose-700">yet</td>
+                    <td class="p-2 font-semibold">nhưng</td>
+                    <td class="p-2">He is poor <strong>yet</strong> kind-hearted. <span class="text-rose-700 font-bold">(Tương phản / Nhượng bộ)</span></td>
+                  </tr>
+                  <tr>
+                    <td class="p-2 font-mono font-bold text-emerald-700">and</td>
+                    <td class="p-2 font-semibold">và</td>
+                    <td class="p-2">I love cats <strong>and</strong> dogs. <span class="text-emerald-700 font-bold">(Bổ sung)</span></td>
+                  </tr>
+                  <tr>
+                    <td class="p-2 font-mono font-bold text-amber-700">or</td>
+                    <td class="p-2 font-semibold">hoặc</td>
+                    <td class="p-2">You can go there by train <strong>or</strong> by airplane. <span class="text-amber-700 font-bold">(Lựa chọn)</span></td>
+                  </tr>
+                  <tr>
+                    <td class="p-2 font-mono font-bold text-amber-700">nor</td>
+                    <td class="p-2 font-semibold">cũng không</td>
+                    <td class="p-2">You can't go there by train <strong>nor</strong> by airplane. <span class="text-amber-700 font-bold">(Lựa chọn phủ định)</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Liên từ tương quan -->
+          <div class="p-3.5 bg-purple-50/70 rounded-2xl border border-purple-200 space-y-2">
+            <h5 class="font-extrabold text-purple-950 flex items-center gap-1.5">
+              <span>🤝</span> <span>2. Liên Từ Tương Quan (Đi theo cặp song song):</span>
+            </h5>
+            <div class="space-y-1.5 text-xs">
+              <div class="p-2 bg-white rounded-xl border border-purple-100">
+                <strong class="text-purple-800 font-mono">not only ... but also</strong> <em>(không chỉ ... mà còn)</em> — <span class="text-emerald-700 font-bold">Bổ sung</span><br>
+                <em>I like playing <strong>not only</strong> soccer <strong>but also</strong> volleyball.</em>
+              </div>
+              <div class="p-2 bg-white rounded-xl border border-purple-100">
+                <strong class="text-purple-800 font-mono">both ... and</strong> <em>(cả 2 ... và)</em> — <span class="text-emerald-700 font-bold">Bổ sung</span><br>
+                <em><strong>Both</strong> me <strong>and</strong> my friends like trekking.</em>
+              </div>
+              <div class="p-2 bg-white rounded-xl border border-purple-100">
+                <strong class="text-purple-800 font-mono">either ... or</strong> <em>(hoặc là ... hoặc là)</em> — <span class="text-amber-700 font-bold">Lựa chọn</span><br>
+                <em>I want to <strong>either</strong> travel to the sea <strong>or</strong> the mountain.</em>
+              </div>
+              <div class="p-2 bg-white rounded-xl border border-purple-100">
+                <strong class="text-purple-800 font-mono">neither ... nor</strong> <em>(không ... cũng không)</em> — <span class="text-amber-700 font-bold">Lựa chọn phủ định</span><br>
+                <em>He likes <strong>neither</strong> pizza <strong>nor</strong> chicken.</em>
+              </div>
+              <div class="p-2 bg-white rounded-xl border border-purple-100">
+                <strong class="text-purple-800 font-mono">whether ... or</strong> <em>(liệu ... hay)</em> — <span class="text-amber-700 font-bold">Lựa chọn</span><br>
+                <em>I haven't decided <strong>whether</strong> to eat chicken <strong>or</strong> steak for dinner.</em>
+              </div>
+            </div>
+          </div>
+        </div>
+      `
+    },
+    {
+      id: "topic_lien_tu_phu_thuoc_trang_tu_lien_ket",
+      category: "gioi_lien_tu",
+      categoryLabel: "📕 Giới từ & Liên từ",
+      icon: "⚖️",
+      title: "3. Liên Từ Phụ Thuộc, Trạng Từ Liên Kết & Bẫy Giới Từ vs Liên Từ",
+      badge: "Unit 5.3 • Page 107",
+      contentHtml: `
+        <div class="space-y-4 text-xs sm:text-sm text-slate-700 leading-relaxed">
+          <!-- Bẫy kinh điển Part 5 -->
+          <div class="p-4 bg-gradient-to-r from-rose-600 to-orange-600 rounded-3xl text-white shadow-md space-y-2">
+            <div class="flex items-center gap-2">
+              <span class="text-xl">🔥</span>
+              <h5 class="font-black text-sm sm:text-base text-white">BẪY PART 5 KINH ĐIỂN: GIỚI TỪ vs LIÊN TỪ vs TRẠNG TỪ LIÊN KẾT</h5>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs">
+              <div class="p-2.5 bg-white/15 rounded-2xl border border-white/20">
+                <strong class="text-amber-200 block">1. Giới từ (+ NP / V-ing):</strong>
+                Because of, Due to, On account of, Despite, In spite of, During, In case of
+              </div>
+              <div class="p-2.5 bg-white/15 rounded-2xl border border-white/20">
+                <strong class="text-amber-200 block">2. Liên từ (+ Mệnh đề S+V):</strong>
+                Because, Since, As, Now that, Although, Even though, While, Unless, Once
+              </div>
+              <div class="p-2.5 bg-white/15 rounded-2xl border border-white/20">
+                <strong class="text-amber-200 block">3. Trạng từ liên kết (. Từ, S+V):</strong>
+                Therefore, Thus, Hence, However, Nevertheless, Otherwise, Moreover, Besides
+              </div>
+            </div>
+          </div>
+
+          <!-- Bảng đầy đủ 22 mục từ Page 107 chia theo quan hệ -->
+          <div class="space-y-2.5 text-xs">
+            <h5 class="font-extrabold text-slate-900 flex items-center gap-1.5">
+              <span>📚</span> <span>Toàn Bộ Liên Từ Phụ Thuộc & Trạng Từ Liên Kết (Trang 107):</span>
+            </h5>
+
+            <!-- Thời gian -->
+            <div class="p-3 bg-blue-50/70 rounded-2xl border border-blue-200 space-y-1.5">
+              <div class="font-extrabold text-blue-950">⏰ 1. Quan hệ Thời gian:</div>
+              <ul class="space-y-1 text-slate-700">
+                <li>• <strong>Once</strong> <em>(một khi)</em>: <em>Once mom finishes the housework, we can go to the zoo.</em></li>
+                <li>• <strong>As soon as</strong> <em>(ngay khi)</em>: <em>As soon as she comes back, we will go right away.</em></li>
+                <li>• <strong>Before / After / Until</strong>: <em>right before the train left; after he left; until the sun comes back.</em></li>
+                <li>• <strong>While</strong> <em>(trong khi)</em>: <em>While I was in Korea, I ate a lot of kimchi.</em></li>
+                <li>• <strong>By the time</strong> <em>(vào lúc)</em>: <em>By the time the party was over, a lot of people had left.</em></li>
+                <li>• <strong>Since</strong> <em>(từ khi)</em>: <em>We've been friends since three.</em></li>
+                <li>• <strong>As</strong> <em>(khi)</em>: <em>Someone rang the doorbell as I was in the kitchen.</em></li>
+              </ul>
+            </div>
+
+            <!-- Nhân quả -->
+            <div class="p-3 bg-indigo-50/70 rounded-2xl border border-indigo-200 space-y-1.5">
+              <div class="font-extrabold text-indigo-950">💡 2. Quan hệ Nhân - Quả:</div>
+              <ul class="space-y-1 text-slate-700">
+                <li>• <strong>Now that</strong> <em>(bây giờ thì / bởi vì bây giờ)</em>: <em>Now that I am over 18 years old, I could donate blood.</em></li>
+                <li>• <strong>Because / since / as</strong> <em>(bởi vì)</em>: <em>Because/since/as he is young, he is not allowed to go alone.</em></li>
+                <li>• <strong>Therefore / thus / hence</strong> <em>(vì vậy)</em>: <em>I got up late, therefore/thus/hence I was late for school.</em></li>
+              </ul>
+            </div>
+
+            <!-- Nhượng bộ & Tương phản -->
+            <div class="p-3 bg-rose-50/70 rounded-2xl border border-rose-200 space-y-1.5">
+              <div class="font-extrabold text-rose-950">⚖️ 3. Quan hệ Nhượng bộ & Tương phản:</div>
+              <ul class="space-y-1 text-slate-700">
+                <li>• <strong>Although / Even though / Though</strong> <em>(mặc dù)</em>: <em>Although he was sick, he didn't skip a lesson.</em></li>
+                <li>• <strong>Nevertheless / However</strong> <em>(tuy nhiên)</em>: <em>He is not so tall. Nevertheless/However, he is still a great player.</em></li>
+                <li>• <strong>While / whereas</strong> <em>(trong khi - tương phản)</em>: <em>Many people like the summer, while/whereas others do not.</em></li>
+                <li>• <strong>On the other hand</strong> <em>(mặt khác)</em>: <em>I like summer. On the other hand, I love wearing big coats...</em></li>
+              </ul>
+            </div>
+
+            <!-- Điều kiện -->
+            <div class="p-3 bg-amber-50/70 rounded-2xl border border-amber-200 space-y-1.5">
+              <div class="font-extrabold text-amber-950">🛡️ 4. Quan hệ Điều kiện:</div>
+              <ul class="space-y-1 text-slate-700">
+                <li>• <strong>Otherwise</strong> <em>(nếu không thì)</em>: <em>You must find the ticket... Otherwise, you cannot enter.</em></li>
+                <li>• <strong>Unless</strong> <em>(nếu không / trừ khi = If ... not)</em>: <em>You cannot go out unless you finish all the homework.</em></li>
+                <li>• <strong>As long as / Providing that / Provided that / If</strong> <em>(miễn là / nếu)</em>: <em>As long as you go there on time...</em></li>
+              </ul>
+            </div>
+
+            <!-- Bổ sung -->
+            <div class="p-3 bg-emerald-50/70 rounded-2xl border border-emerald-200 space-y-1.5">
+              <div class="font-extrabold text-emerald-950">➕ 5. Quan hệ Bổ sung (Thêm ý):</div>
+              <ul class="space-y-1 text-slate-700">
+                <li>• <strong>Besides</strong> <em>(bên cạnh đó)</em>: <em>Besides, we must pay attention to physical exercises.</em></li>
+                <li>• <strong>Moreover</strong> <em>(hơn thế nữa)</em>: <em>He stole two watches. Moreover, he broke the window.</em></li>
+                <li>• <strong>Furthermore</strong> <em>(hơn thế nữa)</em>: <em>Furthermore, he had not even contacted her.</em></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      `
+    }
   ],
 
   // 2. BỘ CÂU HỎI LUYỆN GÕ PHẢN XẠ (20 CÂU CỐT LÕI)
@@ -2010,6 +2367,221 @@ var TOEIC_GRAMMAR_DATA = {
       ],
       hint: "Ví dụ: The director signed the contract [ himself ]",
       explanation: "Đại từ phản thân (ĐTPT) có chức năng nhấn mạnh khi đặt sau S hoặc cuối câu (Ví dụ: The CEO called me himself)."
+    }
+,
+    {
+      id: "gq_59",
+      category: "gioi_lien_tu",
+      topic: "Giới từ (5.3)",
+      question: "Theo công thức bài giảng, sau Giới từ thường đi kèm thành phần nào để tạo thành cụm giới từ?",
+      correctAnswer: "NP hoặc V-ing",
+      acceptableAnswers: [
+        "NP hoặc V-ing", "NP / V-ing", "NP hoac V-ing", "cụm danh từ hoặc V-ing", "cum danh tu hoac V-ing", "NP", "cụm danh từ", "danh từ hoặc V-ing", "N hoặc V-ing"
+      ],
+      hint: "giới từ + NP / ... ➔ cụm GT",
+      explanation: "Giới từ + Cụm danh từ (NP) / Danh động từ (V-ing) / N ➔ Cụm giới từ."
+    },
+    {
+      id: "gq_60",
+      category: "gioi_lien_tu",
+      topic: "Giới từ thời gian",
+      question: "Điền giới từ thích hợp cho ngày/thứ (ví dụ: ... Monday, ... January 1st)?",
+      correctAnswer: "on",
+      acceptableAnswers: ["on", "On"],
+      hint: "At (giờ cụ thể), ... (ngày/thứ), In (tháng/năm/buổi)",
+      explanation: "'On' dùng cho ngày hoặc thứ (On Monday, On January 1st)."
+    },
+    {
+      id: "gq_61",
+      category: "gioi_lien_tu",
+      topic: "Giới từ thời gian",
+      question: "Giới từ nào mang nghĩa 'trước một mốc thời gian' (ví dụ: ... 5 P.M. = trước 5h chiều)?",
+      correctAnswer: "by",
+      acceptableAnswers: ["by", "By", "before", "Before"],
+      hint: "B... 5 P.M. (trước 5h chiều)",
+      explanation: "'By 5 P.M.' mang nghĩa trước hoặc chậm nhất là 5 giờ chiều (deadline)."
+    },
+    {
+      id: "gq_62",
+      category: "gioi_lien_tu",
+      topic: "Giới từ nơi chốn",
+      question: "Phân biệt: Dùng 'between' cho mấy đối tượng và 'among' cho mấy đối tượng trở lên?",
+      correctAnswer: "between 2, among 3 trở lên",
+      acceptableAnswers: [
+        "between 2, among 3 trở lên", "2 và 3", "between 2 among 3", "2 va 3 tro len", "between 2 cái, among từ 3 cái", "between 2, among nhiều", "2 và từ 3 trở lên", "between cho 2, among từ 3 trở lên"
+      ],
+      hint: "between (giữa 2) - among (giữa nhiều từ ... trở lên)",
+      explanation: "Between dùng cho 2 đối tượng (between the bank and the bookstore); Among dùng cho từ 3 đối tượng trở lên (among the trees)."
+    },
+    {
+      id: "gq_63",
+      category: "gioi_lien_tu",
+      topic: "Giới từ nơi chốn",
+      question: "So với 'on' (trên có tiếp xúc), giới từ nào mang nghĩa 'bên trên nhưng KHÔNG tiếp xúc'?",
+      correctAnswer: "over / above",
+      acceptableAnswers: ["over / above", "over", "above", "over above", "above / over"],
+      hint: "... / ... the head (bên trên không tiếp xúc)",
+      explanation: "'Over / above' diễn tả vị trí ở bên trên nhưng không tiếp xúc bề mặt (Over/above the head)."
+    },
+    {
+      id: "gq_64",
+      category: "gioi_lien_tu",
+      topic: "Giới từ nhân-quả",
+      question: "Kể 3 cụm giới từ chỉ nguyên nhân (nghĩa là 'vì', theo sau là NP/V-ing)?",
+      correctAnswer: "because of, due to, on account of",
+      acceptableAnswers: [
+        "because of, due to, on account of", "because of due to on account of", "due to, because of, on account of", "because of, due to"
+      ],
+      hint: "because ..., due ..., on account ...",
+      explanation: "3 cụm giới từ chỉ nguyên nhân thường gặp trong TOEIC: Because of, Due to, On account of (+ NP/V-ing)."
+    },
+    {
+      id: "gq_65",
+      category: "gioi_lien_tu",
+      topic: "Giới từ nhượng bộ",
+      question: "Kể 2 giới từ / cụm giới từ mang nghĩa 'mặc dù' (theo sau là NP/V-ing)?",
+      correctAnswer: "despite, in spite of",
+      acceptableAnswers: [
+        "despite, in spite of", "despite in spite of", "in spite of, despite", "in spite of despite"
+      ],
+      hint: "D... / In s... o... (+ NP/V-ing)",
+      explanation: "Despite và In spite of là giới từ mang nghĩa 'mặc dù', theo sau là Cụm danh từ hoặc V-ing (không đi với S+V)."
+    },
+    {
+      id: "gq_66",
+      category: "gioi_lien_tu",
+      topic: "Giới từ điều kiện",
+      question: "Cụm giới từ 'In case of emergency' có nghĩa là gì?",
+      correctAnswer: "trong trường hợp khẩn cấp",
+      acceptableAnswers: [
+        "trong trường hợp khẩn cấp", "trong truong hop khan cap", "trong trường hợp khẩn", "phòng trường hợp khẩn cấp"
+      ],
+      hint: "In case of = trong trường hợp...",
+      explanation: "In case of emergency: Trong trường hợp khẩn cấp. (Except for: ngoại trừ)."
+    },
+    {
+      id: "gq_67",
+      category: "gioi_lien_tu",
+      topic: "Giới từ mục đích",
+      question: "Cụm 'For the sake of clarity' có nghĩa là gì?",
+      correctAnswer: "để cho rõ ràng",
+      acceptableAnswers: [
+        "để cho rõ ràng", "de cho ro rang", "vì sự rõ ràng", "vi su ro rang", "cho rõ ràng"
+      ],
+      hint: "Bổ sung thông tin về mục đích: để cho...",
+      explanation: "For the sake of clarity: để cho rõ ràng (nhóm giới từ chỉ mục đích, cùng với With the aim of, In order to)."
+    },
+    {
+      id: "gq_68",
+      category: "gioi_lien_tu",
+      topic: "Liên từ kết hợp",
+      question: "Trong câu 'She cannot join the party, for her schedule is tight', liên từ 'for' có nghĩa là gì?",
+      correctAnswer: "vì",
+      acceptableAnswers: ["vì", "vi", "bởi vì", "boi vi"],
+      hint: "Chỉ quan hệ nhân quả (cô ấy không tham gia được ... lịch bận)",
+      explanation: "Trong nhóm FANBOYS, liên từ 'for' (đứng sau dấu phẩy nối 2 mệnh đề) mang nghĩa 'vì / bởi vì'."
+    },
+    {
+      id: "gq_69",
+      category: "gioi_lien_tu",
+      topic: "Liên từ kết hợp",
+      question: "Trong câu 'He is poor yet kind-hearted', từ 'yet' mang nghĩa gì?",
+      correctAnswer: "nhưng",
+      acceptableAnswers: ["nhưng", "nhung", "tuy nhiên", "tuy nhien"],
+      hint: "Tương đương với 'but' trong câu",
+      explanation: "Liên từ kết hợp 'yet' mang nghĩa 'nhưng' (quan hệ tương phản/nhượng bộ), tương tự 'but'."
+    },
+    {
+      id: "gq_70",
+      category: "gioi_lien_tu",
+      topic: "Liên từ tương quan",
+      question: "Hoàn thành cặp liên từ tương quan: 'I haven't decided [ ? ] to eat chicken or steak for dinner'?",
+      correctAnswer: "whether",
+      acceptableAnswers: ["whether", "Whether"],
+      hint: "... or (liệu ... hay)",
+      explanation: "Cặp liên từ tương quan 'whether ... or' mang nghĩa 'liệu ... hay' (quan hệ lựa chọn)."
+    },
+    {
+      id: "gq_71",
+      category: "gioi_lien_tu",
+      topic: "Liên từ phụ thuộc",
+      question: "Liên từ 'Once' ở đầu câu ('Once mom finishes...') mang nghĩa là gì?",
+      correctAnswer: "một khi",
+      acceptableAnswers: ["một khi", "mot khi", "khi mà", "sau khi"],
+      hint: "Quan hệ thời gian: m... k...",
+      explanation: "'Once' khi làm liên từ chỉ thời gian mang nghĩa 'một khi' (Once mom finishes the housework...)."
+    },
+    {
+      id: "gq_72",
+      category: "gioi_lien_tu",
+      topic: "Liên từ phụ thuộc",
+      question: "Cụm liên từ 'By the time' trong 'By the time the party was over...' có nghĩa là gì?",
+      correctAnswer: "vào lúc",
+      acceptableAnswers: ["vào lúc", "vao luc", "trước lúc", "truoc luc", "vào thời điểm"],
+      hint: "Chỉ thời gian: v... l...",
+      explanation: "'By the time' mang nghĩa 'vào lúc / vào thời điểm mà' (thường đi kèm thì quá khứ hoàn thành ở vế còn lại)."
+    },
+    {
+      id: "gq_73",
+      category: "gioi_lien_tu",
+      topic: "Liên từ nhân quả",
+      question: "Cụm liên từ 'Now that' ('Now that I am over 18...') mang nghĩa gì?",
+      correctAnswer: "bây giờ thì",
+      acceptableAnswers: ["bây giờ thì", "bay gio thi", "bởi vì bây giờ", "boi vi bay gio", "vì giờ đây", "vì bây giờ"],
+      hint: "Quan hệ nhân quả: b... g... t... / bởi vì bây giờ",
+      explanation: "'Now that' (+ S + V) mang nghĩa 'bởi vì bây giờ / bây giờ thì' (chỉ nguyên nhân gắn với hiện tại)."
+    },
+    {
+      id: "gq_74",
+      category: "gioi_lien_tu",
+      topic: "Trạng từ liên kết",
+      question: "Kể 3 trạng từ liên kết mang nghĩa 'vì vậy' đứng trước mệnh đề kết quả (Ví dụ: I got up late, ... I was late)?",
+      correctAnswer: "therefore, thus, hence",
+      acceptableAnswers: [
+        "therefore, thus, hence", "therefore thus hence", "therefore, thus", "thus, hence", "therefore"
+      ],
+      hint: "T..., T..., H...",
+      explanation: "Therefore, Thus, Hence đều mang nghĩa 'vì vậy / do đó' (quan hệ nhân quả)."
+    },
+    {
+      id: "gq_75",
+      category: "gioi_lien_tu",
+      topic: "Liên từ điều kiện",
+      question: "Từ 'Otherwise' ('Find the ticket. Otherwise, you cannot enter') mang nghĩa là gì?",
+      correctAnswer: "nếu không thì",
+      acceptableAnswers: ["nếu không thì", "neu khong thi", "bằng không", "bang khong"],
+      hint: "Nếu k°...",
+      explanation: "'Otherwise' mang nghĩa 'nếu không thì / bằng không' (chỉ điều kiện trái ngược)."
+    },
+    {
+      id: "gq_76",
+      category: "gioi_lien_tu",
+      topic: "Liên từ điều kiện",
+      question: "Cụm 'As long as' / 'Providing that' / 'Provided that' mang nghĩa là gì?",
+      correctAnswer: "miễn là",
+      acceptableAnswers: ["miễn là", "mien la", "với điều kiện là", "nếu"],
+      hint: "Quan hệ điều kiện: m... l...",
+      explanation: "As long as = Providing that = Provided that = miễn là (chỉ điều kiện)."
+    },
+    {
+      id: "gq_77",
+      category: "gioi_lien_tu",
+      topic: "Liên từ tương phản",
+      question: "Từ 'whereas' trong 'Many people like summer, whereas others do not' mang nghĩa là gì?",
+      correctAnswer: "trong khi",
+      acceptableAnswers: ["trong khi", "trái lại", "trai lai", "trong khi đó"],
+      hint: "Chỉ sự đối lập tương phản: t... k...",
+      explanation: "While / whereas diễn tả sự tương phản đối lập giữa 2 vế câu, mang nghĩa 'trong khi (đó)'."
+    },
+    {
+      id: "gq_78",
+      category: "gioi_lien_tu",
+      topic: "Trạng từ liên kết",
+      question: "Hai từ 'Moreover' và 'Furthermore' mang nghĩa gì?",
+      correctAnswer: "hơn thế nữa",
+      acceptableAnswers: ["hơn thế nữa", "hon the nua", "thêm vào đó", "them vao do", "ngoài ra"],
+      hint: "Quan hệ bổ sung: h... t... n...",
+      explanation: "Moreover / Furthermore mang nghĩa 'hơn thế nữa' (dùng để bổ sung thêm ý)."
     }
   ],
 

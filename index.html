@@ -746,10 +746,10 @@
             <!-- Quick stats -->
             <div class="flex items-center gap-2 self-start sm:self-auto flex-shrink-0">
               <span class="px-2.5 py-1 bg-white/15 rounded-xl text-[11px] font-bold border border-white/20 flex items-center gap-1">
-                <span>📖</span> <span id="grammar-stat-total-topics">12 Chuyên đề</span>
+                <span>📖</span> <span id="grammar-stat-total-topics">16 Chuyên đề</span>
               </span>
               <span class="px-2.5 py-1 bg-white/15 rounded-xl text-[11px] font-bold border border-white/20 flex items-center gap-1">
-                <span>✍️</span> <span id="grammar-stat-total-q">20 Câu hỏi</span>
+                <span>✍️</span> <span id="grammar-stat-total-q">78 Câu hỏi</span>
               </span>
             </div>
           </div>
@@ -1391,8 +1391,8 @@
 
 
   <!-- ================= JAVASCRIPT LOGIC ================= -->
-  <script src="toeic_course_data.js?v=32"></script>
-  <script src="toeic_grammar_data.js?v=32"></script>
+  <script src="toeic_course_data.js?v=33"></script>
+  <script src="toeic_grammar_data.js?v=33"></script>
   <script>
     /* =========================================================================
        1. DATASETS TOEIC (MỤC TIÊU 450+, 600+, COLLOCATIONS PART 5)
@@ -4523,12 +4523,14 @@ let currentSynonymItem = null;
         const countDong = allQuestions.filter(q => (q.category || 'dong_danh_tu') === 'dong_danh_tu').length;
         const countTinh = allQuestions.filter(q => q.category === 'tinh_trang_tu').length;
         const countDaiTu = allQuestions.filter(q => q.category === 'dai_tu').length;
+        const countGioiLien = allQuestions.filter(q => q.category === 'gioi_lien_tu').length;
 
         const catOptions = [
           { id: 'all', label: `Tất cả (${allQuestions.length})` },
           { id: 'dong_danh_tu', label: `📘 Động danh từ (${countDong})` },
           { id: 'tinh_trang_tu', label: `📗 Tính từ & Trạng từ (${countTinh})` },
-          { id: 'dai_tu', label: `📙 Đại từ & Bất định (${countDaiTu})` }
+          { id: 'dai_tu', label: `📙 Đại từ & Bất định (${countDaiTu})` },
+          { id: 'gioi_lien_tu', label: `📕 Giới từ & Liên từ (${countGioiLien})` }
         ];
 
         catOptions.forEach(opt => {
