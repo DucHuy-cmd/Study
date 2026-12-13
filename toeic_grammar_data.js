@@ -9,7 +9,7 @@ var TOEIC_GRAMMAR_DATA = {
   unitSubtitle: "Full Unit 5.0 → 5.6 + Bí Kíp Trắc Nghiệm Phụ Lục 2 & 3",
   description: "Phao ôn thi 1 trang, toàn bộ lý thuyết 5.0 → 5.6 (Câu đơn, Danh-Tính-Trạng, Đại từ, Giới/Liên từ, Động từ & Thì, MĐQH & Rút gọn, So sánh & ĐK) + 48 câu Trắc Nghiệm A/B/C/D.",
 
-  // 1. NỘI DUNG LÝ THUYẾT (5 CHUYÊN ĐỀ BÀI HỌC TỪ 6 TRANG ẢNH)
+  // 1. NỘI DUNG LÝ THUYẾT TOÀN CHƯƠNG 5 (25 CHUYÊN ĐỀ)
   // 1.1 DỮ LIỆU BẢNG ĐẠI TỪ TƯƠNG TÁC
   pronounTableData: [
     {
@@ -2180,7 +2180,7 @@ var TOEIC_GRAMMAR_DATA = {
     }
   ],
 
-  // 2. BỘ CÂU HỎI LUYỆN GÕ PHẢN XẠ (20 CÂU CỐT LÕI)
+  // 2. BỘ CÂU HỎI LUYỆN GÕ PHẢN XẠ (78 CÂU)
   practiceQuestions: [
     {
       id: "gq_1",
@@ -3098,17 +3098,7 @@ var TOEIC_GRAMMAR_DATA = {
     }
   ],
 
-  // 3. VĂN BẢN MẪU ĐỂ DÁN VÀO Ô NẠP DỮ LIỆU
-  sampleImportText: `Câu đơn | Mẫu câu đơn 1 là gì? | S + V nội | S + V noi, S + Vnội, s + v noi, s+v noi | Kể về hành động của bản thân chủ thể (Ví dụ: I sleep)
-Câu đơn | Mẫu câu đơn 2 là gì? | S + V ngoại + O | S + V ngoai + O, S + Vngoai + O, s+v ngoai+o | Hành động tác động lên đối tượng khác (Ví dụ: My mother made a cake)
-Câu đơn | Mẫu câu đơn 3 là gì? | S + V linking + phần miêu tả | S + V linking + phan mieu ta, S + V linking + Adj, S + V linking + N | Dùng để miêu tả danh tính hoặc đặc điểm (Ví dụ: The girl is attractive)
-Đuôi từ | Nêu 3 đuôi danh từ chỉ người thông dụng? | -er, -or, -ee | -er -or -ee, er or ee, -ee -er -or | manager, instructor, employee...
-Bẫy đuôi | Nêu 3 danh từ có đuôi -al đặc biệt? | proposal, approval, renewal | proposal approval renewal, proposal, approval, renewal, arrival | Đây là các danh từ hay bị nhầm thành tính từ trong đề Part 5
-Cụm Noun | Công thức chuẩn của Cụm danh từ là gì? | MT/TTSH + ADV + ADJ + N | MT + ADV + ADJ + N, TTSH + ADV + ADJ + N, ADV + ADJ + N | Ví dụ: An extremely beautiful actress
-Cụm Noun | Thứ tự dịch cụm danh từ là gì? | phải sang trái | tu phai sang trai, phai qua trai, tu cuoi len dau, cuoi len dau | Dịch từ danh từ chính cuối cụm ngược lên đầu
-Từ loại | Information là danh từ đếm được hay không đếm được? | không đếm được | khong dem duoc, uncountable, N khong dem duoc | Không bao giờ dùng an information hay thêm -s`,
-
-  // 4. BỘ 48 CÂU TRẮC NGHIỆM A/B/C/D ÔN THI TOÀN CHƯƠNG 5 (CHUẨN SÁCH BÀI TẬP & ĐỀ THI)
+  // 3. BỘ 48 CÂU TRẮC NGHIỆM A/B/C/D ÔN THI TOÀN CHƯƠNG 5 (CHUẨN SÁCH BÀI TẬP & ĐỀ THI)
   mcqQuestions: [
     // --- UNIT 5.0 & 5.1: CÂU ĐƠN, DANH - TÍNH - TRẠNG (8 câu) ---
     {

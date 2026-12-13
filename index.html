@@ -731,31 +731,7 @@
       <!-- ========================================================================= -->
       <section id="view-grammar" class="en-view hidden space-y-4">
 
-        <!-- Top Banner Header -->
-        <div id="grammar-top-banner" class="hidden bg-gradient-to-r from-blue-700 via-indigo-700 to-sky-600 p-4 sm:p-5 rounded-3xl text-white shadow-md relative overflow-hidden">
-          <div class="relative z-10 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-            <div>
-              <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/20 backdrop-blur-xs text-[11px] font-bold text-blue-100 mb-1.5">
-                <span>📘</span> <span id="grammar-unit-badge">Unit 5 • AGENA TOEIC</span>
-              </div>
-              <h2 id="grammar-unit-title" class="text-base sm:text-lg font-black tracking-tight leading-snug">Ngữ Pháp: Câu Đơn & Danh Từ</h2>
-              <p id="grammar-unit-desc" class="text-xs text-blue-100/90 mt-0.5 line-clamp-2 leading-relaxed">
-                Học lý thuyết bài giảng, luyện gõ phản xạ ghi nhớ tức thì với âm thanh đúng/sai, và tự do nạp thêm dữ liệu câu hỏi.
-              </p>
-            </div>
-            <!-- Quick stats -->
-            <div class="flex items-center gap-2 self-start sm:self-auto flex-shrink-0">
-              <span class="px-2.5 py-1 bg-white/15 rounded-xl text-[11px] font-bold border border-white/20 flex items-center gap-1">
-                <span>📖</span> <span id="grammar-stat-total-topics">25 Chuyên đề</span>
-              </span>
-              <span class="px-2.5 py-1 bg-white/15 rounded-xl text-[11px] font-bold border border-white/20 flex items-center gap-1">
-                <span>✍️</span> <span id="grammar-stat-total-q">48 Trắc nghiệm • 78 Gõ</span>
-              </span>
-            </div>
-          </div>
-        </div>
-
-        <!-- 4 Sub-tabs Navigation -->
+        <!-- 3 Sub-tabs Navigation -->
         <div class="flex items-center p-1 bg-slate-200/80 rounded-2xl gap-1 text-xs font-bold overflow-x-auto no-scrollbar">
           <button onclick="switchGrammarSubTab('mcq')" id="grammar-subbtn-mcq" class="flex-1 min-w-max py-2 px-3 rounded-xl transition flex items-center justify-center gap-1.5 bg-white text-blue-700 shadow-xs font-bold">
             <span>🎯</span> <span>Thi Trắc Nghiệm (Chương 5)</span>
@@ -765,9 +741,6 @@
           </button>
           <button onclick="switchGrammarSubTab('practice')" id="grammar-subbtn-practice" class="flex-1 min-w-max py-2 px-3 rounded-xl transition flex items-center justify-center gap-1.5 text-slate-600 hover:text-slate-900 font-semibold">
             <span>✍️</span> <span>Luyện gõ phản xạ</span>
-          </button>
-          <button onclick="switchGrammarSubTab('manage')" id="grammar-subbtn-manage" class="flex-1 min-w-max py-2 px-3 rounded-xl transition flex items-center justify-center gap-1.5 text-slate-600 hover:text-slate-900 font-semibold">
-            <span>📥</span> <span>Nạp dữ liệu</span>
           </button>
         </div>
 
@@ -970,89 +943,6 @@
           <div id="grammar-theory-topics-container" class="space-y-2.5">
             <!-- Injected dynamically as compact accordion cards -->
           </div>
-        </div>
-
-        <!-- ================= SUB-TAB 3: NẠP DỮ LIỆU NGỮ PHÁP ================= -->
-        <div id="grammar-pane-manage" class="hidden space-y-4">
-          
-          <!-- Bulk Import Card -->
-          <div class="bg-white p-4 sm:p-5 rounded-3xl border border-slate-200 shadow-xs space-y-3">
-            <div class="flex items-center justify-between pb-2 border-b border-slate-100">
-              <div>
-                <h3 class="text-sm font-extrabold text-slate-900 flex items-center gap-1.5">
-                  <span>📥</span> <span>Nạp Thêm Câu Hỏi Ngữ Pháp</span>
-                </h3>
-                <p class="text-[11px] text-slate-500">Tự do mở rộng câu hỏi theo ý muốn, hệ thống sẽ lưu vào máy</p>
-              </div>
-              <button onclick="pasteSampleGrammarData()" class="px-2.5 py-1.5 bg-blue-50 text-blue-700 hover:bg-blue-100 rounded-xl font-bold text-xs border border-blue-200 transition active:scale-95 flex items-center gap-1 shadow-2xs">
-                <span>📋</span> <span>Dán dữ liệu mẫu</span>
-              </button>
-            </div>
-
-            <!-- Format Instruction Box -->
-            <div class="p-3 bg-slate-50 border border-slate-200 rounded-2xl text-[11px] space-y-1.5 leading-relaxed text-slate-700">
-              <div class="font-extrabold text-blue-800 flex items-center gap-1">
-                <span>💡</span> <span>Định dạng chuẩn mỗi dòng (Ngăn cách bằng dấu gạch đứng |):</span>
-              </div>
-              <code class="block font-mono bg-white p-2 rounded-xl border border-slate-200 text-indigo-700 text-[10px] sm:text-[11px] overflow-x-auto">
-                Chủ đề | Câu hỏi | Đáp án chuẩn | Các đáp án chấp nhận (cách nhau dấu phẩy) | Giải thích chi tiết
-              </code>
-              <p class="text-slate-500 text-[10px]">
-                * Hoặc đơn giản chỉ cần: <code>Câu hỏi | Đáp án chuẩn | Giải thích</code>
-              </p>
-            </div>
-
-            <!-- Textarea input -->
-            <textarea 
-              id="grammar-paste-textarea" 
-              rows="6" 
-              placeholder="Dán dữ liệu của bạn vào đây hoặc bấm nút 'Dán dữ liệu mẫu' phía trên để xem ví dụ..."
-              class="w-full font-mono text-xs p-3 border border-slate-200 rounded-2xl focus:ring-2 focus:ring-blue-500 focus:outline-none bg-slate-50 leading-relaxed"
-            ></textarea>
-
-            <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
-              <span id="grammar-parsed-count" class="text-xs font-bold text-slate-500">0 câu phát hiện</span>
-              <div class="flex items-center gap-2">
-                <button onclick="appendGrammarData()" class="px-3.5 py-2 bg-slate-800 hover:bg-slate-900 text-white rounded-xl text-xs font-bold active:scale-95 transition">
-                  ➕ Thêm vào danh sách
-                </button>
-                <button onclick="replaceGrammarData()" class="px-3.5 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-xs font-bold active:scale-95 transition shadow-sm shadow-blue-200">
-                  💾 Thay thế toàn bộ
-                </button>
-              </div>
-            </div>
-          </div>
-
-          <!-- Question Management Table Card -->
-          <div class="bg-white p-4 sm:p-5 rounded-3xl border border-slate-200 shadow-xs space-y-3">
-            <div class="flex items-center justify-between pb-2 border-b border-slate-100">
-              <div>
-                <h4 class="text-xs font-extrabold text-slate-900">Danh Sách Câu Hỏi Hiện Tại (<span id="grammar-table-total-count">20</span>)</h4>
-                <p class="text-[10px] text-slate-400">Xem và quản lý các câu hỏi đang được dùng trong mục Học tập</p>
-              </div>
-              <button onclick="resetGrammarQuestionsToDefault()" class="text-xs text-rose-600 font-bold hover:underline flex items-center gap-1">
-                <span>🔄</span> <span>Khôi phục mặc định</span>
-              </button>
-            </div>
-
-            <div class="overflow-x-auto max-h-80 overflow-y-auto border border-slate-200 rounded-2xl">
-              <table class="w-full text-left text-xs">
-                <thead class="bg-slate-50 text-slate-500 text-[10px] uppercase font-bold border-b border-slate-200 sticky top-0">
-                  <tr>
-                    <th class="py-2.5 px-3">#</th>
-                    <th class="py-2.5 px-3">Chuyên đề</th>
-                    <th class="py-2.5 px-3">Câu hỏi</th>
-                    <th class="py-2.5 px-3">Đáp án chuẩn</th>
-                    <th class="py-2.5 px-3 text-center">Thao tác</th>
-                  </tr>
-                </thead>
-                <tbody id="grammar-table-body" class="divide-y divide-slate-100 font-medium">
-                  <!-- Injected dynamically -->
-                </tbody>
-              </table>
-            </div>
-          </div>
-
         </div>
 
       </section>
@@ -1466,8 +1356,8 @@
 
 
   <!-- ================= JAVASCRIPT LOGIC ================= -->
-  <script src="toeic_course_data.js?v=34"></script>
-  <script src="toeic_grammar_data.js?v=34"></script>
+  <script src="toeic_course_data.js?v=35"></script>
+  <script src="toeic_grammar_data.js?v=35"></script>
   <script>
     /* =========================================================================
        1. DATASETS TOEIC (MỤC TIÊU 450+, 600+, COLLOCATIONS PART 5)
@@ -4454,13 +4344,12 @@ let currentSynonymItem = null;
     /* =========================================================================
        8. PHÂN HỆ NGỮ PHÁP & HỌC TẬP PHẢN XẠ ACTIVE RECALL (UNIT 5)
        ========================================================================= */
-    globalState.currentGrammarSubTab = 'mcq'; // 'mcq', 'theory', 'practice', 'manage'
+    globalState.currentGrammarSubTab = 'mcq'; // 'mcq', 'theory', 'practice'
     globalState.grammarQuestions = [];
     globalState.grammarQuestionIndex = 0;
     globalState.grammarCorrect = 0;
     globalState.grammarWrong = 0;
     globalState.grammarIsAnswered = false;
-    globalState.activeTheoryTopicId = 'all';
 
     globalState.activePracticeCategory = 'all';
     globalState.pronounBlankCols = new Set(['object']);
@@ -4691,31 +4580,8 @@ let currentSynonymItem = null;
     }
 
     function initGrammarModuleState() {
-      if (globalState.grammarQuestions.length === 0) {
-        const saved = localStorage.getItem('studymaster_custom_grammar');
-        let loaded = [];
-        if (saved) {
-          try {
-            const parsed = JSON.parse(saved);
-            if (Array.isArray(parsed) && parsed.length > 0) {
-              loaded = parsed;
-            }
-          } catch (e) {}
-        }
-        if (loaded.length === 0 && typeof TOEIC_GRAMMAR_DATA !== 'undefined' && TOEIC_GRAMMAR_DATA.practiceQuestions) {
-          loaded = [...TOEIC_GRAMMAR_DATA.practiceQuestions];
-        } else if (typeof TOEIC_GRAMMAR_DATA !== 'undefined' && TOEIC_GRAMMAR_DATA.practiceQuestions) {
-          // Merge or update default questions
-          TOEIC_GRAMMAR_DATA.practiceQuestions.forEach(dq => {
-            const existingIdx = loaded.findIndex(lq => lq.id && lq.id === dq.id);
-            if (existingIdx !== -1) {
-              loaded[existingIdx] = dq;
-            } else if (!loaded.some(lq => lq.question === dq.question)) {
-              loaded.push(dq);
-            }
-          });
-        }
-        globalState.grammarQuestions = loaded;
+      if (globalState.grammarQuestions.length === 0 && typeof TOEIC_GRAMMAR_DATA !== 'undefined' && Array.isArray(TOEIC_GRAMMAR_DATA.practiceQuestions)) {
+        globalState.grammarQuestions = [...TOEIC_GRAMMAR_DATA.practiceQuestions];
       }
     }
 
@@ -4742,33 +4608,12 @@ let currentSynonymItem = null;
 
     function startGrammarModule() {
       initGrammarModuleState();
-
-      const badgeEl = document.getElementById('grammar-unit-badge');
-      const titleEl = document.getElementById('grammar-unit-title');
-      const descEl = document.getElementById('grammar-unit-desc');
-      const totalQEl = document.getElementById('grammar-stat-total-q');
-
-      if (typeof TOEIC_GRAMMAR_DATA !== 'undefined') {
-        if (badgeEl) badgeEl.textContent = 'Unit 5 • AGENA TOEIC';
-        if (titleEl) titleEl.textContent = TOEIC_GRAMMAR_DATA.unitTitle || 'Ngữ Pháp: Câu Đơn & Danh Từ';
-        if (descEl) descEl.textContent = TOEIC_GRAMMAR_DATA.description || 'Lý thuyết bài giảng & Luyện gõ phản xạ';
-      }
-      if (totalQEl) {
-        const mcqCount = (typeof TOEIC_GRAMMAR_DATA !== 'undefined' && Array.isArray(TOEIC_GRAMMAR_DATA.mcqQuestions))
-          ? TOEIC_GRAMMAR_DATA.mcqQuestions.length : 0;
-        totalQEl.textContent = mcqCount + ' Trắc nghiệm • ' + globalState.grammarQuestions.length + ' Gõ';
-      }
-      const totalTopicsEl = document.getElementById('grammar-stat-total-topics');
-      if (totalTopicsEl && typeof TOEIC_GRAMMAR_DATA !== 'undefined' && TOEIC_GRAMMAR_DATA.theoryTopics) {
-        totalTopicsEl.textContent = TOEIC_GRAMMAR_DATA.theoryTopics.length + ' Chuyên đề';
-      }
-
       switchGrammarSubTab(globalState.currentGrammarSubTab || 'mcq');
     }
 
     function switchGrammarSubTab(subTabName) {
       globalState.currentGrammarSubTab = subTabName;
-      const subTabs = ['mcq', 'theory', 'practice', 'manage'];
+      const subTabs = ['mcq', 'theory', 'practice'];
 
       subTabs.forEach(t => {
         const btn = document.getElementById(`grammar-subbtn-${t}`);
@@ -4789,8 +4634,6 @@ let currentSynonymItem = null;
         renderGrammarPracticeQuestion();
       } else if (subTabName === 'theory') {
         renderGrammarTheoryTopics();
-      } else if (subTabName === 'manage') {
-        renderGrammarManageTable();
       }
     }
 
@@ -5064,23 +4907,14 @@ let currentSynonymItem = null;
     }
 
     // --- SUB-TAB 2: LÝ THUYẾT BÀI GIẢNG (ACCORDION & GOM GỌN CHUYÊN ĐỀ) ---
-    globalState.activeTheoryTopicId = 'all';
     globalState.grammarTheorySearch = '';
     globalState.collapsedTheoryCards = globalState.collapsedTheoryCards || {};
 
     function getGrammarTheoryTopics() {
-      let list = [];
       if (typeof TOEIC_GRAMMAR_DATA !== 'undefined' && Array.isArray(TOEIC_GRAMMAR_DATA.theoryTopics)) {
-        list = [...TOEIC_GRAMMAR_DATA.theoryTopics];
+        return [...TOEIC_GRAMMAR_DATA.theoryTopics];
       }
-      const custom = localStorage.getItem('studymaster_custom_theory');
-      if (custom) {
-        try {
-          const parsed = JSON.parse(custom);
-          if (Array.isArray(parsed)) list = [...list, ...parsed];
-        } catch (e) {}
-      }
-      return list;
+      return [];
     }
 
     function renderGrammarTheoryTopics() {
@@ -5155,7 +4989,7 @@ let currentSynonymItem = null;
       }
 
       filteredTopics.forEach(t => {
-        const isForceOpen = Boolean(query) || (globalState.activeTheoryTopicId === t.id);
+        const isForceOpen = Boolean(query);
         const isCardOpen = isForceOpen || (globalState.collapsedTheoryCards[t.id] === true);
 
         const card = document.createElement('div');
@@ -5224,14 +5058,6 @@ let currentSynonymItem = null;
       globalState.activeTheoryCategory = catId;
       if (catId === 'dai_tu') {
         globalState.collapsedTheoryCards['topic_bang_dai_tu_tuong_tac'] = true;
-      }
-      renderGrammarTheoryTopics();
-    }
-
-    function filterTheoryTopic(topicId) {
-      globalState.activeTheoryTopicId = topicId;
-      if (topicId !== 'all') {
-        globalState.collapsedTheoryCards[topicId] = true;
       }
       renderGrammarTheoryTopics();
     }
@@ -5505,189 +5331,6 @@ let currentSynonymItem = null;
       const totalEl = document.getElementById('pronoun-total-count');
       if (correctEl) correctEl.textContent = correct;
       if (totalEl) totalEl.textContent = inputs.length;
-    }
-
-    // --- SUB-TAB 3: NẠP DỮ LIỆU & QUẢN LÝ ---
-    function pasteSampleGrammarData() {
-      const textarea = document.getElementById('grammar-paste-textarea');
-      if (textarea && typeof TOEIC_GRAMMAR_DATA !== 'undefined' && TOEIC_GRAMMAR_DATA.sampleImportText) {
-        textarea.value = TOEIC_GRAMMAR_DATA.sampleImportText;
-        updateParsedGrammarCount();
-      }
-    }
-
-    function parseGrammarImportText(rawText) {
-      if (!rawText) return [];
-      const lines = rawText.split('\n');
-      const parsed = [];
-
-      lines.forEach((line, idx) => {
-        const trimmed = line.trim();
-        if (!trimmed || trimmed.startsWith('//') || trimmed.startsWith('#')) return;
-
-        // Split by '|' or tab
-        const parts = trimmed.split(/[|\t]/).map(p => p.trim());
-        if (parts.length >= 2) {
-          let topic = 'Ngữ pháp chung';
-          let question = '';
-          let correctAnswer = '';
-          let acceptable = [];
-          let explanation = '';
-
-          if (parts.length === 2) {
-            question = parts[0];
-            correctAnswer = parts[1];
-          } else if (parts.length === 3) {
-            question = parts[0];
-            correctAnswer = parts[1];
-            explanation = parts[2];
-          } else if (parts.length === 4) {
-            topic = parts[0];
-            question = parts[1];
-            correctAnswer = parts[2];
-            explanation = parts[3];
-          } else if (parts.length >= 5) {
-            topic = parts[0];
-            question = parts[1];
-            correctAnswer = parts[2];
-            acceptable = parts[3].split(',').map(s => s.trim()).filter(Boolean);
-            explanation = parts[4];
-          }
-
-          if (question && correctAnswer) {
-            if (!acceptable.includes(correctAnswer)) {
-              acceptable.unshift(correctAnswer);
-            }
-            parsed.push({
-              id: 'custom_gq_' + Date.now() + '_' + idx,
-              topic: topic,
-              question: question,
-              correctAnswer: correctAnswer,
-              acceptableAnswers: acceptable,
-              hint: '',
-              explanation: explanation
-            });
-          }
-        }
-      });
-      return parsed;
-    }
-
-    function updateParsedGrammarCount() {
-      const textarea = document.getElementById('grammar-paste-textarea');
-      const countEl = document.getElementById('grammar-parsed-count');
-      if (!textarea || !countEl) return;
-      const parsed = parseGrammarImportText(textarea.value);
-      countEl.textContent = `${parsed.length} câu phát hiện`;
-    }
-
-    function appendGrammarData() {
-      const textarea = document.getElementById('grammar-paste-textarea');
-      const parsed = parseGrammarImportText(textarea.value);
-      if (parsed.length === 0) {
-        alert("Vui lòng nhập đúng định dạng ít nhất 1 câu (Câu hỏi | Đáp án)!");
-        return;
-      }
-      initGrammarModuleState();
-      globalState.grammarQuestions = [...globalState.grammarQuestions, ...parsed];
-      saveGrammarQuestions(globalState.grammarQuestions);
-      renderGrammarManageTable();
-      renderGrammarPracticeQuestion();
-      textarea.value = '';
-      updateParsedGrammarCount();
-      alert(`✓ Đã thêm thành công ${parsed.length} câu hỏi mới vào danh sách!`);
-    }
-
-    function replaceGrammarData() {
-      const textarea = document.getElementById('grammar-paste-textarea');
-      const parsed = parseGrammarImportText(textarea.value);
-      if (parsed.length === 0) {
-        alert("Vui lòng nhập đúng định dạng ít nhất 1 câu (Câu hỏi | Đáp án)!");
-        return;
-      }
-      if (confirm(`Bạn có chắc chắn muốn thay thế toàn bộ danh sách bằng ${parsed.length} câu mới này?`)) {
-        globalState.grammarQuestions = parsed;
-        globalState.grammarQuestionIndex = 0;
-        saveGrammarQuestions(globalState.grammarQuestions);
-        renderGrammarManageTable();
-        renderGrammarPracticeQuestion();
-        textarea.value = '';
-        updateParsedGrammarCount();
-        alert(`✓ Đã thay thế thành công ${parsed.length} câu hỏi!`);
-      }
-    }
-
-    function saveGrammarQuestions(list) {
-      localStorage.setItem('studymaster_custom_grammar', JSON.stringify(list));
-      const totalQEl = document.getElementById('grammar-stat-total-q');
-      if (totalQEl) totalQEl.textContent = list.length + ' Câu hỏi';
-    }
-
-    function resetGrammarQuestionsToDefault() {
-      if (confirm("Khôi phục toàn bộ câu hỏi ngữ pháp về 20 câu chuẩn ban đầu của Unit 5?")) {
-        localStorage.removeItem('studymaster_custom_grammar');
-        if (typeof TOEIC_GRAMMAR_DATA !== 'undefined' && TOEIC_GRAMMAR_DATA.practiceQuestions) {
-          globalState.grammarQuestions = [...TOEIC_GRAMMAR_DATA.practiceQuestions];
-        } else {
-          globalState.grammarQuestions = [];
-        }
-        globalState.grammarQuestionIndex = 0;
-        globalState.grammarCorrect = 0;
-        globalState.grammarWrong = 0;
-        renderGrammarManageTable();
-        renderGrammarPracticeQuestion();
-        alert("✓ Đã khôi phục thành công về bộ câu hỏi chuẩn!");
-      }
-    }
-
-    function deleteGrammarQuestion(idx) {
-      if (confirm("Bạn có chắc chắn muốn xóa câu hỏi này?")) {
-        globalState.grammarQuestions.splice(idx, 1);
-        saveGrammarQuestions(globalState.grammarQuestions);
-        renderGrammarManageTable();
-        if (globalState.grammarQuestionIndex >= globalState.grammarQuestions.length) {
-          globalState.grammarQuestionIndex = Math.max(0, globalState.grammarQuestions.length - 1);
-        }
-        renderGrammarPracticeQuestion();
-      }
-    }
-
-    function renderGrammarManageTable() {
-      initGrammarModuleState();
-      const list = globalState.grammarQuestions;
-      const countEl = document.getElementById('grammar-table-total-count');
-      if (countEl) countEl.textContent = list.length;
-
-      const tbody = document.getElementById('grammar-table-body');
-      if (!tbody) return;
-      tbody.innerHTML = '';
-
-      if (list.length === 0) {
-        tbody.innerHTML = '<tr><td colspan="5" class="py-4 text-center text-slate-400">Chưa có câu hỏi nào. Bấm "Dán dữ liệu mẫu" để nạp!</td></tr>';
-        return;
-      }
-
-      list.forEach((q, idx) => {
-        const tr = document.createElement('tr');
-        tr.className = "hover:bg-slate-50 transition";
-        tr.innerHTML = `
-          <td class="py-2.5 px-3 font-mono text-slate-400 text-[10px]">${idx + 1}</td>
-          <td class="py-2.5 px-3 font-semibold text-indigo-700 whitespace-nowrap">${q.topic || 'Chung'}</td>
-          <td class="py-2.5 px-3 font-bold text-slate-900 max-w-xs truncate" title="${q.question}">${q.question}</td>
-          <td class="py-2.5 px-3 font-mono font-bold text-emerald-700 max-w-xs truncate" title="${q.correctAnswer}">${q.correctAnswer}</td>
-          <td class="py-2.5 px-3 text-center whitespace-nowrap">
-            <button onclick="deleteGrammarQuestion(${idx})" class="p-1 hover:bg-rose-50 text-rose-600 rounded-md font-bold transition text-xs" title="Xóa câu này">🗑️</button>
-          </td>
-        `;
-        tbody.appendChild(tr);
-      });
-
-      // Hook textarea input for realtime counter
-      const textarea = document.getElementById('grammar-paste-textarea');
-      if (textarea && !textarea.dataset.hooked) {
-        textarea.dataset.hooked = "true";
-        textarea.addEventListener('input', updateParsedGrammarCount);
-      }
     }
 
 
