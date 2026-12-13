@@ -1,4 +1,4 @@
-const CACHE_NAME = 'studymaster-v33';
+const CACHE_NAME = 'studymaster-v34';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',

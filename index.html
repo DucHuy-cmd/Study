@@ -746,26 +746,101 @@
             <!-- Quick stats -->
             <div class="flex items-center gap-2 self-start sm:self-auto flex-shrink-0">
               <span class="px-2.5 py-1 bg-white/15 rounded-xl text-[11px] font-bold border border-white/20 flex items-center gap-1">
-                <span>📖</span> <span id="grammar-stat-total-topics">16 Chuyên đề</span>
+                <span>📖</span> <span id="grammar-stat-total-topics">25 Chuyên đề</span>
               </span>
               <span class="px-2.5 py-1 bg-white/15 rounded-xl text-[11px] font-bold border border-white/20 flex items-center gap-1">
-                <span>✍️</span> <span id="grammar-stat-total-q">78 Câu hỏi</span>
+                <span>✍️</span> <span id="grammar-stat-total-q">48 Trắc nghiệm • 78 Gõ</span>
               </span>
             </div>
           </div>
         </div>
 
-        <!-- 3 Sub-tabs Navigation -->
+        <!-- 4 Sub-tabs Navigation -->
         <div class="flex items-center p-1 bg-slate-200/80 rounded-2xl gap-1 text-xs font-bold overflow-x-auto no-scrollbar">
-          <button onclick="switchGrammarSubTab('practice')" id="grammar-subbtn-practice" class="flex-1 min-w-max py-2 px-3 rounded-xl transition flex items-center justify-center gap-1.5 bg-white text-blue-700 shadow-xs font-bold">
-            <span>✍️</span> <span>Học tập (Luyện gõ)</span>
+          <button onclick="switchGrammarSubTab('mcq')" id="grammar-subbtn-mcq" class="flex-1 min-w-max py-2 px-3 rounded-xl transition flex items-center justify-center gap-1.5 bg-white text-blue-700 shadow-xs font-bold">
+            <span>🎯</span> <span>Thi Trắc Nghiệm (Chương 5)</span>
           </button>
           <button onclick="switchGrammarSubTab('theory')" id="grammar-subbtn-theory" class="flex-1 min-w-max py-2 px-3 rounded-xl transition flex items-center justify-center gap-1.5 text-slate-600 hover:text-slate-900 font-semibold">
-            <span>📖</span> <span>Lý thuyết bài giảng</span>
+            <span>⚡</span> <span>Phao & Lý thuyết</span>
+          </button>
+          <button onclick="switchGrammarSubTab('practice')" id="grammar-subbtn-practice" class="flex-1 min-w-max py-2 px-3 rounded-xl transition flex items-center justify-center gap-1.5 text-slate-600 hover:text-slate-900 font-semibold">
+            <span>✍️</span> <span>Luyện gõ phản xạ</span>
           </button>
           <button onclick="switchGrammarSubTab('manage')" id="grammar-subbtn-manage" class="flex-1 min-w-max py-2 px-3 rounded-xl transition flex items-center justify-center gap-1.5 text-slate-600 hover:text-slate-900 font-semibold">
             <span>📥</span> <span>Nạp dữ liệu</span>
           </button>
+        </div>
+
+        <!-- ================= SUB-TAB 0: THI TRẮC NGHIỆM A/B/C/D TOÀN CHƯƠNG 5 ================= -->
+        <div id="grammar-pane-mcq" class="space-y-3">
+          <!-- MCQ Category Pills -->
+          <div id="grammar-mcq-category-nav" class="flex items-center gap-1.5 overflow-x-auto py-1 text-xs font-bold no-scrollbar">
+            <!-- Dynamic MCQ Category Pills -->
+          </div>
+
+          <!-- Top progress & stats -->
+          <div class="flex flex-wrap items-center justify-between gap-2 px-1 text-xs font-bold text-slate-500">
+            <div class="flex items-center gap-1.5">
+              <span id="grammar-mcq-counter" class="bg-blue-50 text-blue-700 px-2.5 py-1 rounded-lg border border-blue-200">
+                Câu 1 / 48
+              </span>
+              <span id="grammar-mcq-topic" class="text-indigo-700 bg-indigo-50 px-2.5 py-1 rounded-lg font-semibold text-[11px] border border-indigo-100">
+                5.0-5.1 Danh-Tính-Trạng
+              </span>
+            </div>
+            <div class="flex items-center gap-1.5">
+              <span class="bg-emerald-50 text-emerald-700 border border-emerald-200 px-2 py-0.5 rounded-md text-xs font-bold flex items-center gap-1 shadow-2xs">
+                <span>✓</span> <span id="grammar-mcq-correct">0</span>
+              </span>
+              <span class="bg-rose-50 text-rose-700 border border-rose-200 px-2 py-0.5 rounded-md text-xs font-bold flex items-center gap-1 shadow-2xs">
+                <span>✕</span> <span id="grammar-mcq-wrong">0</span>
+              </span>
+              <button onclick="retryWrongGrammarMcqs()" id="btn-grammar-mcq-retry-wrong" class="hidden px-2.5 py-1 rounded-lg bg-rose-600 hover:bg-rose-700 text-white text-[11px] font-bold transition shadow-2xs cursor-pointer">
+                🔁 Ôn câu sai (<span id="grammar-mcq-wrong-count">0</span>)
+              </button>
+              <button onclick="shuffleGrammarMcqs()" title="Trộn câu hỏi trắc nghiệm" class="hover:text-blue-600 text-slate-500 text-xs font-bold transition flex items-center gap-0.5 p-1 hover:bg-slate-100 rounded-lg cursor-pointer">
+                <span>🔀</span>
+              </button>
+              <button onclick="resetGrammarMcqSession()" title="Làm lại từ đầu" class="hover:text-blue-600 text-slate-500 text-xs font-bold transition flex items-center gap-0.5 p-1 hover:bg-slate-100 rounded-lg cursor-pointer">
+                <span>🔄</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- MCQ Question Card -->
+          <div class="bg-white p-5 sm:p-6 rounded-3xl border border-slate-200 shadow-xs space-y-4">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-[10px] font-extrabold text-indigo-700 bg-indigo-50 border border-indigo-200 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+                  Trắc nghiệm Chương 5 (Phím 1-4 / A-D)
+                </span>
+              </div>
+              <h3 id="grammar-mcq-question" class="text-base sm:text-lg font-black text-slate-900 mt-2.5 leading-relaxed">
+                Đang tải câu hỏi trắc nghiệm...
+              </h3>
+            </div>
+
+            <!-- 4 Options Grid -->
+            <div id="grammar-mcq-options" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              <!-- Injected dynamically -->
+            </div>
+
+            <!-- Explanation Box -->
+            <div id="grammar-mcq-feedback" class="hidden p-4 rounded-2xl text-left text-xs sm:text-sm leading-relaxed border transition">
+              <div id="grammar-mcq-feedback-title" class="font-black mb-1 flex items-center gap-1.5"></div>
+              <div id="grammar-mcq-feedback-detail" class="text-slate-700"></div>
+            </div>
+
+            <!-- Prev / Next Navigation -->
+            <div class="flex items-center justify-between gap-2 pt-3 border-t border-slate-100">
+              <button onclick="prevGrammarMcq()" class="px-4 py-2 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl font-bold text-xs transition active:scale-95 flex items-center gap-1 cursor-pointer">
+                <span>⬅️</span> <span>Câu trước</span>
+              </button>
+              <button onclick="nextGrammarMcq()" class="px-4 py-2 bg-slate-800 hover:bg-slate-900 text-white rounded-xl font-bold text-xs transition active:scale-95 flex items-center gap-1 shadow-2xs cursor-pointer">
+                <span>Câu tiếp theo</span> <span>➡️</span>
+              </button>
+            </div>
+          </div>
         </div>
 
         <!-- ================= SUB-TAB 1: HỌC TẬP PHẢN XẠ (GÕ ĐÁP ÁN) ================= -->
@@ -1391,8 +1466,8 @@
 
 
   <!-- ================= JAVASCRIPT LOGIC ================= -->
-  <script src="toeic_course_data.js?v=33"></script>
-  <script src="toeic_grammar_data.js?v=33"></script>
+  <script src="toeic_course_data.js?v=34"></script>
+  <script src="toeic_grammar_data.js?v=34"></script>
   <script>
     /* =========================================================================
        1. DATASETS TOEIC (MỤC TIÊU 450+, 600+, COLLOCATIONS PART 5)
@@ -4379,7 +4454,7 @@ let currentSynonymItem = null;
     /* =========================================================================
        8. PHÂN HỆ NGỮ PHÁP & HỌC TẬP PHẢN XẠ ACTIVE RECALL (UNIT 5)
        ========================================================================= */
-    globalState.currentGrammarSubTab = 'practice'; // 'practice', 'theory', 'manage'
+    globalState.currentGrammarSubTab = 'mcq'; // 'mcq', 'theory', 'practice', 'manage'
     globalState.grammarQuestions = [];
     globalState.grammarQuestionIndex = 0;
     globalState.grammarCorrect = 0;
@@ -4389,6 +4464,231 @@ let currentSynonymItem = null;
 
     globalState.activePracticeCategory = 'all';
     globalState.pronounBlankCols = new Set(['object']);
+
+    // State for Chapter 5 Multiple-Choice (A/B/C/D)
+    globalState.grammarMcqList = [];
+    globalState.grammarMcqIndex = 0;
+    globalState.grammarMcqCorrect = 0;
+    globalState.grammarMcqWrong = 0;
+    globalState.grammarMcqWrongIds = [];
+    globalState.grammarMcqAnsweredMap = {}; // id -> chosenIndex
+    globalState.activeMcqCategory = 'all';
+    globalState.grammarMcqRetryWrongMode = false;
+
+    function initGrammarMcqState() {
+      if (globalState.grammarMcqList.length === 0 && typeof TOEIC_GRAMMAR_DATA !== 'undefined' && Array.isArray(TOEIC_GRAMMAR_DATA.mcqQuestions)) {
+        globalState.grammarMcqList = [...TOEIC_GRAMMAR_DATA.mcqQuestions];
+      }
+    }
+
+    function getActiveMcqQuestions() {
+      initGrammarMcqState();
+      let list = globalState.grammarMcqList;
+      if (globalState.grammarMcqRetryWrongMode) {
+        const wrongSet = new Set(globalState.grammarMcqWrongIds);
+        return list.filter(q => wrongSet.has(q.id));
+      }
+      if (globalState.activeMcqCategory && globalState.activeMcqCategory !== 'all') {
+        return list.filter(q => q.category === globalState.activeMcqCategory);
+      }
+      return list;
+    }
+
+    function filterMcqCategory(catId) {
+      globalState.activeMcqCategory = catId;
+      globalState.grammarMcqRetryWrongMode = false;
+      globalState.grammarMcqIndex = 0;
+      renderGrammarMcqQuestion();
+    }
+
+    function renderGrammarMcqQuestion() {
+      initGrammarMcqState();
+      const all = globalState.grammarMcqList;
+      const list = getActiveMcqQuestions();
+
+      // Render MCQ category pills
+      const nav = document.getElementById('grammar-mcq-category-nav');
+      if (nav) {
+        nav.innerHTML = '';
+        const catOrder = [
+          { id: 'all', label: `🎯 Tất cả Chương 5 (${all.length})` },
+          { id: '5_0_5_1', label: `📘 5.0-5.1 Danh-Tính-Trạng (${all.filter(q => q.category === '5_0_5_1').length})` },
+          { id: '5_2', label: `📙 5.2 Đại từ (${all.filter(q => q.category === '5_2').length})` },
+          { id: '5_3', label: `📕 5.3 Giới & Liên từ (${all.filter(q => q.category === '5_3').length})` },
+          { id: '5_4', label: `⏳ 5.4 Động từ & Thì (${all.filter(q => q.category === '5_4').length})` },
+          { id: '5_5', label: `🔀 5.5 MĐQH & Rút gọn (${all.filter(q => q.category === '5_5').length})` },
+          { id: '5_6', label: `⚖️ 5.6 So sánh & ĐK (${all.filter(q => q.category === '5_6').length})` }
+        ];
+
+        catOrder.forEach(opt => {
+          const btn = document.createElement('button');
+          const isActive = (!globalState.grammarMcqRetryWrongMode && globalState.activeMcqCategory === opt.id);
+          btn.className = isActive
+            ? "px-3 py-1.5 rounded-xl bg-blue-600 text-white flex-shrink-0 transition text-xs font-bold shadow-2xs cursor-pointer"
+            : "px-3 py-1.5 rounded-xl bg-slate-100 text-slate-600 hover:bg-slate-200 flex-shrink-0 transition text-xs font-semibold cursor-pointer";
+          btn.textContent = opt.label;
+          btn.onclick = () => filterMcqCategory(opt.id);
+          nav.appendChild(btn);
+        });
+      }
+
+      // Update retry wrong button
+      const retryBtn = document.getElementById('btn-grammar-mcq-retry-wrong');
+      const wrongCountEl = document.getElementById('grammar-mcq-wrong-count');
+      if (retryBtn && wrongCountEl) {
+        wrongCountEl.textContent = globalState.grammarMcqWrongIds.length;
+        if (globalState.grammarMcqWrongIds.length > 0 && !globalState.grammarMcqRetryWrongMode) {
+          retryBtn.classList.remove('hidden');
+        } else {
+          retryBtn.classList.add('hidden');
+        }
+      }
+
+      const statCorrect = document.getElementById('grammar-mcq-correct');
+      const statWrong = document.getElementById('grammar-mcq-wrong');
+      if (statCorrect) statCorrect.textContent = globalState.grammarMcqCorrect;
+      if (statWrong) statWrong.textContent = globalState.grammarMcqWrong;
+
+      const qTextEl = document.getElementById('grammar-mcq-question');
+      const optsEl = document.getElementById('grammar-mcq-options');
+      const fbEl = document.getElementById('grammar-mcq-feedback');
+      const counterEl = document.getElementById('grammar-mcq-counter');
+      const topicEl = document.getElementById('grammar-mcq-topic');
+
+      if (!list || list.length === 0) {
+        if (qTextEl) qTextEl.textContent = globalState.grammarMcqRetryWrongMode
+          ? '🎉 Bạn đã làm sạch toàn bộ câu sai rồi!'
+          : 'Chưa có câu hỏi nào trong mục này.';
+        if (optsEl) optsEl.innerHTML = '';
+        if (fbEl) fbEl.classList.add('hidden');
+        if (counterEl) counterEl.textContent = '0 / 0';
+        return;
+      }
+
+      if (globalState.grammarMcqIndex >= list.length) globalState.grammarMcqIndex = 0;
+      if (globalState.grammarMcqIndex < 0) globalState.grammarMcqIndex = list.length - 1;
+
+      const q = list[globalState.grammarMcqIndex];
+      const chosenIdx = globalState.grammarMcqAnsweredMap[q.id];
+      const isAnswered = (chosenIdx !== undefined);
+
+      if (counterEl) {
+        counterEl.textContent = (globalState.grammarMcqRetryWrongMode ? '🔁 Ôn sai: ' : 'Câu ') + `${globalState.grammarMcqIndex + 1} / ${list.length}`;
+      }
+      if (topicEl) topicEl.textContent = q.categoryLabel || 'Chương 5';
+      if (qTextEl) qTextEl.textContent = q.question;
+
+      const letters = ['A', 'B', 'C', 'D'];
+      if (optsEl) {
+        optsEl.innerHTML = '';
+        q.options.forEach((optText, idx) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          let cls = "w-full text-left p-3.5 rounded-2xl border-2 font-bold text-xs sm:text-sm transition flex items-center gap-3 cursor-pointer ";
+          let badgeCls = "w-7 h-7 rounded-xl flex items-center justify-center font-black text-xs flex-shrink-0 ";
+
+          if (!isAnswered) {
+            cls += "border-slate-200 bg-slate-50/70 hover:bg-blue-50 hover:border-blue-400 text-slate-800 active:scale-[0.99]";
+            badgeCls += "bg-white border border-slate-300 text-slate-700";
+            btn.onclick = () => selectGrammarMcqOption(idx);
+          } else {
+            if (idx === q.correctIndex) {
+              cls += "border-emerald-500 bg-emerald-50 text-emerald-950 shadow-xs";
+              badgeCls += "bg-emerald-600 text-white";
+            } else if (idx === chosenIdx) {
+              cls += "border-rose-500 bg-rose-50 text-rose-950";
+              badgeCls += "bg-rose-600 text-white";
+            } else {
+              cls += "border-slate-100 bg-slate-50/40 text-slate-400 opacity-75";
+              badgeCls += "bg-slate-100 text-slate-400";
+            }
+            btn.disabled = true;
+          }
+
+          btn.className = cls;
+          btn.innerHTML = `<span class="${badgeCls}">${letters[idx]}</span><span class="flex-1">${optText}</span>`;
+          optsEl.appendChild(btn);
+        });
+      }
+
+      if (fbEl) {
+        if (isAnswered) {
+          const isRight = (chosenIdx === q.correctIndex);
+          fbEl.classList.remove('hidden', 'bg-emerald-50', 'border-emerald-200', 'bg-rose-50', 'border-rose-200');
+          fbEl.classList.add(isRight ? 'bg-emerald-50' : 'bg-rose-50', isRight ? 'border-emerald-200' : 'border-rose-200');
+          document.getElementById('grammar-mcq-feedback-title').innerHTML = isRight
+            ? '<span class="text-emerald-700">✓ Chính xác!</span>'
+            : `<span class="text-rose-700">✕ Sai rồi! Đáp án đúng là (${letters[q.correctIndex]}) ${q.options[q.correctIndex]}</span>`;
+          document.getElementById('grammar-mcq-feedback-detail').innerHTML = `<strong>💡 Mẹo / Công thức:</strong> ${q.explanation}`;
+        } else {
+          fbEl.classList.add('hidden');
+        }
+      }
+    }
+
+    function selectGrammarMcqOption(idx) {
+      const list = getActiveMcqQuestions();
+      if (!list || list.length === 0) return;
+      const q = list[globalState.grammarMcqIndex];
+      if (globalState.grammarMcqAnsweredMap[q.id] !== undefined) return;
+
+      globalState.grammarMcqAnsweredMap[q.id] = idx;
+      if (idx === q.correctIndex) {
+        globalState.grammarMcqCorrect++;
+        playTone('correct');
+        if (globalState.grammarMcqRetryWrongMode) {
+          globalState.grammarMcqWrongIds = globalState.grammarMcqWrongIds.filter(id => id !== q.id);
+        }
+      } else {
+        globalState.grammarMcqWrong++;
+        playTone('wrong');
+        if (!globalState.grammarMcqWrongIds.includes(q.id)) {
+          globalState.grammarMcqWrongIds.push(q.id);
+        }
+      }
+      renderGrammarMcqQuestion();
+    }
+
+    function nextGrammarMcq() {
+      const list = getActiveMcqQuestions();
+      if (!list || list.length === 0) return;
+      globalState.grammarMcqIndex = (globalState.grammarMcqIndex + 1) % list.length;
+      renderGrammarMcqQuestion();
+    }
+
+    function prevGrammarMcq() {
+      const list = getActiveMcqQuestions();
+      if (!list || list.length === 0) return;
+      globalState.grammarMcqIndex = (globalState.grammarMcqIndex - 1 + list.length) % list.length;
+      renderGrammarMcqQuestion();
+    }
+
+    function shuffleGrammarMcqs() {
+      initGrammarMcqState();
+      globalState.grammarMcqList = shuffleArray(globalState.grammarMcqList);
+      globalState.grammarMcqIndex = 0;
+      renderGrammarMcqQuestion();
+    }
+
+    function retryWrongGrammarMcqs() {
+      if (globalState.grammarMcqWrongIds.length === 0) return;
+      globalState.grammarMcqWrongIds.forEach(id => {
+        delete globalState.grammarMcqAnsweredMap[id];
+      });
+      globalState.grammarMcqRetryWrongMode = true;
+      globalState.grammarMcqIndex = 0;
+      renderGrammarMcqQuestion();
+    }
+
+    function resetGrammarMcqSession() {
+      globalState.grammarMcqCorrect = 0;
+      globalState.grammarMcqWrong = 0;
+      globalState.grammarMcqWrongIds = [];
+      globalState.grammarMcqAnsweredMap = {};
+      globalState.grammarMcqRetryWrongMode = false;
+      globalState.grammarMcqIndex = 0;
+      renderGrammarMcqQuestion();
+    }
 
     function initGrammarModuleState() {
       if (globalState.grammarQuestions.length === 0) {
@@ -4453,18 +4753,22 @@ let currentSynonymItem = null;
         if (titleEl) titleEl.textContent = TOEIC_GRAMMAR_DATA.unitTitle || 'Ngữ Pháp: Câu Đơn & Danh Từ';
         if (descEl) descEl.textContent = TOEIC_GRAMMAR_DATA.description || 'Lý thuyết bài giảng & Luyện gõ phản xạ';
       }
-      if (totalQEl) totalQEl.textContent = globalState.grammarQuestions.length + ' Câu hỏi';
+      if (totalQEl) {
+        const mcqCount = (typeof TOEIC_GRAMMAR_DATA !== 'undefined' && Array.isArray(TOEIC_GRAMMAR_DATA.mcqQuestions))
+          ? TOEIC_GRAMMAR_DATA.mcqQuestions.length : 0;
+        totalQEl.textContent = mcqCount + ' Trắc nghiệm • ' + globalState.grammarQuestions.length + ' Gõ';
+      }
       const totalTopicsEl = document.getElementById('grammar-stat-total-topics');
       if (totalTopicsEl && typeof TOEIC_GRAMMAR_DATA !== 'undefined' && TOEIC_GRAMMAR_DATA.theoryTopics) {
         totalTopicsEl.textContent = TOEIC_GRAMMAR_DATA.theoryTopics.length + ' Chuyên đề';
       }
 
-      switchGrammarSubTab(globalState.currentGrammarSubTab || 'practice');
+      switchGrammarSubTab(globalState.currentGrammarSubTab || 'mcq');
     }
 
     function switchGrammarSubTab(subTabName) {
       globalState.currentGrammarSubTab = subTabName;
-      const subTabs = ['practice', 'theory', 'manage'];
+      const subTabs = ['mcq', 'theory', 'practice', 'manage'];
 
       subTabs.forEach(t => {
         const btn = document.getElementById(`grammar-subbtn-${t}`);
@@ -4479,7 +4783,9 @@ let currentSynonymItem = null;
         if (pane) pane.classList.toggle('hidden', t !== subTabName);
       });
 
-      if (subTabName === 'practice') {
+      if (subTabName === 'mcq') {
+        renderGrammarMcqQuestion();
+      } else if (subTabName === 'practice') {
         renderGrammarPracticeQuestion();
       } else if (subTabName === 'theory') {
         renderGrammarTheoryTopics();
@@ -4781,14 +5087,12 @@ let currentSynonymItem = null;
       const topics = getGrammarTheoryTopics();
       if (topics.length === 0) return;
 
-      // 1. Render category pill navigation (Đổi "Tất cả" thành "Động danh từ", bỏ các nút Chuyên đề 1..5)
+      // 1. Render category pill navigation
       const nav = document.getElementById('grammar-theory-topics-nav');
       if (nav) {
         nav.innerHTML = '';
 
-        // Extract categories: mặc định là 'dong_danh_tu' (Động danh từ)
         const categoryMap = new Map();
-        categoryMap.set('dong_danh_tu', { id: 'dong_danh_tu', label: '📘 Động danh từ', count: 0 });
 
         topics.forEach(t => {
           const catId = t.category || 'dong_danh_tu';
@@ -4799,8 +5103,11 @@ let currentSynonymItem = null;
           categoryMap.get(catId).count++;
         });
 
-        if (!globalState.activeTheoryCategory) {
-          globalState.activeTheoryCategory = 'dong_danh_tu';
+        if (!globalState.activeTheoryCategory || !categoryMap.has(globalState.activeTheoryCategory)) {
+          globalState.activeTheoryCategory = categoryMap.has('phao_chuong_5') ? 'phao_chuong_5' : 'dong_danh_tu';
+        }
+        if (globalState.activeTheoryCategory === 'phao_chuong_5' && globalState.collapsedTheoryCards['topic_phao_cap_toc_chuong_5'] === undefined) {
+          globalState.collapsedTheoryCards['topic_phao_cap_toc_chuong_5'] = true;
         }
 
         categoryMap.forEach(cat => {
@@ -4815,18 +5122,18 @@ let currentSynonymItem = null;
         });
       }
 
-      // 2. Filter topics based on category & search
+      // 2. Filter topics based on category & search (search searches across all categories!)
       const query = (globalState.grammarTheorySearch || '').trim().toLowerCase();
       const filteredTopics = topics.filter(t => {
         const catId = t.category || 'dong_danh_tu';
-        if (globalState.activeTheoryCategory && catId !== globalState.activeTheoryCategory) {
-          return false;
-        }
         if (query) {
           const plainTitle = (t.title || '').toLowerCase();
           const plainContent = (t.contentHtml || '').replace(/<[^>]*>/g, ' ').toLowerCase();
           const plainBadge = (t.badge || '').toLowerCase();
           return plainTitle.includes(query) || plainContent.includes(query) || plainBadge.includes(query);
+        }
+        if (globalState.activeTheoryCategory && catId !== globalState.activeTheoryCategory) {
+          return false;
         }
         return true;
       });
@@ -5398,6 +5705,16 @@ let currentSynonymItem = null;
         const active = document.activeElement;
         if (active && (active.tagName === 'INPUT' || active.tagName === 'TEXTAREA')) {
           return;
+        }
+
+        if (globalState.currentEnTab === 'grammar' && globalState.currentGrammarSubTab === 'mcq') {
+          const k = e.key.toLowerCase();
+          if (k === '1' || k === 'a') { e.preventDefault(); selectGrammarMcqOption(0); return; }
+          if (k === '2' || k === 'b') { e.preventDefault(); selectGrammarMcqOption(1); return; }
+          if (k === '3' || k === 'c') { e.preventDefault(); selectGrammarMcqOption(2); return; }
+          if (k === '4' || k === 'd') { e.preventDefault(); selectGrammarMcqOption(3); return; }
+          if (e.key === 'Enter' || e.key === 'ArrowRight') { e.preventDefault(); nextGrammarMcq(); return; }
+          if (e.key === 'ArrowLeft') { e.preventDefault(); prevGrammarMcq(); return; }
         }
 
         if (e.key === 'ArrowRight') {

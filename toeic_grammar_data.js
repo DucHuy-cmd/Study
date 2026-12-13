@@ -5,9 +5,9 @@
 
 var TOEIC_GRAMMAR_DATA = {
   unitId: "unit_5_simple_sentences_and_nouns",
-  unitTitle: "Unit 5: Ngữ Pháp Cốt Lõi TOEIC",
-  unitSubtitle: "Câu Đơn, Danh Từ, Tính Từ, Trạng Từ & Đại Từ (Part 5)",
-  description: "Toàn bộ lý thuyết bài giảng: 3 mẫu câu đơn, Động danh từ, Tính từ & Trạng từ, Đại từ & Bất định, và Unit 5.3 Giới từ & Liên từ.",
+  unitTitle: "Chương 5: Tổng Ôn Ngữ Pháp TOEIC Toàn Diện",
+  unitSubtitle: "Full Unit 5.0 → 5.6 + Bí Kíp Trắc Nghiệm Phụ Lục 2 & 3",
+  description: "Phao ôn thi 1 trang, toàn bộ lý thuyết 5.0 → 5.6 (Câu đơn, Danh-Tính-Trạng, Đại từ, Giới/Liên từ, Động từ & Thì, MĐQH & Rút gọn, So sánh & ĐK) + 48 câu Trắc Nghiệm A/B/C/D.",
 
   // 1. NỘI DUNG LÝ THUYẾT (5 CHUYÊN ĐỀ BÀI HỌC TỪ 6 TRANG ẢNH)
   // 1.1 DỮ LIỆU BẢNG ĐẠI TỪ TƯƠNG TÁC
@@ -70,6 +70,94 @@ var TOEIC_GRAMMAR_DATA = {
     }
   ],
   theoryTopics: [
+    {
+      id: "topic_phao_cap_toc_chuong_5",
+      category: "phao_chuong_5",
+      categoryLabel: "⚡ Phao Cấp Tốc 1 Trang",
+      icon: "⚡",
+      title: "TỜ PHAO ÔN THI CẤP TỐC TOÀN CHƯƠNG 5 (Đọc 10 phút trước giờ thi!)",
+      badge: "Tổng hợp 5.0 → 5.6 + Phụ lục",
+      contentHtml: `
+        <div class="space-y-3 text-xs sm:text-sm text-slate-700 leading-relaxed">
+          <div class="p-3.5 bg-gradient-to-r from-indigo-700 via-blue-700 to-sky-600 text-white rounded-2xl shadow-sm">
+            <div class="font-black text-sm sm:text-base flex items-center gap-1.5">
+              <span>⚡</span> <span>BÍ KÍP TỐI THƯỢNG: ĐỌC CÂU NÀY TRƯỚC KHI CHỌN A/B/C/D</span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 mt-2 text-xs">
+              <div class="p-2.5 bg-white/15 rounded-xl border border-white/20">
+                <strong class="text-amber-200 block">1. Đề cho 4 đáp án CÙNG GỐC, KHÁC ĐUÔI (Từ loại):</strong>
+                Khoanh vùng từ <strong>trước</strong> & <strong>sau</strong> chỗ trống:<br>
+                • <code>MT/TTSH + [ N ]</code> | <code>MT/TTSH + [ Adj ] + N</code><br>
+                • <code>be + [ Adv ] + Adj / V-ing / V3ed</code><br>
+                • <code>V_linking + [ Adj ]</code> | <code>V_thường + [ Adv ]</code>
+              </div>
+              <div class="p-2.5 bg-white/15 rounded-xl border border-white/20">
+                <strong class="text-amber-200 block">2. Đề cho 4 đáp án CHIA ĐỘNG TỪ (Vo, Ving, to V, Ved):</strong>
+                Hỏi: <em>"Mệnh đề đã có V chính (chia thì/MV) chưa?"</em><br>
+                • <strong>CHƯA:</strong> Loại V phụ (<code>to V, Ving, V3</code>) ➔ Xét S ít/nhiều ➔ Thì ➔ Chủ động (có NP/to V sau) vs Bị động (không có NP).<br>
+                • <strong>RỒI:</strong> Loại V chia thì ➔ Rút gọn (<code>V-ing</code> / <code>V3ed</code>) hoặc <code>to Vo</code>.
+              </div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-xs">
+            <!-- 5.0 & 5.1 -->
+            <div class="p-3 bg-blue-50/70 rounded-2xl border border-blue-200 space-y-1">
+              <div class="font-black text-blue-950">📘 5.0 & 5.1: Danh - Tính - Trạng & 5 V_ngoại đặc biệt</div>
+              <p>• <strong>Bẫy N đuôi -al:</strong> <em>proposal, approval, renewal, arrival, denial, disposal</em> (là N, KHÔNG phải Adj!).</p>
+              <p>• <strong>5 V_ngoại đặc biệt + O + Adj:</strong> <code>Find, Deem, Make, Keep, Leave</code>.</p>
+              <p>• <strong>Tính từ phân từ:</strong> <code>-ing</code> (bản chất/chủ động) vs <code>-ed</code> (cảm xúc người/bị động).</p>
+              <p>• <strong>Bẫy Adv không có -ly:</strong> <code>hard, late, early, far, fast</code>, <code>good → well</code>. (<em>hardly</em> = hiếm khi, <em>lately</em> = gần đây).</p>
+            </div>
+
+            <!-- 5.2 -->
+            <div class="p-3 bg-amber-50/70 rounded-2xl border border-amber-200 space-y-1">
+              <div class="font-black text-amber-950">📙 5.2: 6 Vị Trí Đại Từ & Bất Định</div>
+              <p>• <code>___ V</code> ➔ <strong>S</strong> (hoặc ĐTSH khi so sánh) | <code>___ NP</code> ➔ <strong>TTSH</strong>.</p>
+              <p>• <code>V ___</code> ➔ <strong>O</strong> | <code>giới từ ___</code> ➔ <strong>O</strong> | <code>by ___</code> & nhấn mạnh ➔ <strong>ĐTPT (-self)</strong>.</p>
+              <p>• <strong>Bất định Số ít (Vs):</strong> <code>one, each, either, another, someone/everyone/anyone/everything...</code></p>
+              <p>• <strong>Số nhiều (Vo):</strong> <code>a few, both, several, many</code>, <code>Those who (= People who) + Vo</code>.</p>
+              <p>• <strong>Kđđ (Vs):</strong> <code>a little, much</code> | <strong>Cả 2:</strong> <code>all, most, none, half, some, any</code>.</p>
+            </div>
+
+            <!-- 5.3 -->
+            <div class="p-3 bg-rose-50/70 rounded-2xl border border-rose-200 space-y-1">
+              <div class="font-black text-rose-950">📕 5.3: Giới Từ (+ NP/Ving) vs Liên Từ (+ S+V)</div>
+              <p>• <strong>Nhân-quả:</strong> <code>Because of / Due to / On account of / In light of</code> (+NP) vs <code>Because / Since / As / Now that</code> (+SV).</p>
+              <p>• <strong>Nhượng bộ:</strong> <code>Despite / In spite of</code> (+NP) vs <code>Although / Even though / Though</code> (+SV).</p>
+              <p>• <strong>Điều kiện:</strong> <code>In case of</code> (+NP) vs <code>If / Unless / As long as / Providing that</code> (+SV).</p>
+              <p>• <strong>Tuân thủ (+to/by/with):</strong> <code>adhere to</code>, <code>abide by</code>, <code>comply with</code> | <code>prior to</code> (trước), <code>on behalf of</code> (thay mặt).</p>
+            </div>
+
+            <!-- 5.4 -->
+            <div class="p-3 bg-indigo-50/70 rounded-2xl border border-indigo-200 space-y-1">
+              <div class="font-black text-indigo-950">⏳ 5.4: Hòa Hợp S-V, Thì & Thể Giả Định</div>
+              <p>• <strong>Luôn chia Vs:</strong> <code>Each/Every</code>, ĐTBĐ, <code>V-ing</code>, <code>That S+V</code>, tiền/tgian/k/cách, <code>The number of N</code>.</p>
+              <p>• <strong>Chia V_nhiều:</strong> <code>A number of N</code> | Cụm <code>A giới từ B</code> ➔ <strong>chia theo A</strong>.</p>
+              <p>• <strong>Bẫy Tương Lai:</strong> Mệnh đề thời gian (<code>when/after/before/as soon as</code>) chia <strong>Hiện tại đơn</strong> (KHÔNG will).</p>
+              <p>• <strong>Thể Giả Định:</strong> <code>suggest/recommend/insist/require/advise/important/necessary + that + S + (should) + Vo / be</code>.</p>
+            </div>
+
+            <!-- 5.5 -->
+            <div class="p-3 bg-emerald-50/70 rounded-2xl border border-emerald-200 space-y-1">
+              <div class="font-black text-emerald-950">🔀 5.5: Mệnh Đề Quan Hệ & Rút Gọn</div>
+              <p>• <strong>CẤM dùng THAT:</strong> 1) Sau <strong>giới từ</strong> (<code>at which</code> ✅, <code>at that</code> ❌) &nbsp; 2) Sau <strong>dấu phẩy</strong> (<code>, who/which</code> ✅, <code>, that</code> ❌).</p>
+              <p>• <code>Whose + N</code> (sở hữu) | <code>When/Where/Why = Prep + which</code> | <code>What = The thing which</code>.</p>
+              <p>• <strong>Rút gọn MĐQH / Phân từ:</strong> Chủ động ➔ <strong>V-ing</strong> | Bị động ➔ <strong>V3/ed</strong> | Miêu tả ➔ <strong>Adj</strong>.</p>
+            </div>
+
+            <!-- 5.6 -->
+            <div class="p-3 bg-purple-50/70 rounded-2xl border border-purple-200 space-y-1">
+              <div class="font-black text-purple-950">⚖️ 5.6: So Sánh & Câu Điều Kiện (Đảo Ngữ)</div>
+              <p>• <strong>Nhấn mạnh SS hơn:</strong> dùng <code>much / far / even</code> (KHÔNG dùng <code>very</code>!). SS nhất dùng <code>very</code> (<em>the very best</em>).</p>
+              <p>• <strong>7 Cụm thi:</strong> <code>no longer</code>, <code>rather than</code>, <code>no later than</code>, <code>at the latest</code>, <code>at least</code>, <code>the same...as</code>, <code>as soon as possible</code>.</p>
+              <p>• <strong>ĐK Loại 1:</strong> <code>If HTĐ, will Vo</code> (Đảo: <code>Should S Vo</code>) | <strong>Loại 2:</strong> <code>If V2/were, would Vo</code> (Đảo: <code>Were S to Vo / Were S...</code>).</p>
+              <p>• <strong>Loại 3:</strong> <code>If had V3, would have V3</code> (Đảo: <code>Had S V3</code>) | <code>Unless = If...not</code> | <code>Without = If there be no</code>.</p>
+            </div>
+          </div>
+        </div>
+      `
+    },
     {
       id: "topic_cau_don",
       category: "dong_danh_tu",
@@ -1665,6 +1753,431 @@ var TOEIC_GRAMMAR_DATA = {
         </div>
       `
     }
+,
+    {
+      id: "topic_phrasal_verbs_collocations_5_3",
+      category: "gioi_lien_tu",
+      categoryLabel: "📕 Giới từ & Liên từ",
+      icon: "🔥",
+      title: "4. Phrasal Verbs vs Verb+Prep & Cụm Tuân Thủ Hay Thi (5.3)",
+      badge: "Unit 5.3 • Page 104-105",
+      contentHtml: `
+        <div class="space-y-3.5 text-xs sm:text-sm text-slate-700 leading-relaxed">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+            <div class="p-3 bg-blue-50/70 rounded-2xl border border-blue-200 space-y-1.5">
+              <h5 class="font-extrabold text-blue-950">1. Phrasal Verb (Đổi nghĩa hoàn toàn):</h5>
+              <ul class="space-y-1">
+                <li>• <strong>look into</strong> the issue: <em>xem xét, điều tra</em></li>
+                <li>• <strong>carry out</strong> the strategy: <em>thực hiện, tiến hành</em></li>
+                <li>• <strong>put off</strong> the meeting: <em>trì hoãn</em></li>
+                <li>• <strong>run into</strong> problems: <em>gặp phải (vấn đề)</em></li>
+                <li>• <strong>turn down</strong> the offer: <em>từ chối</em></li>
+                <li>• <strong>look over</strong> the proposal: <em>xem qua, kiểm tra sơ</em></li>
+              </ul>
+            </div>
+            <div class="p-3 bg-emerald-50/70 rounded-2xl border border-emerald-200 space-y-1.5">
+              <h5 class="font-extrabold text-emerald-950">2. Verb + Preposition (Giữ nghĩa gốc):</h5>
+              <ul class="space-y-1">
+                <li>• <strong>look at</strong> the report: <em>nhìn vào, xem</em></li>
+                <li>• <strong>contribute to</strong> the campaign: <em>đóng góp vào</em></li>
+                <li>• <strong>apply for</strong> the position: <em>ứng tuyển vào</em></li>
+                <li>• <strong>invest in</strong> new equipment: <em>đầu tư vào</em></li>
+                <li>• <strong>agree with</strong> the proposal: <em>đồng ý với</em></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="p-3.5 bg-amber-50/80 rounded-2xl border border-amber-200 space-y-2 text-xs">
+            <h5 class="font-extrabold text-amber-950">🏆 Cụm Từ Kinh Điển Hay Ra Trắc Nghiệm (Exercise 06 & 07):</h5>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
+              <div class="p-2 bg-white rounded-xl border border-amber-100">• <strong>adhere to / abide by / comply with</strong> = <em>tuân theo</em></div>
+              <div class="p-2 bg-white rounded-xl border border-amber-100">• <strong>deal with</strong> = <em>xử lý, giải quyết</em></div>
+              <div class="p-2 bg-white rounded-xl border border-amber-100">• <strong>on behalf of</strong> = <em>thay mặt cho</em></div>
+              <div class="p-2 bg-white rounded-xl border border-amber-100">• <strong>prior to</strong> = <em>trước khi</em> (thời gian)</div>
+              <div class="p-2 bg-white rounded-xl border border-amber-100">• <strong>in light of</strong> = <em>xét đến, bởi vì</em></div>
+              <div class="p-2 bg-white rounded-xl border border-amber-100">• <strong>throughout</strong> = <em>trong suốt, trên khắp</em></div>
+              <div class="p-2 bg-white rounded-xl border border-amber-100">• <strong>ahead of schedule</strong> = <em>trước tiến độ</em></div>
+              <div class="p-2 bg-white rounded-xl border border-amber-100">• <strong>such as</strong> = <em>chẳng hạn như</em> | <strong>via</strong> = <em>thông qua</em></div>
+            </div>
+          </div>
+        </div>
+      `
+    },
+    {
+      id: "topic_5_4_dong_tu_hoa_hop",
+      category: "dong_tu_thi",
+      categoryLabel: "⏳ Động từ & Thì (5.4)",
+      icon: "⚙️",
+      title: "1. Nhận Biết Động Từ, V Chính vs V Phụ & Sự Hòa Hợp Chủ Ngữ - Động Từ",
+      badge: "Unit 5.4 • Page 111-112",
+      contentHtml: `
+        <div class="space-y-4 text-xs sm:text-sm text-slate-700 leading-relaxed">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+            <div class="p-3.5 bg-blue-50/80 rounded-2xl border border-blue-200 space-y-1.5">
+              <h5 class="font-extrabold text-blue-950">1. Đuôi Động Từ & Phân biệt V chính / V phụ:</h5>
+              <p><strong>5 đuôi V hay gặp:</strong> <code>-ize, -ise, -ate, -en, -ify</code> <em>(implement, consult, approve, distribute, negotiate...)</em>.</p>
+              <div class="p-2 bg-white rounded-xl border border-blue-100">
+                • <strong>V chính (chia thì / MV):</strong> <code>Vo, Vs/es, Ved/2, will/can/should + Vo, am/is/are + Ving...</code><br>
+                • <strong>V phụ (KHÔNG làm V chính):</strong> <code>to Vo, V-ing (đứng 1 mình), V3/ed (rút gọn)</code>.
+              </div>
+            </div>
+            <div class="p-3.5 bg-indigo-50/80 rounded-2xl border border-indigo-200 space-y-1.5">
+              <h5 class="font-extrabold text-indigo-950">2. Cụm Danh Từ Dài Chia Động Từ Theo Từ Nào?</h5>
+              <div class="p-2.5 bg-white rounded-xl border border-indigo-200 font-mono font-black text-indigo-900 text-center">
+                A + giới từ + B ➔ CHIA THEO CHỦ NGỮ A
+              </div>
+              <p class="text-[11px] text-slate-600">VD: <em>The quality <strong>of</strong> these products <strong>is</strong> good.</em> (chia theo <em>quality</em>, không theo <em>products</em>).</p>
+            </div>
+          </div>
+
+          <!-- 7 trường hợp chia Vs -->
+          <div class="p-3.5 bg-amber-50/80 rounded-2xl border border-amber-200 space-y-2 text-xs">
+            <h5 class="font-extrabold text-amber-950">⭐ 7 Trường Hợp Chủ Ngữ LUÔN Chia Động Từ SỐ ÍT (V<sub>s/es</sub>, is, was, has):</h5>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
+              <div class="p-2 bg-white rounded-xl border border-amber-100"><strong>1. Each / Every</strong> (+ N)</div>
+              <div class="p-2 bg-white rounded-xl border border-amber-100"><strong>2. Đại từ bất định:</strong> <em>anyone, everything, someone...</em></div>
+              <div class="p-2 bg-white rounded-xl border border-amber-100"><strong>3. Danh từ riêng:</strong> tên môn học (<em>mathematics</em>), bệnh, tổ chức, quốc gia, phim...</div>
+              <div class="p-2 bg-white rounded-xl border border-amber-100"><strong>4. Khoảng cách, thời gian, tiền bạc</strong> <em>(5 dollars is...)</em></div>
+              <div class="p-2 bg-white rounded-xl border border-amber-100"><strong>5. Mệnh đề danh từ:</strong> <code>That + S + V</code> làm chủ ngữ</div>
+              <div class="p-2 bg-white rounded-xl border border-amber-100"><strong>6. Danh động từ:</strong> <code>V-ing</code> làm chủ ngữ</div>
+              <div class="p-2 bg-white rounded-xl border border-amber-200 sm:col-span-2 bg-emerald-50/50">
+                <strong>7. Bẫy kinh điển:</strong> <code><strong>The</strong> number of + N<sub>s</sub> ➔ <strong>V<sub>ít</sub></strong></code> &nbsp;|&nbsp; Ngược lại: <code><strong>A</strong> number of + N<sub>s</sub> ➔ <strong>V<sub>nhiều</sub></strong></code>
+              </div>
+            </div>
+          </div>
+        </div>
+      `
+    },
+    {
+      id: "topic_5_4_12_thi_bi_dong_gia_dinh",
+      category: "dong_tu_thi",
+      categoryLabel: "⏳ Động từ & Thì (5.4)",
+      icon: "⏳",
+      title: "2. Bảng 9 Thì Chủ Động / Bị Động, Mệnh Đề Thời Gian & Thể Giả Định",
+      badge: "Unit 5.4 • Page 112-114",
+      contentHtml: `
+        <div class="space-y-4 text-xs sm:text-sm text-slate-700 leading-relaxed">
+          <!-- Bảng 9 thì Chủ động vs Bị động -->
+          <div class="p-3.5 bg-white rounded-2xl border border-slate-200 space-y-2">
+            <h5 class="font-extrabold text-slate-900">📋 Bảng Tổng Hợp 9 Thì & Công Thức Bị Động (<code>Be + V3/ed</code>):</h5>
+            <div class="overflow-x-auto rounded-xl border border-slate-200">
+              <table class="w-full text-[11px] sm:text-xs text-left border-collapse">
+                <thead class="bg-slate-100 text-slate-800 font-bold">
+                  <tr>
+                    <th class="p-2">Mốc thời gian</th>
+                    <th class="p-2">Đơn (V)</th>
+                    <th class="p-2">Tiếp diễn (be + Ving)</th>
+                    <th class="p-2">Hoàn thành (have + V3/ed)</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100">
+                  <tr>
+                    <td class="p-2 font-bold text-blue-900 bg-blue-50/50">Hiện tại<br><span class="text-[10px] font-normal text-slate-500">every, always / now / since, recently</span></td>
+                    <td class="p-2">• CĐ: <code>Vs/es / Vo</code><br>• BĐ: <strong class="text-rose-700">am/is/are + V3/ed</strong></td>
+                    <td class="p-2">• CĐ: <code>am/is/are + Ving</code><br>• BĐ: <strong class="text-rose-700">am/is/are + being + V3/ed</strong></td>
+                    <td class="p-2">• CĐ: <code>have/has + V3/ed</code><br>• BĐ: <strong class="text-rose-700">have/has + been + V3/ed</strong></td>
+                  </tr>
+                  <tr>
+                    <td class="p-2 font-bold text-amber-900 bg-amber-50/50">Quá khứ<br><span class="text-[10px] font-normal text-slate-500">last, ago / đang xảy ra chen vào / before, after, by</span></td>
+                    <td class="p-2">• CĐ: <code>V2/ed</code><br>• BĐ: <strong class="text-rose-700">was/were + V3/ed</strong></td>
+                    <td class="p-2">• CĐ: <code>was/were + Ving</code><br>• BĐ: <strong class="text-rose-700">was/were + being + V3/ed</strong></td>
+                    <td class="p-2">• CĐ: <code>had + V3/ed</code><br>• BĐ: <strong class="text-rose-700">had + been + V3/ed</strong></td>
+                  </tr>
+                  <tr>
+                    <td class="p-2 font-bold text-emerald-900 bg-emerald-50/50">Tương lai<br><span class="text-[10px] font-normal text-slate-500">next, tomorrow / before, after, by + mốc TL</span></td>
+                    <td class="p-2">• CĐ: <code>will + Vo</code><br>• BĐ: <strong class="text-rose-700">will + be + V3/ed</strong><br><span class="text-[10px] text-slate-500">(MV + be + V3/ed)</span></td>
+                    <td class="p-2">• CĐ: <code>will + be + Ving</code><br>• BĐ: <strong class="text-rose-700">will + be + being + V3/ed</strong></td>
+                    <td class="p-2">• CĐ: <code>will + have + V3/ed</code><br>• BĐ: <strong class="text-rose-700">will + have + been + V3/ed</strong></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- 2 Bẫy lớn -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+            <div class="p-3.5 bg-indigo-50/80 rounded-2xl border border-indigo-200 space-y-1.5">
+              <h5 class="font-extrabold text-indigo-950">⚠️ Lưu ý 1: Mệnh đề thời gian tương lai</h5>
+              <p>Sau <code>when, while, before, after, as soon as, until</code> nói về tương lai: <strong>KHÔNG chia will</strong> mà chia <strong>Hiện tại đơn</strong>!</p>
+              <p class="p-2 bg-white rounded-xl border border-indigo-100 italic">We will leave when he <strong>arrives</strong> (❌ will arrive).</p>
+              <p class="text-[11px] text-slate-600">Ngoài ra, <em>Hiện tại tiếp diễn</em> có thể chỉ kế hoạch tương lai gần (<em>They are leaving tomorrow</em>).</p>
+            </div>
+
+            <div class="p-3.5 bg-rose-50/80 rounded-2xl border border-rose-200 space-y-1.5">
+              <h5 class="font-extrabold text-rose-950">🔥 Lưu ý 2: Thể Giả Định (Khuyên / Yêu cầu)</h5>
+              <p>Gặp các từ sau + <code>that</code> ➔ Động từ luôn ở dạng <strong>(should) + V<sub>o</sub> / be</strong> (Bỏ -s, bỏ is/will):</p>
+              <div class="p-2 bg-white rounded-xl border border-rose-200 font-semibold text-rose-900">
+                insist, advise, require, ask, request, recommend, suggest, important, necessary + that + S + <strong>V<sub>o</sub> / be</strong>
+              </div>
+              <p class="text-[11px] italic">VD: It is critical that your password <strong>be</strong> changed. / Doctors recommend that a person <strong>exercise</strong> regularly.</p>
+            </div>
+          </div>
+        </div>
+      `
+    },
+    {
+      id: "topic_5_5_menh_de_phan_tu",
+      category: "menh_de_5_5",
+      categoryLabel: "🔀 Quan hệ & Rút gọn (5.5)",
+      icon: "✂️",
+      title: "1. Rút Gọn Mệnh Đề Phân Từ (Participle Clauses)",
+      badge: "Unit 5.5 • Page 115-116",
+      contentHtml: `
+        <div class="space-y-3.5 text-xs sm:text-sm text-slate-700 leading-relaxed">
+          <div class="p-3.5 bg-blue-50/80 rounded-2xl border border-blue-200 space-y-1.5 text-xs">
+            <h5 class="font-extrabold text-blue-950">📌 Điều kiện để rút gọn chủ ngữ 2 mệnh đề:</h5>
+            <p>1) Câu có từ <strong>2 mệnh đề trở lên</strong> &nbsp;|&nbsp; 2) Các mệnh đề phải <strong>CÙNG CHỦ NGỮ</strong> (Nếu khác chủ ngữ thì <strong>KHÔNG rút gọn được</strong>, VD: <em>After the package was delivered, the customer signed...</em> ❌ không rút gọn).</p>
+          </div>
+
+          <div class="overflow-x-auto rounded-2xl border border-slate-200">
+            <table class="w-full text-xs text-left border-collapse bg-white">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2.5">Dạng mệnh đề</th>
+                  <th class="p-2.5">Cách rút gọn (Bỏ S)</th>
+                  <th class="p-2.5">Ví dụ chuẩn bài giảng</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-100">
+                <tr>
+                  <td class="p-2.5 font-bold text-blue-800 bg-blue-50/30">Chủ động</td>
+                  <td class="p-2.5 font-mono font-bold">V ➔ V<sub>ing</sub></td>
+                  <td class="p-2.5">Since <s>he arrived</s> late, the employee missed...<br>➔ <em>Since <strong>arriving</strong> late, the employee missed...</em></td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-bold text-rose-800 bg-rose-50/30">Bị động</td>
+                  <td class="p-2.5 font-mono font-bold">Be V<sub>3/ed</sub> ➔ V<sub>3/ed</sub></td>
+                  <td class="p-2.5">Because <s>the IT technician was</s> frustrated...<br>➔ <em>Because <strong>frustrated</strong> by the software update...</em></td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-bold text-emerald-800 bg-emerald-50/30">Miêu tả (với 'be')</td>
+                  <td class="p-2.5 font-mono font-bold">Be Adj ➔ Adj</td>
+                  <td class="p-2.5">Although <s>the staff members were</s> tired...<br>➔ <em>Although <strong>tired</strong> from working overtime...</em></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      `
+    },
+    {
+      id: "topic_5_5_menh_de_quan_he",
+      category: "menh_de_5_5",
+      categoryLabel: "🔀 Quan hệ & Rút gọn (5.5)",
+      icon: "🔗",
+      title: "2. Mệnh Đề Quan Hệ, Bẫy Cấm 'That' & Rút Gọn MĐQH",
+      badge: "Unit 5.5 • Page 117-121",
+      contentHtml: `
+        <div class="space-y-4 text-xs sm:text-sm text-slate-700 leading-relaxed">
+          <div class="overflow-x-auto rounded-2xl border border-slate-200">
+            <table class="w-full text-xs text-left border-collapse bg-white">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2">Thay thế cho</th>
+                  <th class="p-2">Làm Chủ ngữ (S)</th>
+                  <th class="p-2">Làm Tân ngữ (O)</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-100">
+                <tr>
+                  <td class="p-2 font-bold">N<sub>vật</sub></td>
+                  <td class="p-2"><code>Which / That + V</code></td>
+                  <td class="p-2"><code>Which / That + S + V</code></td>
+                </tr>
+                <tr>
+                  <td class="p-2 font-bold">N<sub>người</sub></td>
+                  <td class="p-2"><code>Who / That + V</code></td>
+                  <td class="p-2"><code>Whom / That + S + V</code></td>
+                </tr>
+                <tr>
+                  <td class="p-2 font-bold text-purple-800">Sở hữu</td>
+                  <td class="p-2" colspan="2"><code>Whose + N + V</code> hoặc <code>Whose + N + S + V</code> <em>(The restaurant whose door is red...)</em></td>
+                </tr>
+                <tr>
+                  <td class="p-2 font-bold text-indigo-800">Trạng từ QH</td>
+                  <td class="p-2" colspan="2">• <code>When</code> (= on/in which) + S + V (thời gian)<br>• <code>Where</code> (= at/in which) + S + V (nơi chốn)<br>• <code>Why</code> (= for which) + S + V (lý do)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+            <div class="p-3.5 bg-rose-50/80 rounded-2xl border border-rose-200 space-y-1.5">
+              <h5 class="font-extrabold text-rose-950">🚫 2 Trường Hợp CẤM Dùng "THAT":</h5>
+              <p><strong>1. Sau Giới từ:</strong> <em>The café at <strong>which</strong> we meet</em> ✅ (<s>at that</s> ❌)</p>
+              <p><strong>2. Sau dấu phẩy ",":</strong> <em>The CEO, <strong>who</strong> has 20 years...</em> ✅ (<s>, that</s> ❌)</p>
+            </div>
+            <div class="p-3.5 bg-indigo-50/80 rounded-2xl border border-indigo-200 space-y-1.5">
+              <h5 class="font-extrabold text-indigo-950">🧩 Đại Từ Quan Hệ Kép (Page 119):</h5>
+              <p>• <code>Whatever / Whichever</code> = <em>Anything which</em></p>
+              <p>• <code>What</code> = <em>The thing which</em> &nbsp;|&nbsp; <code>Whoever</code> = <em>Any person who</em></p>
+              <p>• <code>Whenever</code> = <em>Any time when</em> &nbsp;|&nbsp; <code>Wherever</code> = <em>Any place where</em></p>
+            </div>
+          </div>
+
+          <div class="p-3.5 bg-emerald-50/80 rounded-2xl border border-emerald-200 space-y-1.5 text-xs">
+            <h5 class="font-extrabold text-emerald-950">✂️ Rút Gọn Mệnh Đề Quan Hệ (Page 120):</h5>
+            <p>• <strong>Chủ động</strong> (bỏ ĐTQH, đổi V): ➔ <strong>V<sub>ing</sub></strong> (<em>The restaurant serving Italian food...</em>)</p>
+            <p>• <strong>Bị động</strong> (bỏ ĐTQH + be): ➔ <strong>V<sub>3/ed</sub></strong> (<em>The woman promoted to manager...</em>)</p>
+            <p>• <strong>Miêu tả</strong> (bỏ ĐTQH + be): ➔ <strong>Adj</strong> (<em>The restaurant busy at the moment...</em>)</p>
+            <p>• <strong>Tân ngữ</strong> (ĐTQH thay cho O): ➔ <strong>Bỏ ĐTQH luôn</strong> (<em>The feedback [which] the customers provided...</em>)</p>
+          </div>
+        </div>
+      `
+    },
+    {
+      id: "topic_5_6_so_sanh",
+      category: "so_sanh_dk",
+      categoryLabel: "⚖️ So sánh, ĐK & Mẹo (5.6)",
+      icon: "📊",
+      title: "1. Toàn Bộ So Sánh, Bẫy Nhấn Mạnh & 7 Cụm So Sánh Hay Thi (5.6)",
+      badge: "Unit 5.6 • Page 122-125",
+      contentHtml: `
+        <div class="space-y-4 text-xs sm:text-sm text-slate-700 leading-relaxed">
+          <div class="overflow-x-auto rounded-2xl border border-slate-200">
+            <table class="w-full text-xs text-left border-collapse bg-white">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2">Dạng</th>
+                  <th class="p-2">Công thức chuẩn</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-100">
+                <tr>
+                  <td class="p-2 font-bold text-blue-900">So sánh hơn</td>
+                  <td class="p-2">• Ngắn: <code>(+ much/far/even) + Adj/Adv-er + than</code><br>• Dài: <code>(+ much/far/even) + more Adj/Adv + than</code></td>
+                </tr>
+                <tr>
+                  <td class="p-2 font-bold text-indigo-900">So sánh nhất</td>
+                  <td class="p-2"><code>the Adj/Adv-est</code> hoặc <code>the most Adj/Adv (+ N)</code><br><em>*Mẹo nhấn mạnh nhất:</em> <code>the very best</code> (Rất hay bẫy!)</td>
+                </tr>
+                <tr>
+                  <td class="p-2 font-bold text-emerald-900">So sánh bằng / kém</td>
+                  <td class="p-2">• Bằng: <code>(+ twice/three times) + as Adj/Adv as</code><br>• Kém: <code>(+ much/far/even) + less Adj/Adv + than</code></td>
+                </tr>
+                <tr>
+                  <td class="p-2 font-bold text-purple-900">Đồng tiến / Lũy tiến</td>
+                  <td class="p-2">• <strong>Càng... càng:</strong> <code>The + SS hơn + S+V, the + SS hơn + S+V</code><br>• <strong>Ngày càng:</strong> <code>harder and harder / more and more effectively</code></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+            <div class="p-3 bg-rose-50/80 rounded-2xl border border-rose-200 space-y-1">
+              <h5 class="font-extrabold text-rose-950">⚠️ Bẫy Hay Sai Trong Trắc Nghiệm:</h5>
+              <p>1. <strong>Nhấn mạnh so sánh hơn:</strong> Dùng <code>much / far / even</code> (❌ KHÔNG dùng <code>very</code> hay <code>more</code> trước từ đã chia hơn như <em>higher</em>).</p>
+              <p>2. <strong>So sánh giữa 2 vật (Of the two...):</strong> Dùng <code>the + SS hơn</code> (VD: <em>the more exciting game</em>) chứ KHÔNG dùng <em>the most</em>.</p>
+              <p>3. <strong>Bất quy tắc:</strong> <code>good/well → better/best</code>, <code>bad/badly → worse/worst</code>, <code>many/much → more/most</code>, <code>little → less/least</code>.</p>
+            </div>
+            <div class="p-3 bg-amber-50/80 rounded-2xl border border-amber-200 space-y-1">
+              <h5 class="font-extrabold text-amber-950">🏆 7 Cụm Từ So Sánh Bắt Buộc Thuộc (P.125):</h5>
+              <p>• <strong>no longer</strong>: <em>không còn ... nữa</em></p>
+              <p>• <strong>A rather than B</strong>: <em>A thay vì B</em></p>
+              <p>• <strong>no later than</strong>: <em>không muộn hơn</em> | <strong>at the latest</strong>: <em>muộn nhất là</em></p>
+              <p>• <strong>at least</strong>: <em>ít nhất là</em> | <strong>the same ... as</strong>: <em>giống như</em></p>
+              <p>• <strong>as soon as possible</strong>: <em>càng sớm càng tốt</em></p>
+            </div>
+          </div>
+        </div>
+      `
+    },
+    {
+      id: "topic_5_6_cau_dieu_kien",
+      category: "so_sanh_dk",
+      categoryLabel: "⚖️ So sánh, ĐK & Mẹo (5.6)",
+      icon: "🔀",
+      title: "2. Câu Điều Kiện (Loại 0, 1, 2, 3, Hỗn Hợp) & Đảo Ngữ (5.6)",
+      badge: "Unit 5.6 • Page 126-127",
+      contentHtml: `
+        <div class="space-y-3.5 text-xs sm:text-sm text-slate-700 leading-relaxed">
+          <div class="overflow-x-auto rounded-2xl border border-slate-200">
+            <table class="w-full text-[11px] sm:text-xs text-left border-collapse bg-white">
+              <thead class="bg-slate-100 text-slate-800 font-bold">
+                <tr>
+                  <th class="p-2">Loại ĐK</th>
+                  <th class="p-2">If-clause (Thường / <span class="text-indigo-700">Đảo ngữ</span>)</th>
+                  <th class="p-2">Main clause</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-100">
+                <tr>
+                  <td class="p-2 font-bold">Zero (Hiển nhiên)</td>
+                  <td class="p-2">• <code>If S + Vs/es/0</code><br>• <strong class="text-indigo-700">Should S + Vo</strong></td>
+                  <td class="p-2"><code>S + Vs/es/0</code></td>
+                </tr>
+                <tr>
+                  <td class="p-2 font-bold text-blue-900">Loại 1 (Có thật HT/TL)</td>
+                  <td class="p-2">• <code>If S + Vs/es/0</code><br>• <strong class="text-indigo-700">Should S + Vo</strong> <em>(Should it rain...)</em></td>
+                  <td class="p-2"><code>S + will + Vo</code><br><span class="text-[10px] text-slate-500">(hoặc câu mệnh lệnh: contact us...)</span></td>
+                </tr>
+                <tr>
+                  <td class="p-2 font-bold text-amber-900">Loại 2 (Trái HT)</td>
+                  <td class="p-2">• <code>If S + V2 / were</code><br>• <strong class="text-indigo-700">Were S + to Vo</strong> / <strong class="text-indigo-700">Were S + miêu tả</strong></td>
+                  <td class="p-2"><code>S + would + Vo</code></td>
+                </tr>
+                <tr>
+                  <td class="p-2 font-bold text-rose-900">Loại 3 (Trái QK)</td>
+                  <td class="p-2">• <code>If S + had + V3</code><br>• <strong class="text-indigo-700">Had S + V3</strong></td>
+                  <td class="p-2"><code>S + would have + V3</code></td>
+                </tr>
+                <tr>
+                  <td class="p-2 font-bold text-purple-900">Hỗn hợp (QK ➔ HT)</td>
+                  <td class="p-2">• <code>If S + had + V3</code> / <strong class="text-indigo-700">Had S + V3</strong></td>
+                  <td class="p-2"><code>S + would + Vo (... now)</code></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="p-3 bg-emerald-50/80 rounded-2xl border border-emerald-200 text-xs space-y-1">
+            <h5 class="font-extrabold text-emerald-950">📌 Cụm Từ Điều Kiện Thay Thế (Page 127):</h5>
+            <p>• <strong>Unless = If ... not</strong> <em>(nếu không / trừ khi)</em>: <em>Unless the budget is approved = If the budget is not approved...</em></p>
+            <p>• <strong>Without = If there be no</strong> <em>(nếu không có)</em>: <em>Without water, life wouldn't exist = If there were no water...</em></p>
+          </div>
+        </div>
+      `
+    },
+    {
+      id: "topic_phu_luc_2_3_meo_trac_nghiem",
+      category: "so_sanh_dk",
+      categoryLabel: "⚖️ So sánh, ĐK & Mẹo (5.6)",
+      icon: "🎯",
+      title: "3. Phụ Lục 2 & 3: Quy Trình Giải Nhanh Trắc Nghiệm Từ Loại & Động Từ",
+      badge: "Phụ lục 2 & 3 • Page 133, 139",
+      contentHtml: `
+        <div class="space-y-3.5 text-xs sm:text-sm text-slate-700 leading-relaxed">
+          <div class="p-3.5 bg-blue-50/80 rounded-2xl border border-blue-200 space-y-1.5 text-xs">
+            <h5 class="font-extrabold text-blue-950">🔎 PHỤ LỤC 2: Bài Tập Từ Loại (4 đáp án cùng gốc khác đuôi)</h5>
+            <p><strong>Bước 1:</strong> Khoanh vùng chứa <code>___</code> (nhìn ra trước & sau gặp giới từ, liên từ, dấu phẩy, V chia thì... thì dừng lại; gặp mạo từ/TTSH thì ôm vào trong cụm).</p>
+            <p><strong>Bước 2:</strong> Xét cấu trúc cụm cần điền là N, Adj, hay Adv (nhớ: <code>be + Adv + Adj/Ving/V3ed</code>; <code>MT/TTSH + Adj + N</code>).</p>
+            <p><strong>Bước 3:</strong> Dịch nhanh nếu có 2 đáp án cùng từ loại (vd: 2 danh từ chỉ người vs vật).</p>
+          </div>
+
+          <div class="p-3.5 bg-indigo-50/80 rounded-2xl border border-indigo-200 space-y-2 text-xs">
+            <h5 class="font-extrabold text-indigo-950">⚡ PHỤ LỤC 3: Bài Tập Động Từ (4 đáp án chia Vo, to Vo, Ving, V2/ed, V3/ed)</h5>
+            <div class="p-2 bg-white rounded-xl border border-indigo-200 font-bold text-center text-indigo-900">
+              LUÔN HỎI: Mệnh đề chứa "___" ĐÃ CÓ V CHÍNH (V thì / MV) CHƯA?
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              <div class="p-2.5 bg-white rounded-xl border border-indigo-100 space-y-1">
+                <strong class="text-rose-700 block">TH1: CHƯA có V chính</strong>
+                <p>1. Loại đáp án là V phụ (<code>to V, Ving, V3/ed</code>).</p>
+                <p>2. Xác định S là số ít hay số nhiều.</p>
+                <p>3. Chia thì dựa theo dấu hiệu thời gian / điều kiện.</p>
+                <p>4. Xét Chủ động (có NP / to V ngay sau) vs Bị động (không có NP sau & là V ngoại).</p>
+              </div>
+              <div class="p-2.5 bg-white rounded-xl border border-indigo-100 space-y-1">
+                <strong class="text-emerald-700 block">TH2: ĐÃ CÓ V chính rồi</strong>
+                <p>1. Loại ngay các đáp án V chia thì (<code>Vs/es, V2/ed, will...</code>).</p>
+                <p>2. Xét xem cần Rút gọn MĐQH (<code>V-ing</code> chủ động / <code>V3/ed</code> bị động) hay áp dụng cấu trúc từ loại / <code>to V</code>.</p>
+                <p>3. Dịch lại mối quan hệ S & V để chốt.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      `
+    }
   ],
 
   // 2. BỘ CÂU HỎI LUYỆN GÕ PHẢN XẠ (20 CÂU CỐT LÕI)
@@ -2593,7 +3106,454 @@ Câu đơn | Mẫu câu đơn 3 là gì? | S + V linking + phần miêu tả | S
 Bẫy đuôi | Nêu 3 danh từ có đuôi -al đặc biệt? | proposal, approval, renewal | proposal approval renewal, proposal, approval, renewal, arrival | Đây là các danh từ hay bị nhầm thành tính từ trong đề Part 5
 Cụm Noun | Công thức chuẩn của Cụm danh từ là gì? | MT/TTSH + ADV + ADJ + N | MT + ADV + ADJ + N, TTSH + ADV + ADJ + N, ADV + ADJ + N | Ví dụ: An extremely beautiful actress
 Cụm Noun | Thứ tự dịch cụm danh từ là gì? | phải sang trái | tu phai sang trai, phai qua trai, tu cuoi len dau, cuoi len dau | Dịch từ danh từ chính cuối cụm ngược lên đầu
-Từ loại | Information là danh từ đếm được hay không đếm được? | không đếm được | khong dem duoc, uncountable, N khong dem duoc | Không bao giờ dùng an information hay thêm -s`
+Từ loại | Information là danh từ đếm được hay không đếm được? | không đếm được | khong dem duoc, uncountable, N khong dem duoc | Không bao giờ dùng an information hay thêm -s`,
+
+  // 4. BỘ 48 CÂU TRẮC NGHIỆM A/B/C/D ÔN THI TOÀN CHƯƠNG 5 (CHUẨN SÁCH BÀI TẬP & ĐỀ THI)
+  mcqQuestions: [
+    // --- UNIT 5.0 & 5.1: CÂU ĐƠN, DANH - TÍNH - TRẠNG (8 câu) ---
+    {
+      id: "mcq_1",
+      category: "5_0_5_1",
+      categoryLabel: "5.0-5.1 Danh-Tính-Trạng",
+      question: "Present your _______ letter at the front desk to receive your room key and welcome packet.",
+      options: ["confirmation", "designation", "notification", "decision"],
+      correctIndex: 0,
+      explanation: "Sau TTSH 'your' và trước N 'letter' tạo cụm danh từ 'confirmation letter' (thư xác nhận)."
+    },
+    {
+      id: "mcq_2",
+      category: "5_0_5_1",
+      categoryLabel: "5.0-5.1 Danh-Tính-Trạng",
+      question: "If you choose to hire one of our lawyers to represent you, you will be asked to sign _______ forms.",
+      options: ["several", "something", "a little", "much"],
+      correctIndex: 0,
+      explanation: "'forms' là danh từ đếm được số nhiều (Ns) ➔ chọn 'several + Ns'. ('something' không cộng N; 'a little/much' + Nkđđ)."
+    },
+    {
+      id: "mcq_3",
+      category: "5_0_5_1",
+      categoryLabel: "5.0-5.1 Danh-Tính-Trạng",
+      question: "The supervisor monitored _______ closely throughout the first quarter.",
+      options: ["progress", "progresses", "progressive", "progressively"],
+      correctIndex: 0,
+      explanation: "Sau ngoại động từ 'monitored' cần Tân ngữ (Danh từ). 'progress' (sự tiến triển) là danh từ không đếm được nên KHÔNG thêm -es."
+    },
+    {
+      id: "mcq_4",
+      category: "5_0_5_1",
+      categoryLabel: "5.0-5.1 Danh-Tính-Trạng",
+      question: "Because the IT development education industry looks _______, there has been a lot of investment there.",
+      options: ["promising", "missing", "detailed", "custom"],
+      correctIndex: 0,
+      explanation: "Sau Linking Verb 'looks' (trông có vẻ) cần Tính từ bổ nghĩa cho 'industry'. 'promising' = đầy hứa hẹn (bản chất ➔ dùng -ing)."
+    },
+    {
+      id: "mcq_5",
+      category: "5_0_5_1",
+      categoryLabel: "5.0-5.1 Danh-Tính-Trạng",
+      question: "Feedback forms indicate that visitors are finding our product workshop very _______.",
+      options: ["interested", "informative", "willing", "potential"],
+      correctIndex: 1,
+      explanation: "Cấu trúc ngoại động từ đặc biệt: find + O (workshop) + Adj. 'informative' (nhiều thông tin bổ ích) hợp nghĩa nhất cho buổi hội thảo."
+    },
+    {
+      id: "mcq_6",
+      category: "5_0_5_1",
+      categoryLabel: "5.0-5.1 Danh-Tính-Trạng",
+      question: "The elevators in the north wing will be _______ closed for maintenance next week.",
+      options: ["temporarily", "temporary", "temporariness", "tempting"],
+      correctIndex: 0,
+      explanation: "Cấu trúc vàng: be + Adv + V3/ed ('will be [temporarily] closed'). Cần Trạng từ bổ nghĩa cho động từ 'closed'."
+    },
+    {
+      id: "mcq_7",
+      category: "5_0_5_1",
+      categoryLabel: "5.0-5.1 Danh-Tính-Trạng",
+      question: "All passengers' seat belts are _______ fastened prior to takeoff.",
+      options: ["secure", "securely", "security", "securing"],
+      correctIndex: 1,
+      explanation: "Cấu trúc: be (are) + Adv + V3/ed (fastened) ➔ chọn Trạng từ 'securely' (được thắt chặt an toàn)."
+    },
+    {
+      id: "mcq_8",
+      category: "5_0_5_1",
+      categoryLabel: "5.0-5.1 Danh-Tính-Trạng",
+      question: "The municipal road repaving project is _______ on schedule.",
+      options: ["current", "currently", "currency", "currents"],
+      correctIndex: 1,
+      explanation: "'on schedule' (đúng tiến độ) là cụm giới từ cố định không chen Adj vào, nên trước cụm giới từ cần Trạng từ 'currently' (hiện tại đang)."
+    },
+
+    // --- UNIT 5.2: ĐẠI TỪ & ĐẠI TỪ BẤT ĐỊNH (7 câu) ---
+    {
+      id: "mcq_9",
+      category: "5_2",
+      categoryLabel: "5.2 Đại từ & Bất định",
+      question: "_______ need to renew their subscription before it expires next month.",
+      options: ["All", "Anyone", "Each", "Everyone"],
+      correctIndex: 0,
+      explanation: "Động từ 'need' chia số nhiều nguyên mẫu (Vo) và 'their' chỉ số nhiều ➔ chọn 'All'. (Anyone, Each, Everyone chỉ đi với Vs)."
+    },
+    {
+      id: "mcq_10",
+      category: "5_2",
+      categoryLabel: "5.2 Đại từ & Bất định",
+      question: "_______ of the proposals met the client's expectations, so we need to revise them.",
+      options: ["Much", "Little", "None", "Enough"],
+      correctIndex: 2,
+      explanation: "'proposals' là danh từ số nhiều ➔ loại Much, Little (dùng cho Nkđđ). Hợp nghĩa 'phải sửa lại chúng' ➔ chọn 'None' (Không đề xuất nào đạt)."
+    },
+    {
+      id: "mcq_11",
+      category: "5_2",
+      categoryLabel: "5.2 Đại từ & Bất định",
+      question: "The sales figures for real vanilla extract are much higher than _______ of imitation vanilla.",
+      options: ["that", "either", "those", "both"],
+      correctIndex: 2,
+      explanation: "Chỗ trống thay thế cho danh từ số nhiều đã nêu trước đó ('sales figures') trong cấu trúc so sánh ➔ dùng 'those'."
+    },
+    {
+      id: "mcq_12",
+      category: "5_2",
+      categoryLabel: "5.2 Đại từ & Bất định",
+      question: "Granolin Café offers discount coupons to _______ who post about it on social media.",
+      options: ["those", "them", "anyone", "another"],
+      correctIndex: 0,
+      explanation: "Cấu trúc kinh điển: 'those who' (= people who) + V số nhiều ('post'). Nếu dùng 'anyone who' thì V phải chia 'posts'."
+    },
+    {
+      id: "mcq_13",
+      category: "5_2",
+      categoryLabel: "5.2 Đại từ & Bất định",
+      question: "The packages in this shipment should be handled with care, as _______ contain fragile goods.",
+      options: ["each", "such", "everything", "many"],
+      correctIndex: 3,
+      explanation: "Động từ 'contain' chia nguyên mẫu Vo (số nhiều) ➔ chọn 'many'. (each và everything chỉ đi với Vs)."
+    },
+    {
+      id: "mcq_14",
+      category: "5_2",
+      categoryLabel: "5.2 Đại từ & Bất định",
+      question: "Although high-end laptop computers attract a lot of attention, people actually buy affordable _______.",
+      options: ["another", "other", "everything", "ones"],
+      correctIndex: 3,
+      explanation: "'ones' là đại từ thay thế cho danh từ đếm được số nhiều đã nhắc trước đó ('laptop computers')."
+    },
+    {
+      id: "mcq_15",
+      category: "5_2",
+      categoryLabel: "5.2 Đại từ & Bất định",
+      question: "The artist will conduct a three-week workshop at _______ studio.",
+      options: ["she", "her", "hers", "herself"],
+      correctIndex: 1,
+      explanation: "Bước 2 (___ NP): Phía sau chỗ trống là danh từ 'studio' ➔ bắt buộc chọn Tính từ sở hữu (TTSH) là 'her' (TTSH + N)."
+    },
+
+    // --- UNIT 5.3: GIỚI TỪ, PHRASAL VERBS & LIÊN TỪ (8 câu) ---
+    {
+      id: "mcq_16",
+      category: "5_3",
+      categoryLabel: "5.3 Giới từ & Liên từ",
+      question: "All timesheets for the month of June must be submitted _______ 5:00 p.m. this Friday.",
+      options: ["within", "by", "until", "for"],
+      correctIndex: 1,
+      explanation: "'by + mốc thời gian' mang nghĩa 'trước / chậm nhất là...' (hạn nộp bài / deadline). 'within' + khoảng thời gian."
+    },
+    {
+      id: "mcq_17",
+      category: "5_3",
+      categoryLabel: "5.3 Giới từ & Liên từ",
+      question: "_______ the month of August, the Rochester Modern Art Gallery will be closed for renovations.",
+      options: ["Between", "At", "Inside", "Throughout"],
+      correctIndex: 3,
+      explanation: "'Throughout + khoảng thời gian' = trong suốt (suốt cả tháng 8)."
+    },
+    {
+      id: "mcq_18",
+      category: "5_3",
+      categoryLabel: "5.3 Giới từ & Liên từ",
+      question: "_______ the extreme weather conditions, several roads in the national park will temporarily be closed.",
+      options: ["Except", "According to", "In light of", "Prior to"],
+      correctIndex: 2,
+      explanation: "'In light of + NP' = xét đến, bởi vì (xét đến điều kiện thời tiết khắc nghiệt, nhiều con đường sẽ tạm đóng)."
+    },
+    {
+      id: "mcq_19",
+      category: "5_3",
+      categoryLabel: "5.3 Giới từ & Liên từ",
+      question: "_______ budget constraints, all full-time employees will receive a 3 percent salary increase.",
+      options: ["Despite", "Because", "In", "Besides"],
+      correctIndex: 0,
+      explanation: "Sau chỗ trống là Cụm danh từ ('budget constraints') và 2 vế mang nghĩa tương phản nhượng bộ ➔ chọn giới từ 'Despite' (mặc dù)."
+    },
+    {
+      id: "mcq_20",
+      category: "5_3",
+      categoryLabel: "5.3 Giới từ & Liên từ",
+      question: "Annual bonuses will continue to be awarded to sales representatives _______ our sales volumes remain high.",
+      options: ["as long as", "by means of", "in addition to", "with regard to"],
+      correctIndex: 0,
+      explanation: "Phía sau chỗ trống là một Mệnh đề (S 'our sales volumes' + V 'remain') ➔ phải chọn Liên từ 'as long as' (miễn là). 3 đáp án kia là Giới từ."
+    },
+    {
+      id: "mcq_21",
+      category: "5_3",
+      categoryLabel: "5.3 Giới từ & Liên từ",
+      question: "_______ the terms of the merger were agreed to at the meeting, they still must be formally approved.",
+      options: ["Rather than", "In spite of", "Regarding", "Even though"],
+      correctIndex: 3,
+      explanation: "Phía sau là Mệnh đề (the terms ... were agreed) và ý nhượng bộ ➔ chọn Liên từ 'Even though' (mặc dù). 'In spite of' là giới từ (+ NP/Ving)."
+    },
+    {
+      id: "mcq_22",
+      category: "5_3",
+      categoryLabel: "5.3 Giới từ & Liên từ",
+      question: "Depending on _______ your room was occupied the previous night, early check-in may be available.",
+      options: ["that", "where", "either", "whether"],
+      correctIndex: 3,
+      explanation: "Sau giới từ 'on' mang nghĩa 'tùy thuộc vào việc LIỆU RẰNG phòng có người ở tối trước hay không' ➔ chọn 'whether'."
+    },
+    {
+      id: "mcq_23",
+      category: "5_3",
+      categoryLabel: "5.3 Giới từ & Liên từ",
+      question: "All employees must _______ the new safety regulations to ensure a secure workplace.",
+      options: ["comply with", "look into", "turn down", "put off"],
+      correctIndex: 0,
+      explanation: "'comply with' (= abide by / adhere to) = tuân theo quy định."
+    },
+
+    // --- UNIT 5.4: ĐỘNG TỪ, HÒA HỢP S-V, THÌ, BỊ ĐỘNG & GIẢ ĐỊNH (9 câu) ---
+    {
+      id: "mcq_24",
+      category: "5_4",
+      categoryLabel: "5.4 Động từ & Thì",
+      question: "The number of applicants for the marketing position _______ significantly this year.",
+      options: ["have increased", "has increased", "are increasing", "were increased"],
+      correctIndex: 1,
+      explanation: "Quy tắc vàng: 'The number of + Ns' luôn chia động từ SỐ ÍT ➔ 'has increased'. (Ngược lại 'A number of + Ns' mới chia số nhiều)."
+    },
+    {
+      id: "mcq_25",
+      category: "5_4",
+      categoryLabel: "5.4 Động từ & Thì",
+      question: "The quality of the raw materials used in these products _______ strictly inspected.",
+      options: ["are", "were", "is", "have been"],
+      correctIndex: 2,
+      explanation: "Quy tắc 'A giới từ B': Chủ ngữ chính là 'The quality' (không đếm được/số ít), đứng trước giới từ 'of' ➔ chia động từ số ít 'is'."
+    },
+    {
+      id: "mcq_26",
+      category: "5_4",
+      categoryLabel: "5.4 Động từ & Thì",
+      question: "We will leave for the airport as soon as the manager _______ at the office.",
+      options: ["will arrive", "arrives", "arrived", "arriving"],
+      correctIndex: 1,
+      explanation: "Bẫy mệnh đề thời gian tương lai (after/before/when/as soon as): KHÔNG chia 'will', bắt buộc chia Hiện tại đơn ➔ 'arrives'."
+    },
+    {
+      id: "mcq_27",
+      category: "5_4",
+      categoryLabel: "5.4 Động từ & Thì",
+      question: "Doctors recommend that a person over 60 _______ regularly to maintain good health.",
+      options: ["exercises", "exercised", "exercise", "will exercise"],
+      correctIndex: 2,
+      explanation: "Thể giả định (recommend/suggest/require/insist + that + S + [should] + Vo) ➔ chọn động từ nguyên mẫu 'exercise' (không chia -s)."
+    },
+    {
+      id: "mcq_28",
+      category: "5_4",
+      categoryLabel: "5.4 Động từ & Thì",
+      question: "It is critical that your password _______ changed every three months for security.",
+      options: ["is", "will be", "be", "was"],
+      correctIndex: 2,
+      explanation: "Thể giả định (It is critical/important/necessary + that + S + [should] + be + V3/ed) ➔ chọn nguyên mẫu 'be'."
+    },
+    {
+      id: "mcq_29",
+      category: "5_4",
+      categoryLabel: "5.4 Động từ & Thì",
+      question: "By the time the new branch opens next month, all equipment _______ installed.",
+      options: ["will have been", "has been", "will be installing", "installed"],
+      correctIndex: 0,
+      explanation: "'By the time + Hiện tại đơn (opens next month)' ➔ Vế chính chia Tương lai hoàn thành. Equipment được lắp đặt (bị động) ➔ 'will have been'."
+    },
+    {
+      id: "mcq_30",
+      category: "5_4",
+      categoryLabel: "5.4 Động từ & Thì",
+      question: "The monthly financial report _______ by the accounting team at the moment.",
+      options: ["is preparing", "is being prepared", "has prepared", "prepares"],
+      correctIndex: 1,
+      explanation: "'at the moment' = Hiện tại tiếp diễn. Chủ ngữ 'report' chịu tác động (được chuẩn bị) ➔ Bị động HTTD: 'is being prepared'."
+    },
+    {
+      id: "mcq_31",
+      category: "5_4",
+      categoryLabel: "5.4 Động từ & Thì",
+      question: "Implementing the new tracking software _______ among the company's top priorities this year.",
+      options: ["are", "were", "is", "have been"],
+      correctIndex: 2,
+      explanation: "Chủ ngữ là Danh động từ V-ing ('Implementing the new tracking software') ➔ luôn chia động từ số ít 'is'."
+    },
+    {
+      id: "mcq_32",
+      category: "5_4",
+      categoryLabel: "5.4 Động từ & Thì",
+      question: "The Darlingstone Hotel _______ a complimentary breakfast to all of its guests.",
+      options: ["offering", "to offer", "is offering", "offered to"],
+      correctIndex: 2,
+      explanation: "Phụ lục 3: Câu chưa có V chính ➔ loại ngay V phụ ('offering', 'to offer'). Phía sau có Cụm N ('a complimentary breakfast') ➔ Chủ động 'is offering'."
+    },
+
+    // --- UNIT 5.5: MỆNH ĐỀ PHÂN TỪ & MỆNH ĐỀ QUAN HỆ (8 câu) ---
+    {
+      id: "mcq_33",
+      category: "5_5",
+      categoryLabel: "5.5 MĐQH & Rút gọn",
+      question: "Because _______ by the recent software update, the IT technician contacted customer support.",
+      options: ["frustrating", "frustrated", "frustrate", "frustration"],
+      correctIndex: 1,
+      explanation: "Rút gọn mệnh đề trạng ngữ bị động ('Because the IT technician was frustrated by...') ➔ Bỏ S và 'be', giữ lại V3/ed 'frustrated'."
+    },
+    {
+      id: "mcq_34",
+      category: "5_5",
+      categoryLabel: "5.5 MĐQH & Rút gọn",
+      question: "Since _______ near the city center, the boutique hotel attracts many international tourists.",
+      options: ["locating", "locate", "located", "is located"],
+      correctIndex: 2,
+      explanation: "Rút gọn mệnh đề bị động ('Since it is located near...') ➔ bỏ S & 'be', còn lại V3/ed 'located'."
+    },
+    {
+      id: "mcq_35",
+      category: "5_5",
+      categoryLabel: "5.5 MĐQH & Rút gọn",
+      question: "The café _______ we usually meet for our weekly coffee is closed for renovations today.",
+      options: ["which", "that", "at which", "at that"],
+      correctIndex: 2,
+      explanation: "Phía sau đủ S + V ('we usually meet') nên cần Trạng từ QH ('where' hoặc 'at which'). Cấm dùng 'that' sau giới từ ('at that' ❌)."
+    },
+    {
+      id: "mcq_36",
+      category: "5_5",
+      categoryLabel: "5.5 MĐQH & Rút gọn",
+      question: "The CEO, _______ has over 20 years of management experience, will give the keynote speech.",
+      options: ["that", "whom", "who", "whose"],
+      correctIndex: 2,
+      explanation: "CẤM dùng 'that' sau dấu phẩy! Chỗ trống thay cho người ('The CEO') làm chủ ngữ trước V ('has') ➔ chọn 'who'."
+    },
+    {
+      id: "mcq_37",
+      category: "5_5",
+      categoryLabel: "5.5 MĐQH & Rút gọn",
+      question: "The employee _______ performance exceeded expectations received a generous year-end bonus.",
+      options: ["who", "whom", "whose", "which"],
+      correctIndex: 2,
+      explanation: "Giữa 2 danh từ ('The employee' và 'performance' - hiệu suất của nhân viên) ➔ dùng Đại từ quan hệ sở hữu 'whose' (whose + N + V)."
+    },
+    {
+      id: "mcq_38",
+      category: "5_5",
+      categoryLabel: "5.5 MĐQH & Rút gọn",
+      question: "The prize will go to _______ finishes the quarterly sales challenge first.",
+      options: ["who", "whoever", "whomever", "whatever"],
+      correctIndex: 1,
+      explanation: "Cần Đại từ quan hệ kép (= any person who / bất kỳ ai mà) làm chủ ngữ cho 'finishes' ➔ chọn 'whoever'."
+    },
+    {
+      id: "mcq_39",
+      category: "5_5",
+      categoryLabel: "5.5 MĐQH & Rút gọn",
+      question: "The documents _______ yesterday by the administrative assistant are on the manager's desk.",
+      options: ["submitting", "submitted", "submit", "were submitted"],
+      correctIndex: 1,
+      explanation: "Câu đã có V chính ('are') ➔ loại 'submit', 'were submitted'. 'The documents' được nộp (bị động) ➔ rút gọn MĐQH bằng V3/ed 'submitted'."
+    },
+    {
+      id: "mcq_40",
+      category: "5_5",
+      categoryLabel: "5.5 MĐQH & Rút gọn",
+      question: "The employees _______ in the sales department attend team briefings daily.",
+      options: ["work", "working", "worked", "are working"],
+      correctIndex: 1,
+      explanation: "Câu đã có V chính ('attend') ➔ loại 'work', 'are working'. Nhân viên tự làm việc (chủ động) ➔ rút gọn MĐQH bằng V-ing 'working'."
+    },
+
+    // --- UNIT 5.6: SO SÁNH & CÂU ĐIỀU KIỆN + ĐẢO NGỮ (8 câu) ---
+    {
+      id: "mcq_41",
+      category: "5_6",
+      categoryLabel: "5.6 So sánh & ĐK",
+      question: "Of the two games, no one thought the previous one was _______ exciting game.",
+      options: ["much", "most", "the most", "the more"],
+      correctIndex: 3,
+      explanation: "Bẫy kinh điển P.123: So sánh giữa ĐÚNG 2 đối tượng ('Of the two games') ➔ dùng 'the + so sánh hơn' = 'the more exciting game' (KHÔNG dùng the most)."
+    },
+    {
+      id: "mcq_42",
+      category: "5_6",
+      categoryLabel: "5.6 So sánh & ĐK",
+      question: "Experienced marketing specialists are expected to have _______ higher productivity than recent graduates.",
+      options: ["much", "more", "so", "very"],
+      correctIndex: 0,
+      explanation: "'higher' đã là so sánh hơn ➔ không thêm 'more' hay 'very'. Dùng 'much / far / even' để nhấn mạnh cho so sánh hơn."
+    },
+    {
+      id: "mcq_43",
+      category: "5_6",
+      categoryLabel: "5.6 So sánh & ĐK",
+      question: "The Mays Family Creamery uses the _______ best ingredients to make its ice cream.",
+      options: ["so", "such", "very", "much"],
+      correctIndex: 2,
+      explanation: "Để nhấn mạnh trước So sánh nhất ('the ... best') ➔ dùng cụm cố định 'the very best' (tốt nhất có thể)."
+    },
+    {
+      id: "mcq_44",
+      category: "5_6",
+      categoryLabel: "5.6 So sánh & ĐK",
+      question: "Ms. Lee decided to focus on improving customer service _______ launching new products.",
+      options: ["rather than", "instead", "as well as", "more than"],
+      correctIndex: 0,
+      explanation: "Cấu trúc 'A rather than B' (tập trung vào A thay vì B). ('instead' muốn nối V-ing phải có 'of': instead of)."
+    },
+    {
+      id: "mcq_45",
+      category: "5_6",
+      categoryLabel: "5.6 So sánh & ĐK",
+      question: "Ms. Cathy should receive the revised proposal by e-mail this afternoon _______.",
+      options: ["later", "lately", "the latest", "at the latest"],
+      correctIndex: 3,
+      explanation: "Cụm so sánh cố định: 'at the latest' (muộn nhất là, chậm nhất là)."
+    },
+    {
+      id: "mcq_46",
+      category: "5_6",
+      categoryLabel: "5.6 So sánh & ĐK",
+      question: "_______ the customer have any trouble accessing the portal, please contact technical support immediately.",
+      options: ["If", "Should", "Were", "Had"],
+      correctIndex: 1,
+      explanation: "Đảo ngữ Câu điều kiện loại 1: 'Should + S + Vo'. Chủ ngữ 'the customer' là số ít nhưng động từ 'have' ở nguyên mẫu Vo nên không thể dùng 'If' (If cần 'has'), bắt buộc chọn đảo ngữ 'Should'!"
+    },
+    {
+      id: "mcq_47",
+      category: "5_6",
+      categoryLabel: "5.6 So sánh & ĐK",
+      question: "_______ Greenie asked her teacher earlier, he would have answered all of her questions.",
+      options: ["If", "Should", "Were", "Had"],
+      correctIndex: 3,
+      explanation: "Vế sau là 'would have answered' (ĐK Loại 3). Vế trước có 'asked' (V3) mà không có 'had' bên trong ➔ Đảo ngữ ĐK Loại 3: 'Had + S + V3' ➔ chọn 'Had'."
+    },
+    {
+      id: "mcq_48",
+      category: "5_6",
+      categoryLabel: "5.6 So sánh & ĐK",
+      question: "_______ I you, I would accept the job offer immediately.",
+      options: ["If", "Was", "Were", "Had"],
+      correctIndex: 2,
+      explanation: "Vế sau là 'would accept' (ĐK Loại 2). Đảo ngữ ĐK Loại 2 với 'be': 'Were + S + phần miêu tả' ('Were I you' = 'If I were you')."
+    }
+  ]
 };
 
 if (typeof window !== "undefined") {
