@@ -746,6 +746,16 @@
 
         <!-- ================= SUB-TAB 0: THI TRẮC NGHIỆM A/B/C/D TOÀN CHƯƠNG 5 ================= -->
         <div id="grammar-pane-mcq" class="space-y-3">
+          <!-- Deck Switcher: Bài Tập Cô Giao vs Bộ Ôn Thi Nhanh -->
+          <div class="flex items-center gap-2 bg-white p-1.5 rounded-2xl border border-slate-200 shadow-2xs text-xs font-bold">
+            <button onclick="switchGrammarMcqDeck('homework')" id="btn-mcq-deck-homework" class="flex-1 py-2 px-3 rounded-xl bg-indigo-600 text-white shadow-xs transition flex items-center justify-center gap-1.5 cursor-pointer">
+              <span>📚</span> <span>Bài Tập Cô Giao (<span id="mcq-deck-count-homework">141</span> câu)</span>
+            </button>
+            <button onclick="switchGrammarMcqDeck('review')" id="btn-mcq-deck-review" class="flex-1 py-2 px-3 rounded-xl text-slate-600 hover:bg-slate-100 transition flex items-center justify-center gap-1.5 cursor-pointer">
+              <span>🎯</span> <span>Bộ Ôn Thi Nhanh (<span id="mcq-deck-count-review">48</span> câu)</span>
+            </button>
+          </div>
+
           <!-- MCQ Category Pills -->
           <div id="grammar-mcq-category-nav" class="flex items-center gap-1.5 overflow-x-auto py-1 text-xs font-bold no-scrollbar">
             <!-- Dynamic MCQ Category Pills -->
@@ -1356,8 +1366,8 @@
 
 
   <!-- ================= JAVASCRIPT LOGIC ================= -->
-  <script src="toeic_course_data.js?v=35"></script>
-  <script src="toeic_grammar_data.js?v=35"></script>
+  <script src="toeic_course_data.js?v=36"></script>
+  <script src="toeic_grammar_data.js?v=36"></script>
   <script>
     /* =========================================================================
        1. DATASETS TOEIC (MỤC TIÊU 450+, 600+, COLLOCATIONS PART 5)
@@ -4355,52 +4365,91 @@ let currentSynonymItem = null;
     globalState.pronounBlankCols = new Set(['object']);
 
     // State for Chapter 5 Multiple-Choice (A/B/C/D)
-    globalState.grammarMcqList = [];
-    globalState.grammarMcqIndex = 0;
-    globalState.grammarMcqCorrect = 0;
-    globalState.grammarMcqWrong = 0;
-    globalState.grammarMcqWrongIds = [];
-    globalState.grammarMcqAnsweredMap = {}; // id -> chosenIndex
-    globalState.activeMcqCategory = 'all';
-    globalState.grammarMcqRetryWrongMode = false;
+    globalState.activeMcqDeck = 'homework'; // 'homework' (141 câu Chuong5BaiTap) | 'review' (48 câu ôn thi nhanh)
+    globalState.mcqDeckStates = {
+      homework: { list: [], index: 0, correct: 0, wrong: 0, wrongIds: [], answeredMap: {}, activeCategory: 'all', retryWrongMode: false },
+      review: { list: [], index: 0, correct: 0, wrong: 0, wrongIds: [], answeredMap: {}, activeCategory: 'all', retryWrongMode: false }
+    };
+
+    function getCurrentMcqDeckState() {
+      const key = globalState.activeMcqDeck || 'homework';
+      return globalState.mcqDeckStates[key];
+    }
 
     function initGrammarMcqState() {
-      if (globalState.grammarMcqList.length === 0 && typeof TOEIC_GRAMMAR_DATA !== 'undefined' && Array.isArray(TOEIC_GRAMMAR_DATA.mcqQuestions)) {
-        globalState.grammarMcqList = [...TOEIC_GRAMMAR_DATA.mcqQuestions];
+      if (typeof TOEIC_GRAMMAR_DATA === 'undefined') return;
+      if (globalState.mcqDeckStates.homework.list.length === 0 && Array.isArray(TOEIC_GRAMMAR_DATA.homeworkMcqQuestions)) {
+        globalState.mcqDeckStates.homework.list = [...TOEIC_GRAMMAR_DATA.homeworkMcqQuestions];
       }
+      if (globalState.mcqDeckStates.review.list.length === 0 && Array.isArray(TOEIC_GRAMMAR_DATA.mcqQuestions)) {
+        globalState.mcqDeckStates.review.list = [...TOEIC_GRAMMAR_DATA.mcqQuestions];
+      }
+      const hwCnt = document.getElementById('mcq-deck-count-homework');
+      const rvCnt = document.getElementById('mcq-deck-count-review');
+      if (hwCnt) hwCnt.textContent = globalState.mcqDeckStates.homework.list.length;
+      if (rvCnt) rvCnt.textContent = globalState.mcqDeckStates.review.list.length;
+    }
+
+    function switchGrammarMcqDeck(deckKey) {
+      globalState.activeMcqDeck = deckKey;
+      const hwBtn = document.getElementById('btn-mcq-deck-homework');
+      const rvBtn = document.getElementById('btn-mcq-deck-review');
+      if (hwBtn && rvBtn) {
+        if (deckKey === 'homework') {
+          hwBtn.className = "flex-1 py-2 px-3 rounded-xl bg-indigo-600 text-white shadow-xs transition flex items-center justify-center gap-1.5 cursor-pointer";
+          rvBtn.className = "flex-1 py-2 px-3 rounded-xl text-slate-600 hover:bg-slate-100 transition flex items-center justify-center gap-1.5 cursor-pointer";
+        } else {
+          rvBtn.className = "flex-1 py-2 px-3 rounded-xl bg-blue-600 text-white shadow-xs transition flex items-center justify-center gap-1.5 cursor-pointer";
+          hwBtn.className = "flex-1 py-2 px-3 rounded-xl text-slate-600 hover:bg-slate-100 transition flex items-center justify-center gap-1.5 cursor-pointer";
+        }
+      }
+      renderGrammarMcqQuestion();
     }
 
     function getActiveMcqQuestions() {
       initGrammarMcqState();
-      let list = globalState.grammarMcqList;
-      if (globalState.grammarMcqRetryWrongMode) {
-        const wrongSet = new Set(globalState.grammarMcqWrongIds);
+      const st = getCurrentMcqDeckState();
+      let list = st.list;
+      if (st.retryWrongMode) {
+        const wrongSet = new Set(st.wrongIds);
         return list.filter(q => wrongSet.has(q.id));
       }
-      if (globalState.activeMcqCategory && globalState.activeMcqCategory !== 'all') {
-        return list.filter(q => q.category === globalState.activeMcqCategory);
+      if (st.activeCategory && st.activeCategory !== 'all') {
+        return list.filter(q => q.category === st.activeCategory);
       }
       return list;
     }
 
     function filterMcqCategory(catId) {
-      globalState.activeMcqCategory = catId;
-      globalState.grammarMcqRetryWrongMode = false;
-      globalState.grammarMcqIndex = 0;
+      const st = getCurrentMcqDeckState();
+      st.activeCategory = catId;
+      st.retryWrongMode = false;
+      st.index = 0;
       renderGrammarMcqQuestion();
     }
 
     function renderGrammarMcqQuestion() {
       initGrammarMcqState();
-      const all = globalState.grammarMcqList;
+      const deckKey = globalState.activeMcqDeck || 'homework';
+      const st = getCurrentMcqDeckState();
+      const all = st.list;
       const list = getActiveMcqQuestions();
 
-      // Render MCQ category pills
+      // Render MCQ category pills according to active deck
       const nav = document.getElementById('grammar-mcq-category-nav');
       if (nav) {
         nav.innerHTML = '';
-        const catOrder = [
-          { id: 'all', label: `🎯 Tất cả Chương 5 (${all.length})` },
+        const catOrder = deckKey === 'homework' ? [
+          { id: 'all', label: `📚 Tất cả Bài Tập (${all.length})` },
+          { id: 'bt_5_1', label: `📘 5.1 Adj & Adv (${all.filter(q => q.category === 'bt_5_1').length})` },
+          { id: 'bt_tu_loai', label: `🔤 Từ loại Tr.70-74 (${all.filter(q => q.category === 'bt_tu_loai').length})` },
+          { id: 'bt_5_2', label: `📙 5.2 Đại từ (${all.filter(q => q.category === 'bt_5_2').length})` },
+          { id: 'bt_5_3', label: `📕 5.3 Giới & Liên từ (${all.filter(q => q.category === 'bt_5_3').length})` },
+          { id: 'bt_5_4', label: `⏳ 5.4 Động từ & Thì (${all.filter(q => q.category === 'bt_5_4').length})` },
+          { id: 'bt_5_5', label: `🔀 5.5 MĐQH & Rút gọn (${all.filter(q => q.category === 'bt_5_5').length})` },
+          { id: 'bt_5_6', label: `⚖️ 5.6 So sánh & ĐK (${all.filter(q => q.category === 'bt_5_6').length})` }
+        ] : [
+          { id: 'all', label: `🎯 Tất cả Ôn Thi (${all.length})` },
           { id: '5_0_5_1', label: `📘 5.0-5.1 Danh-Tính-Trạng (${all.filter(q => q.category === '5_0_5_1').length})` },
           { id: '5_2', label: `📙 5.2 Đại từ (${all.filter(q => q.category === '5_2').length})` },
           { id: '5_3', label: `📕 5.3 Giới & Liên từ (${all.filter(q => q.category === '5_3').length})` },
@@ -4411,7 +4460,7 @@ let currentSynonymItem = null;
 
         catOrder.forEach(opt => {
           const btn = document.createElement('button');
-          const isActive = (!globalState.grammarMcqRetryWrongMode && globalState.activeMcqCategory === opt.id);
+          const isActive = (!st.retryWrongMode && st.activeCategory === opt.id);
           btn.className = isActive
             ? "px-3 py-1.5 rounded-xl bg-blue-600 text-white flex-shrink-0 transition text-xs font-bold shadow-2xs cursor-pointer"
             : "px-3 py-1.5 rounded-xl bg-slate-100 text-slate-600 hover:bg-slate-200 flex-shrink-0 transition text-xs font-semibold cursor-pointer";
@@ -4425,8 +4474,8 @@ let currentSynonymItem = null;
       const retryBtn = document.getElementById('btn-grammar-mcq-retry-wrong');
       const wrongCountEl = document.getElementById('grammar-mcq-wrong-count');
       if (retryBtn && wrongCountEl) {
-        wrongCountEl.textContent = globalState.grammarMcqWrongIds.length;
-        if (globalState.grammarMcqWrongIds.length > 0 && !globalState.grammarMcqRetryWrongMode) {
+        wrongCountEl.textContent = st.wrongIds.length;
+        if (st.wrongIds.length > 0 && !st.retryWrongMode) {
           retryBtn.classList.remove('hidden');
         } else {
           retryBtn.classList.add('hidden');
@@ -4435,8 +4484,8 @@ let currentSynonymItem = null;
 
       const statCorrect = document.getElementById('grammar-mcq-correct');
       const statWrong = document.getElementById('grammar-mcq-wrong');
-      if (statCorrect) statCorrect.textContent = globalState.grammarMcqCorrect;
-      if (statWrong) statWrong.textContent = globalState.grammarMcqWrong;
+      if (statCorrect) statCorrect.textContent = st.correct;
+      if (statWrong) statWrong.textContent = st.wrong;
 
       const qTextEl = document.getElementById('grammar-mcq-question');
       const optsEl = document.getElementById('grammar-mcq-options');
@@ -4445,7 +4494,7 @@ let currentSynonymItem = null;
       const topicEl = document.getElementById('grammar-mcq-topic');
 
       if (!list || list.length === 0) {
-        if (qTextEl) qTextEl.textContent = globalState.grammarMcqRetryWrongMode
+        if (qTextEl) qTextEl.textContent = st.retryWrongMode
           ? '🎉 Bạn đã làm sạch toàn bộ câu sai rồi!'
           : 'Chưa có câu hỏi nào trong mục này.';
         if (optsEl) optsEl.innerHTML = '';
@@ -4454,15 +4503,15 @@ let currentSynonymItem = null;
         return;
       }
 
-      if (globalState.grammarMcqIndex >= list.length) globalState.grammarMcqIndex = 0;
-      if (globalState.grammarMcqIndex < 0) globalState.grammarMcqIndex = list.length - 1;
+      if (st.index >= list.length) st.index = 0;
+      if (st.index < 0) st.index = list.length - 1;
 
-      const q = list[globalState.grammarMcqIndex];
-      const chosenIdx = globalState.grammarMcqAnsweredMap[q.id];
+      const q = list[st.index];
+      const chosenIdx = st.answeredMap[q.id];
       const isAnswered = (chosenIdx !== undefined);
 
       if (counterEl) {
-        counterEl.textContent = (globalState.grammarMcqRetryWrongMode ? '🔁 Ôn sai: ' : 'Câu ') + `${globalState.grammarMcqIndex + 1} / ${list.length}`;
+        counterEl.textContent = (st.retryWrongMode ? '🔁 Ôn sai: ' : 'Câu ') + `${st.index + 1} / ${list.length}`;
       }
       if (topicEl) topicEl.textContent = q.categoryLabel || 'Chương 5';
       if (qTextEl) qTextEl.textContent = q.question;
@@ -4516,66 +4565,73 @@ let currentSynonymItem = null;
     }
 
     function selectGrammarMcqOption(idx) {
+      const st = getCurrentMcqDeckState();
       const list = getActiveMcqQuestions();
       if (!list || list.length === 0) return;
-      const q = list[globalState.grammarMcqIndex];
-      if (globalState.grammarMcqAnsweredMap[q.id] !== undefined) return;
+      const q = list[st.index];
+      if (!q || idx < 0 || idx >= q.options.length) return;
+      if (st.answeredMap[q.id] !== undefined) return;
 
-      globalState.grammarMcqAnsweredMap[q.id] = idx;
+      st.answeredMap[q.id] = idx;
       if (idx === q.correctIndex) {
-        globalState.grammarMcqCorrect++;
+        st.correct++;
         playTone('correct');
-        if (globalState.grammarMcqRetryWrongMode) {
-          globalState.grammarMcqWrongIds = globalState.grammarMcqWrongIds.filter(id => id !== q.id);
+        if (st.retryWrongMode) {
+          st.wrongIds = st.wrongIds.filter(id => id !== q.id);
         }
       } else {
-        globalState.grammarMcqWrong++;
+        st.wrong++;
         playTone('wrong');
-        if (!globalState.grammarMcqWrongIds.includes(q.id)) {
-          globalState.grammarMcqWrongIds.push(q.id);
+        if (!st.wrongIds.includes(q.id)) {
+          st.wrongIds.push(q.id);
         }
       }
       renderGrammarMcqQuestion();
     }
 
     function nextGrammarMcq() {
+      const st = getCurrentMcqDeckState();
       const list = getActiveMcqQuestions();
       if (!list || list.length === 0) return;
-      globalState.grammarMcqIndex = (globalState.grammarMcqIndex + 1) % list.length;
+      st.index = (st.index + 1) % list.length;
       renderGrammarMcqQuestion();
     }
 
     function prevGrammarMcq() {
+      const st = getCurrentMcqDeckState();
       const list = getActiveMcqQuestions();
       if (!list || list.length === 0) return;
-      globalState.grammarMcqIndex = (globalState.grammarMcqIndex - 1 + list.length) % list.length;
+      st.index = (st.index - 1 + list.length) % list.length;
       renderGrammarMcqQuestion();
     }
 
     function shuffleGrammarMcqs() {
       initGrammarMcqState();
-      globalState.grammarMcqList = shuffleArray(globalState.grammarMcqList);
-      globalState.grammarMcqIndex = 0;
+      const st = getCurrentMcqDeckState();
+      st.list = shuffleArray(st.list);
+      st.index = 0;
       renderGrammarMcqQuestion();
     }
 
     function retryWrongGrammarMcqs() {
-      if (globalState.grammarMcqWrongIds.length === 0) return;
-      globalState.grammarMcqWrongIds.forEach(id => {
-        delete globalState.grammarMcqAnsweredMap[id];
+      const st = getCurrentMcqDeckState();
+      if (st.wrongIds.length === 0) return;
+      st.wrongIds.forEach(id => {
+        delete st.answeredMap[id];
       });
-      globalState.grammarMcqRetryWrongMode = true;
-      globalState.grammarMcqIndex = 0;
+      st.retryWrongMode = true;
+      st.index = 0;
       renderGrammarMcqQuestion();
     }
 
     function resetGrammarMcqSession() {
-      globalState.grammarMcqCorrect = 0;
-      globalState.grammarMcqWrong = 0;
-      globalState.grammarMcqWrongIds = [];
-      globalState.grammarMcqAnsweredMap = {};
-      globalState.grammarMcqRetryWrongMode = false;
-      globalState.grammarMcqIndex = 0;
+      const st = getCurrentMcqDeckState();
+      st.correct = 0;
+      st.wrong = 0;
+      st.wrongIds = [];
+      st.answeredMap = {};
+      st.retryWrongMode = false;
+      st.index = 0;
       renderGrammarMcqQuestion();
     }
 

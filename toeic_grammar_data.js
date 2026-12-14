@@ -3543,6 +3543,1974 @@ var TOEIC_GRAMMAR_DATA = {
       correctIndex: 2,
       explanation: "Vế sau là 'would accept' (ĐK Loại 2). Đảo ngữ ĐK Loại 2 với 'be': 'Were + S + phần miêu tả' ('Were I you' = 'If I were you')."
     }
+  ],
+
+  // 4. BỘ 141 CÂU TRẮC NGHIỆM BÀI TẬP CÔ GIAO (Chuong5BaiTap)
+  homeworkMcqQuestions: [
+    {
+      "id": "hw_1",
+      "category": "bt_5_1",
+      "categoryLabel": "5.1 Adj & Adv",
+      "question": "All students in the business management class hold _______ college degrees.",
+      "options": [
+        "Late",
+        "Developed",
+        "Advanced",
+        "Elated"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Advanced college degrees' = bằng cấp đại học trình độ cao (nâng cao). 'hold' + Adj + N."
+    },
+    {
+      "id": "hw_2",
+      "category": "bt_5_1",
+      "categoryLabel": "5.1 Adj & Adv",
+      "question": "In its _______ advertising campaign, Jaymor Tools demonstrates how reliable its products are.",
+      "options": [
+        "Current",
+        "Relative",
+        "Spacious",
+        "Collected"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Current advertising campaign' = chiến dịch quảng cáo hiện tại."
+    },
+    {
+      "id": "hw_3",
+      "category": "bt_5_1",
+      "categoryLabel": "5.1 Adj & Adv",
+      "question": "ABC Truck Supplies has the _______ selection of mufflers in the state.",
+      "options": [
+        "Natural",
+        "Wildest",
+        "Overall",
+        "Positive"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cụm 'the wildest selection' (tuyển chọn đa dạng/phong phú nhất)."
+    },
+    {
+      "id": "hw_4",
+      "category": "bt_5_1",
+      "categoryLabel": "5.1 Adj & Adv",
+      "question": "The hotel's new Web site features an _______ collection of high-quality images.",
+      "options": [
+        "Absolute",
+        "Efficient",
+        "Impressive",
+        "Undefeated"
+      ],
+      "correctIndex": 2,
+      "explanation": "'an impressive collection' = bộ sưu tập ấn tượng."
+    },
+    {
+      "id": "hw_5",
+      "category": "bt_5_1",
+      "categoryLabel": "5.1 Adj & Adv",
+      "question": "Rupert's Food Service uses _______ technology to track all of its shipments.",
+      "options": [
+        "Strict",
+        "Numerous",
+        "Advanced",
+        "Crowded"
+      ],
+      "correctIndex": 2,
+      "explanation": "'advanced technology' = công nghệ tiên tiến / trình độ cao."
+    },
+    {
+      "id": "hw_6",
+      "category": "bt_5_1",
+      "categoryLabel": "5.1 Adj & Adv",
+      "question": "The hairstylists at Urbanite Salon have _______ experience working with a variety of hair products.",
+      "options": [
+        "Considering",
+        "Considerable",
+        "Considerate",
+        "Considered"
+      ],
+      "correctIndex": 1,
+      "explanation": "'considerable experience' = kinh nghiệm đáng kể. (Phân biệt: considerate = chu đáo)."
+    },
+    {
+      "id": "hw_7",
+      "category": "bt_5_1",
+      "categoryLabel": "5.1 Adj & Adv",
+      "question": "If you have already submitted your response, no _______ action is required.",
+      "options": [
+        "Bright",
+        "Further",
+        "Previous",
+        "Average"
+      ],
+      "correctIndex": 1,
+      "explanation": "'no further action' = không cần thêm hành động nào nữa."
+    },
+    {
+      "id": "hw_8",
+      "category": "bt_5_1",
+      "categoryLabel": "5.1 Adj & Adv",
+      "question": "The Sun-Tech ceiling fan has received more than 15,000 five-star reviews from _______ customers.",
+      "options": [
+        "Satisfied",
+        "Checked",
+        "Adjusted",
+        "Allowed"
+      ],
+      "correctIndex": 0,
+      "explanation": "'satisfied customers' = những khách hàng hài lòng / thỏa mãn (tính từ -ed chỉ cảm xúc người)."
+    },
+    {
+      "id": "hw_9",
+      "category": "bt_5_1",
+      "categoryLabel": "5.1 Adj & Adv",
+      "question": "Fresh and _______ apple-cider donuts are available at Oakcrest Orchard's retail shop for $6 per dozen.",
+      "options": [
+        "Eaten",
+        "Open",
+        "Tasty",
+        "Free"
+      ],
+      "correctIndex": 2,
+      "explanation": "'fresh and tasty' = tươi và ngon miệng (song song 2 tính từ miêu tả bánh)."
+    },
+    {
+      "id": "hw_10",
+      "category": "bt_5_1",
+      "categoryLabel": "5.1 Adj & Adv",
+      "question": "The _______ information provided by Uniss Bank's brochure helps applicants understand the terms of their loans.",
+      "options": [
+        "Arbitrary",
+        "Supplemental",
+        "Superfluous",
+        "Potential"
+      ],
+      "correctIndex": 1,
+      "explanation": "'supplemental information' = thông tin bổ sung (giúp hiểu các điều khoản vay)."
+    },
+    {
+      "id": "hw_11",
+      "category": "bt_5_1",
+      "categoryLabel": "5.1 Adj & Adv",
+      "question": "The clothing shop is _______ because it sells quality uniforms at competitive prices.",
+      "options": [
+        "successful",
+        "successfully"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sau Linking Verb 'is' cần Tính từ 'successful' để bổ nghĩa cho chủ ngữ 'The clothing shop'."
+    },
+    {
+      "id": "hw_12",
+      "category": "bt_5_1",
+      "categoryLabel": "5.1 Adj & Adv",
+      "question": "Ms. Simmons _______ conducted writing seminars while employed at the Norris Weekly Circular.",
+      "options": [
+        "frequent",
+        "frequently"
+      ],
+      "correctIndex": 1,
+      "explanation": "Trước động từ thường 'conducted' cần Trạng từ 'frequently' (thường xuyên)."
+    },
+    {
+      "id": "hw_13",
+      "category": "bt_5_1",
+      "categoryLabel": "5.1 Adj & Adv",
+      "question": "The coordinators are asking the focus groups to provide _______ criticism.",
+      "options": [
+        "constructive",
+        "constructively"
+      ],
+      "correctIndex": 0,
+      "explanation": "Trước danh từ 'criticism' (sự phê bình/góp ý) cần Tính từ 'constructive' (mang tính xây dựng)."
+    },
+    {
+      "id": "hw_14",
+      "category": "bt_5_1",
+      "categoryLabel": "5.1 Adj & Adv",
+      "question": "The aircraft is flying _______.",
+      "options": [
+        "high",
+        "highly"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bẫy: 'high' vừa là Adj vừa là Adv chỉ độ cao vật lý (bay cao); còn 'highly' nghĩa là 'rất / đánh giá cao'."
+    },
+    {
+      "id": "hw_15",
+      "category": "bt_5_1",
+      "categoryLabel": "5.1 Adj & Adv",
+      "question": "Monstad Construction, the company that will renovate our hotel lobby, comes _______ recommended.",
+      "options": [
+        "high",
+        "highly"
+      ],
+      "correctIndex": 1,
+      "explanation": "'highly recommended' = được gợi ý / đánh giá rất cao (trạng từ bổ nghĩa cho phân từ 'recommended')."
+    },
+    {
+      "id": "hw_16",
+      "category": "bt_5_1",
+      "categoryLabel": "5.1 Adj & Adv",
+      "question": "The sofa sale at Seaview Furniture is _______ over, with just one day left to shop for discounted items.",
+      "options": [
+        "almost",
+        "slightly",
+        "only",
+        "already"
+      ],
+      "correctIndex": 0,
+      "explanation": "'almost over' = sắp kết thúc (vì chỉ còn 1 ngày nữa)."
+    },
+    {
+      "id": "hw_17",
+      "category": "bt_5_1",
+      "categoryLabel": "5.1 Adj & Adv",
+      "question": "Rather than replace all machinery at once, engineers at the Hartford plant decided to replace it _______ over the next five years.",
+      "options": [
+        "slightly",
+        "gradually",
+        "familiarly",
+        "previously"
+      ],
+      "correctIndex": 1,
+      "explanation": "'gradually' = dần dần (thay thế dần trong 5 năm tới thay vì thay toàn bộ cùng lúc)."
+    },
+    {
+      "id": "hw_18",
+      "category": "bt_5_1",
+      "categoryLabel": "5.1 Adj & Adv",
+      "question": "Although the job took _______ six hours to complete, the workers will be paid for a full eight-hour shift.",
+      "options": [
+        "during",
+        "until",
+        "right",
+        "only"
+      ],
+      "correctIndex": 3,
+      "explanation": "'only six hours' = chỉ mất 6 tiếng (nhưng vẫn được trả đủ lương ca 8 tiếng)."
+    },
+    {
+      "id": "hw_19",
+      "category": "bt_5_1",
+      "categoryLabel": "5.1 Adj & Adv",
+      "question": "Geoff Flooring has been serving Pinellas County for _______ 100 years.",
+      "options": [
+        "proudly",
+        "nearly",
+        "normally",
+        "finally"
+      ],
+      "correctIndex": 1,
+      "explanation": "'nearly 100 years' = gần như 100 năm (Adv bổ nghĩa cho số lượng)."
+    },
+    {
+      "id": "hw_20",
+      "category": "bt_5_1",
+      "categoryLabel": "5.1 Adj & Adv",
+      "question": "The engineering team's productivity improved _______ once its members began using standing desks.",
+      "options": [
+        "slightly",
+        "quite",
+        "fairly",
+        "closely"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sau động từ 'improved' chọn trạng từ 'slightly' (cải thiện nhẹ nhàng). 'quite/fairly' thường đứng trước Adj/Adv."
+    },
+    {
+      "id": "hw_21",
+      "category": "bt_5_1",
+      "categoryLabel": "5.1 Adj & Adv",
+      "question": "According to the assignment sheet, Ben Daigle is _______ working on an article about ocean pollution.",
+      "options": [
+        "recently",
+        "currently",
+        "eventually",
+        "formerly"
+      ],
+      "correctIndex": 1,
+      "explanation": "Thì Hiện tại tiếp diễn ('is ... working') đi với 'currently' (hiện tại đang)."
+    },
+    {
+      "id": "hw_22",
+      "category": "bt_5_1",
+      "categoryLabel": "5.1 Adj & Adv",
+      "question": "Ms. Swan's résumé says that she was _______ the assistant director of operations for Wilhite, Inc.",
+      "options": [
+        "rarely",
+        "shortly",
+        "previously",
+        "considerable"
+      ],
+      "correctIndex": 2,
+      "explanation": "Thì Quá khứ đơn ('was') ➔ 'previously' (trước đây từng là)."
+    },
+    {
+      "id": "hw_23",
+      "category": "bt_5_1",
+      "categoryLabel": "5.1 Adj & Adv",
+      "question": "Fargo Shopping Center will be closing _______ until the damage caused during the last storm has been repaired.",
+      "options": [
+        "equally",
+        "energetically",
+        "previously",
+        "temporarily"
+      ],
+      "correctIndex": 3,
+      "explanation": "'closing temporarily' = tạm thời đóng cửa (cho đến khi khắc phục xong thiệt hại)."
+    },
+    {
+      "id": "hw_24",
+      "category": "bt_5_1",
+      "categoryLabel": "5.1 Adj & Adv",
+      "question": "Debra Allen _______ transferred to the Berlin office to oversee the European subsidiaries.",
+      "options": [
+        "usually",
+        "recently",
+        "thoroughly",
+        "approximately"
+      ],
+      "correctIndex": 1,
+      "explanation": "Động từ quá khứ đơn 'transferred' ➔ 'recently' (gần đây mới chuyển công tác)."
+    },
+    {
+      "id": "hw_25",
+      "category": "bt_tu_loai",
+      "categoryLabel": "Từ loại (Tr.70-74)",
+      "question": "He is a very _______ person.",
+      "options": [
+        "society",
+        "sociable",
+        "sociably",
+        "socially"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cấu trúc cụm danh từ: MT (a) + Adv (very) + [Adj] + N (person) ➔ chọn Tính từ 'sociable' (hòa đồng)."
+    },
+    {
+      "id": "hw_26",
+      "category": "bt_tu_loai",
+      "categoryLabel": "Từ loại (Tr.70-74)",
+      "question": "Investors have to use financial information on major companies, which is _______ accessible and clearly presented online.",
+      "options": [
+        "readily",
+        "ready",
+        "readiness",
+        "reading"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cấu trúc: be (is) + [Adv] + Adj (accessible) ➔ chọn Trạng từ 'readily' (sẵn sàng/dễ dàng)."
+    },
+    {
+      "id": "hw_27",
+      "category": "bt_tu_loai",
+      "categoryLabel": "Từ loại (Tr.70-74)",
+      "question": "A new schedule has been proposed as an _______ to the existing one in order to meet the deadline.",
+      "options": [
+        "alternative",
+        "alternatives",
+        "alternatively",
+        "alternativeness"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sau mạo từ 'an' và trước giới từ 'to' ➔ cần Danh từ đếm được số ít. Bẫy đuôi -ive làm N: 'alternative' (giải pháp thay thế)."
+    },
+    {
+      "id": "hw_28",
+      "category": "bt_tu_loai",
+      "categoryLabel": "Từ loại (Tr.70-74)",
+      "question": "Even if residents in the area have shown strong _______ to the project, the city government may not be hesitant to proceed with it.",
+      "options": [
+        "resisting",
+        "resistant",
+        "resisted",
+        "resistance"
+      ],
+      "correctIndex": 3,
+      "explanation": "Sau Tính từ 'strong' cần Danh từ: 'strong resistance' (sự phản đối mạnh mẽ)."
+    },
+    {
+      "id": "hw_29",
+      "category": "bt_tu_loai",
+      "categoryLabel": "Từ loại (Tr.70-74)",
+      "question": "Along with the beautiful forests and delicious food, Safari Island also offers _______ outdoor activities for travelers.",
+      "options": [
+        "numerous",
+        "numbering",
+        "numerously",
+        "number"
+      ],
+      "correctIndex": 0,
+      "explanation": "Trước cụm danh từ 'outdoor activities' cần Tính từ 'numerous' (nhiều, đa dạng)."
+    },
+    {
+      "id": "hw_30",
+      "category": "bt_tu_loai",
+      "categoryLabel": "Từ loại (Tr.70-74)",
+      "question": "It has become increasingly evident that the role of universities is changing, so they should be more _______ to the needs and desires of students with disabilities.",
+      "options": [
+        "attentively",
+        "attentive",
+        "attention",
+        "attend"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sau 'be more' cần Tính từ 'attentive' (chú tâm, quan tâm)."
+    },
+    {
+      "id": "hw_31",
+      "category": "bt_tu_loai",
+      "categoryLabel": "Từ loại (Tr.70-74)",
+      "question": "The greatest _______ of our bank is the personal relationship we build with each of our customers.",
+      "options": [
+        "strong",
+        "strongly",
+        "strength",
+        "strengthen"
+      ],
+      "correctIndex": 2,
+      "explanation": "Trong cụm [The greatest ___] đứng trước 'of' ➔ cần Danh từ 'strength' (điểm mạnh)."
+    },
+    {
+      "id": "hw_32",
+      "category": "bt_tu_loai",
+      "categoryLabel": "Từ loại (Tr.70-74)",
+      "question": "Parry Travel and XR Travel Services charge two very different _______ for similar vacation packages.",
+      "options": [
+        "price",
+        "pricing",
+        "prices",
+        "to price"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sau 'two very different' cần Danh từ đếm được số nhiều ➔ 'prices' (mức giá)."
+    },
+    {
+      "id": "hw_33",
+      "category": "bt_tu_loai",
+      "categoryLabel": "Từ loại (Tr.70-74)",
+      "question": "One reason that the economy of the country is doing so well is that people now have more discretionary funds at their _______.",
+      "options": [
+        "dispose",
+        "disposing",
+        "disposal",
+        "disposes"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sau TTSH 'their' cần Danh từ. Bẫy đuôi -al chỉ là Danh từ: 'disposal' (cụm 'at one's disposal' = tùy ý sử dụng)."
+    },
+    {
+      "id": "hw_34",
+      "category": "bt_tu_loai",
+      "categoryLabel": "Từ loại (Tr.70-74)",
+      "question": "Shin Inc. acquired one of the biggest snack _______ in Malaysia to expand its presence into the South Asian market.",
+      "options": [
+        "manufacturers",
+        "manufacture",
+        "manufactured",
+        "manufacturing"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cấu trúc 'one of the + so sánh nhất + N_số nhiều' ➔ 'manufacturers' (các nhà sản xuất)."
+    },
+    {
+      "id": "hw_35",
+      "category": "bt_tu_loai",
+      "categoryLabel": "Từ loại (Tr.70-74)",
+      "question": "The Baileyshire city government issued an _______ that the cold temperatures could cause ice to form on roadways.",
+      "options": [
+        "advice",
+        "advised",
+        "adviser",
+        "advisory"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bẫy hay ra thi: 'an' chỉ đi với N đếm được số ít! 'advice' (lời khuyên) là N không đếm được nên loại; 'advisory' (bản thông báo/cảnh báo) hợp nghĩa hơn 'adviser' (người cố vấn)."
+    },
+    {
+      "id": "hw_36",
+      "category": "bt_tu_loai",
+      "categoryLabel": "Từ loại (Tr.70-74)",
+      "question": "The film At All Hours _______ depicts the inner workings of the banking world.",
+      "options": [
+        "brilliant",
+        "brilliance",
+        "brilliantly",
+        "most brilliant"
+      ],
+      "correctIndex": 2,
+      "explanation": "Đứng giữa Chủ ngữ ('The film...') và Động từ thường ('depicts') ➔ cần Trạng từ 'brilliantly' (một cách xuất sắc)."
+    },
+    {
+      "id": "hw_37",
+      "category": "bt_tu_loai",
+      "categoryLabel": "Từ loại (Tr.70-74)",
+      "question": "Since their materials are of exceedingly _______ quality, the mattresses will last at least ten years.",
+      "options": [
+        "high",
+        "highly",
+        "highs",
+        "highest"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sau trạng từ 'exceedingly' và trước danh từ 'quality' ➔ cần Tính từ 'high' (chất lượng cực kỳ cao)."
+    },
+    {
+      "id": "hw_38",
+      "category": "bt_tu_loai",
+      "categoryLabel": "Từ loại (Tr.70-74)",
+      "question": "Ragan Digitech eyeglasses prevent eye strain caused by looking at digital screens for _______ periods of time.",
+      "options": [
+        "extended",
+        "extent",
+        "extension",
+        "extending"
+      ],
+      "correctIndex": 0,
+      "explanation": "Trước danh từ 'periods' cần Tính từ 'extended' (kéo dài: extended periods of time)."
+    },
+    {
+      "id": "hw_39",
+      "category": "bt_tu_loai",
+      "categoryLabel": "Từ loại (Tr.70-74)",
+      "question": "International Consultants launched its new Web site sooner than _______ expected.",
+      "options": [
+        "originality",
+        "original",
+        "originally",
+        "originals"
+      ],
+      "correctIndex": 2,
+      "explanation": "Trước phân từ/động từ 'expected' cần Trạng từ 'originally' (ban đầu dự kiến)."
+    },
+    {
+      "id": "hw_40",
+      "category": "bt_tu_loai",
+      "categoryLabel": "Từ loại (Tr.70-74)",
+      "question": "The report shows that Malcom Telecom's new benefit packages have helped to increase employee _______.",
+      "options": [
+        "produce",
+        "productivity",
+        "productive",
+        "productively"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sau ngoại động từ 'increase' và N phụ 'employee' ➔ cần Danh từ chính 'productivity' (năng suất làm việc)."
+    },
+    {
+      "id": "hw_41",
+      "category": "bt_tu_loai",
+      "categoryLabel": "Từ loại (Tr.70-74)",
+      "question": "Because the packaging machines have _______ broken down on the assembly line, factory officials have decided to replace them.",
+      "options": [
+        "repeat",
+        "repeatedly",
+        "repeated",
+        "repetition"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cấu trúc vàng: have + [Adv] + V3/ed ('broken') ➔ chọn Trạng từ 'repeatedly' (liên tục / nhiều lần)."
+    },
+    {
+      "id": "hw_42",
+      "category": "bt_tu_loai",
+      "categoryLabel": "Từ loại (Tr.70-74)",
+      "question": "The analyst's commentary in the progress report was sharply _______ of the leadership team.",
+      "options": [
+        "critical",
+        "critic",
+        "critically",
+        "criticism"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sau Linking Verb 'was' + Adv 'sharply' ➔ cần Tính từ 'critical' (chỉ trích, phê bình)."
+    },
+    {
+      "id": "hw_43",
+      "category": "bt_tu_loai",
+      "categoryLabel": "Từ loại (Tr.70-74)",
+      "question": "A potential buyer will often get a strong first _______ about a house simply from viewing the entryway.",
+      "options": [
+        "impressive",
+        "impressed",
+        "impression",
+        "impress"
+      ],
+      "correctIndex": 2,
+      "explanation": "Cuối cụm danh từ [a strong first ___] ➔ cần Danh từ 'impression' (ấn tượng ban đầu)."
+    },
+    {
+      "id": "hw_44",
+      "category": "bt_tu_loai",
+      "categoryLabel": "Từ loại (Tr.70-74)",
+      "question": "_______, Tinza Clothing's total sales have fallen very little despite its recent store closings.",
+      "options": [
+        "Interest",
+        "Interesting",
+        "Interestingly",
+        "Interested"
+      ],
+      "correctIndex": 2,
+      "explanation": "Đứng đầu câu, ngăn cách với mệnh đề bằng dấu phẩy ',' ➔ chọn Trạng từ bổ nghĩa cả câu 'Interestingly' (Thú vị thay)."
+    },
+    {
+      "id": "hw_45",
+      "category": "bt_tu_loai",
+      "categoryLabel": "Từ loại (Tr.70-74)",
+      "question": "Among the bidders for the town improvement initiative, Neuro Construction is the _______ winner.",
+      "options": [
+        "like",
+        "liken",
+        "likely",
+        "likeness"
+      ],
+      "correctIndex": 2,
+      "explanation": "Giữa mạo từ 'the' và Danh từ 'winner' cần Tính từ. 'likely' dù có đuôi -ly nhưng là Tính từ (có khả năng/triển vọng thắng)."
+    },
+    {
+      "id": "hw_46",
+      "category": "bt_tu_loai",
+      "categoryLabel": "Từ loại (Tr.70-74)",
+      "question": "Refreshments should be placed in the conference room _______ before the meeting begins.",
+      "options": [
+        "shortly",
+        "short",
+        "shortens",
+        "shorter"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đứng cuối mệnh đề bổ nghĩa cho cụm thời gian 'before...' ➔ chọn Trạng từ 'shortly' (ngay trước khi)."
+    },
+    {
+      "id": "hw_47",
+      "category": "bt_tu_loai",
+      "categoryLabel": "Từ loại (Tr.70-74)",
+      "question": "The department head keeps a comprehensive file on each _______ that he is responsible for.",
+      "options": [
+        "individuality",
+        "individual",
+        "individualism",
+        "individually"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sau 'each' cần Danh từ đếm được số ít chỉ người ➔ Bẫy đuôi -al: 'individual' (cá nhân)."
+    },
+    {
+      "id": "hw_48",
+      "category": "bt_tu_loai",
+      "categoryLabel": "Từ loại (Tr.70-74)",
+      "question": "The advertising budget is divided _______ among the three divisions in the marketing department.",
+      "options": [
+        "equal",
+        "equals",
+        "equality",
+        "equally"
+      ],
+      "correctIndex": 3,
+      "explanation": "Sau cụm động từ 'is divided' (được chia) cần Trạng từ 'equally' (một cách đồng đều)."
+    },
+    {
+      "id": "hw_49",
+      "category": "bt_tu_loai",
+      "categoryLabel": "Từ loại (Tr.70-74)",
+      "question": "This year's conference tote bags were _______ donated by Etani Designs.",
+      "options": [
+        "generous",
+        "generosity",
+        "generously",
+        "generosities"
+      ],
+      "correctIndex": 2,
+      "explanation": "Cấu trúc vàng: be (were) + [Adv] + V3/ed (donated) ➔ chọn Trạng từ 'generously' (hào phóng)."
+    },
+    {
+      "id": "hw_50",
+      "category": "bt_tu_loai",
+      "categoryLabel": "Từ loại (Tr.70-74)",
+      "question": "The university library usually acquires _______ copies of best-selling books to meet students' demand.",
+      "options": [
+        "multiply",
+        "multiple",
+        "multiples",
+        "multiplicity"
+      ],
+      "correctIndex": 1,
+      "explanation": "Trước Danh từ 'copies' cần Tính từ 'multiple' (nhiều bản)."
+    },
+    {
+      "id": "hw_51",
+      "category": "bt_tu_loai",
+      "categoryLabel": "Từ loại (Tr.70-74)",
+      "question": "We are planning a _______ for the Klemner Corporation's twentieth anniversary.",
+      "options": [
+        "celebration",
+        "celebrated",
+        "celebrity",
+        "celebrate"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sau 'a' cần Danh từ số ít: 'celebration' (lễ kỷ niệm), hợp nghĩa hơn 'celebrity' (người nổi tiếng)."
+    },
+    {
+      "id": "hw_52",
+      "category": "bt_tu_loai",
+      "categoryLabel": "Từ loại (Tr.70-74)",
+      "question": "The meeting notes were _______ deleted, but Mr. Hahm was able to recreate them from memory.",
+      "options": [
+        "accident",
+        "accidental",
+        "accidents",
+        "accidentally"
+      ],
+      "correctIndex": 3,
+      "explanation": "Cấu trúc vàng: be (were) + [Adv] + V3/ed (deleted) ➔ chọn Trạng từ 'accidentally' (vô tình bị xóa)."
+    },
+    {
+      "id": "hw_53",
+      "category": "bt_tu_loai",
+      "categoryLabel": "Từ loại (Tr.70-74)",
+      "question": "Corners Gym offers its members a free lesson in how to use _______ properly.",
+      "options": [
+        "weighs",
+        "weights",
+        "weighty",
+        "weighed"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sau ngoại động từ 'use' cần Tân ngữ (Danh từ) ➔ 'weights' (tạ tập gym)."
+    },
+    {
+      "id": "hw_54",
+      "category": "bt_tu_loai",
+      "categoryLabel": "Từ loại (Tr.70-74)",
+      "question": "Next month, the Kneath House will host an exhibition of _______ furniture and clothing from the eighteenth century.",
+      "options": [
+        "authentic",
+        "authentically",
+        "authenticate",
+        "authenticity"
+      ],
+      "correctIndex": 0,
+      "explanation": "Trước cụm danh từ 'furniture and clothing' cần Tính từ 'authentic' (nguyên bản / xác thực)."
+    },
+    {
+      "id": "hw_55",
+      "category": "bt_5_2",
+      "categoryLabel": "5.2 Đại từ",
+      "question": "Ms. Sieglak stated that the app design was based on _______ own research.",
+      "options": [
+        "she",
+        "hers",
+        "her",
+        "herself"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bước 2 (___ NP): Phía sau là 'own research' (NP) và chủ thể là Ms. Sieglak ➔ chọn TTSH 'her'."
+    },
+    {
+      "id": "hw_56",
+      "category": "bt_5_2",
+      "categoryLabel": "5.2 Đại từ",
+      "question": "All employees should familiarize _______ with the company's policies and procedures.",
+      "options": [
+        "their",
+        "them",
+        "theirs",
+        "themselves"
+      ],
+      "correctIndex": 3,
+      "explanation": "Chủ ngữ 'All employees' thực hiện hành động tự làm quen lên chính mình (S = O) ➔ chọn ĐTPT 'themselves' (familiarize oneself with)."
+    },
+    {
+      "id": "hw_57",
+      "category": "bt_5_2",
+      "categoryLabel": "5.2 Đại từ",
+      "question": "Former Sendai Company CEO Ken Nakata spoke about _______ career experiences.",
+      "options": [
+        "he",
+        "his",
+        "him",
+        "himself"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bước 2 (___ NP): Trước cụm danh từ 'career experiences' ➔ chọn TTSH 'his'."
+    },
+    {
+      "id": "hw_58",
+      "category": "bt_5_2",
+      "categoryLabel": "5.2 Đại từ",
+      "question": "Yong-Soo Cosmetics will not charge for items on back order until _______ have left our warehouse.",
+      "options": [
+        "them",
+        "they",
+        "themselves",
+        "their"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bước 1 (___ V): Trước động từ 'have left' cần Chủ ngữ S thay cho 'items' ➔ chọn 'they'."
+    },
+    {
+      "id": "hw_59",
+      "category": "bt_5_2",
+      "categoryLabel": "5.2 Đại từ",
+      "question": "Next month, Barder House Books will be holding _______ third author's hour in Cleveland.",
+      "options": [
+        "it",
+        "itself",
+        "its own",
+        "its"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bước 2 (___ NP): Trước cụm danh từ 'third author's hour' ➔ chọn TTSH 'its'."
+    },
+    {
+      "id": "hw_60",
+      "category": "bt_5_2",
+      "categoryLabel": "5.2 Đại từ",
+      "question": "Dr. Cho will visit the Teledarr Lab during the annual open house, since _______ may not have another chance to see it.",
+      "options": [
+        "hers",
+        "she",
+        "her",
+        "herself"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bước 1 (___ V): Trước động từ 'may not have' cần Chủ ngữ S thay cho Dr. Cho ➔ chọn 'she'."
+    },
+    {
+      "id": "hw_61",
+      "category": "bt_5_2",
+      "categoryLabel": "5.2 Đại từ",
+      "question": "Members of the Marvale marketing team claimed that _______ was the best design for the new corporate logo.",
+      "options": [
+        "they",
+        "them",
+        "theirs",
+        "their"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bước 1 (___ V): Trước động từ số ít 'was' và thay cho 'their design' ➔ chọn Đại từ sở hữu 'theirs' (không chọn 'they' vì 'they' đi với 'were')."
+    },
+    {
+      "id": "hw_62",
+      "category": "bt_5_2",
+      "categoryLabel": "5.2 Đại từ",
+      "question": "The annual report will be ready after _______ make the necessary revisions.",
+      "options": [
+        "I",
+        "me",
+        "myself",
+        "my"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 1 (___ V): Trước động từ 'make' cần Chủ ngữ S ➔ chọn 'I'."
+    },
+    {
+      "id": "hw_63",
+      "category": "bt_5_2",
+      "categoryLabel": "5.2 Đại từ",
+      "question": "Ms. Cartwright told her team members that she wanted _______ to streamline the company's assembly process.",
+      "options": [
+        "theirs",
+        "they",
+        "them",
+        "themselves"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bước 3 (V ___): Sau ngoại động từ 'wanted' (muốn AI làm gì: want + O + to Vo) ➔ chọn Tân ngữ 'them'."
+    },
+    {
+      "id": "hw_64",
+      "category": "bt_5_2",
+      "categoryLabel": "5.2 Đại từ",
+      "question": "Hold the tomato seedling gently by the stem in order to avoid harming _______ roots.",
+      "options": [
+        "its",
+        "at",
+        "that",
+        "in"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bước 2 (___ NP): Trước danh từ 'roots' (rễ của cây cà chua non) ➔ chọn TTSH 'its'."
+    },
+    {
+      "id": "hw_65",
+      "category": "bt_5_2",
+      "categoryLabel": "5.2 Đại từ",
+      "question": "Because _______ of the board members have scheduling conflicts, the board meeting will be moved to a date when all can attend.",
+      "options": [
+        "any",
+        "everybody",
+        "those",
+        "some"
+      ],
+      "correctIndex": 3,
+      "explanation": "Động từ 'have' chia số nhiều và câu khẳng định ('vì một vài thành viên bị trùng lịch') ➔ chọn 'some'."
+    },
+    {
+      "id": "hw_66",
+      "category": "bt_5_3",
+      "categoryLabel": "5.3 Giới & Liên từ",
+      "question": "Lehua Vacation Club members will receive double points _______ the month of August at participating hotels.",
+      "options": [
+        "onto",
+        "above",
+        "during",
+        "between"
+      ],
+      "correctIndex": 2,
+      "explanation": "'during the month of August' = trong suốt tháng Tám."
+    },
+    {
+      "id": "hw_67",
+      "category": "bt_5_3",
+      "categoryLabel": "5.3 Giới & Liên từ",
+      "question": "Airline representatives must handle a wide range of passenger issues, _______ missed connections to lost luggage.",
+      "options": [
+        "from",
+        "under",
+        "on",
+        "against"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cấu trúc 'from A to B' (từ việc lỡ chuyến bay đến việc thất lạc hành lý)."
+    },
+    {
+      "id": "hw_68",
+      "category": "bt_5_3",
+      "categoryLabel": "5.3 Giới & Liên từ",
+      "question": "_______ the closure of Verdigold Transport Services, we are looking for a new shipping company.",
+      "options": [
+        "In spite of",
+        "Just as",
+        "In light of",
+        "According to"
+      ],
+      "correctIndex": 2,
+      "explanation": "'In light of + NP' = xét đến / bởi vì (xét đến việc công ty vận tải đóng cửa nên chúng tôi tìm công ty mới)."
+    },
+    {
+      "id": "hw_69",
+      "category": "bt_5_3",
+      "categoryLabel": "5.3 Giới & Liên từ",
+      "question": "Mr. Peterson will travel _______ the Tokyo office for the annual meeting.",
+      "options": [
+        "to",
+        "through",
+        "in",
+        "over"
+      ],
+      "correctIndex": 0,
+      "explanation": "'travel to + địa điểm' = đi đến văn phòng Tokyo."
+    },
+    {
+      "id": "hw_70",
+      "category": "bt_5_3",
+      "categoryLabel": "5.3 Giới & Liên từ",
+      "question": "Our premium day tour takes visitors to historic sites _______ the Aprico River.",
+      "options": [
+        "onto",
+        "since",
+        "inside",
+        "along"
+      ],
+      "correctIndex": 3,
+      "explanation": "'along the Aprico River' = dọc theo bờ sông Aprico."
+    },
+    {
+      "id": "hw_71",
+      "category": "bt_5_3",
+      "categoryLabel": "5.3 Giới & Liên từ",
+      "question": "_______ the rules, overnight parking is not permitted at the clubhouse facility.",
+      "options": [
+        "Prior to",
+        "Except for",
+        "Instead of",
+        "According to"
+      ],
+      "correctIndex": 3,
+      "explanation": "'According to the rules' = theo quy định."
+    },
+    {
+      "id": "hw_72",
+      "category": "bt_5_3",
+      "categoryLabel": "5.3 Giới & Liên từ",
+      "question": "The community picnic will be held _______ the park behind the Seltzer Public Library.",
+      "options": [
+        "in",
+        "all",
+        "for",
+        "here"
+      ],
+      "correctIndex": 0,
+      "explanation": "'in the park' = trong công viên (giới từ chỉ địa điểm)."
+    },
+    {
+      "id": "hw_73",
+      "category": "bt_5_3",
+      "categoryLabel": "5.3 Giới & Liên từ",
+      "question": "It is wise to check a company's dress code _______ visiting its head office.",
+      "options": [
+        "so",
+        "how",
+        "like",
+        "before"
+      ],
+      "correctIndex": 3,
+      "explanation": "'before + V-ing' = trước khi đến thăm trụ sở chính."
+    },
+    {
+      "id": "hw_74",
+      "category": "bt_5_3",
+      "categoryLabel": "5.3 Giới & Liên từ",
+      "question": "Registration for the Marketing Coalition Conference is now open _______ September 30.",
+      "options": [
+        "until",
+        "into",
+        "yet",
+        "while"
+      ],
+      "correctIndex": 0,
+      "explanation": "'until + mốc thời gian' = mở đăng ký cho đến hết ngày 30 tháng 9."
+    },
+    {
+      "id": "hw_75",
+      "category": "bt_5_3",
+      "categoryLabel": "5.3 Giới & Liên từ",
+      "question": "Two Australian companies are developing new smartphones, but it is unclear _______ phone will become available first.",
+      "options": [
+        "if",
+        "which",
+        "before",
+        "because"
+      ],
+      "correctIndex": 1,
+      "explanation": "Có 2 hãng được nêu ra ➔ 'which phone' = chiếc điện thoại nào sẽ ra mắt trước."
+    },
+    {
+      "id": "hw_76",
+      "category": "bt_5_3",
+      "categoryLabel": "5.3 Giới & Liên từ",
+      "question": "_______ your order is being processed, please call customer service with any questions.",
+      "options": [
+        "Still",
+        "Either",
+        "While",
+        "Also"
+      ],
+      "correctIndex": 2,
+      "explanation": "Phía sau là Mệnh đề tiếp diễn ('your order is being processed') ➔ dùng liên từ 'While' (Trong khi)."
+    },
+    {
+      "id": "hw_77",
+      "category": "bt_5_3",
+      "categoryLabel": "5.3 Giới & Liên từ",
+      "question": "Ms. Sampson will not arrive at the convention _______ after our team's presentation.",
+      "options": [
+        "until",
+        "lately",
+        "from",
+        "when"
+      ],
+      "correctIndex": 0,
+      "explanation": "'not ... until after ...' = sẽ không đến cho đến tận sau khi bài thuyết trình kết thúc."
+    },
+    {
+      "id": "hw_78",
+      "category": "bt_5_3",
+      "categoryLabel": "5.3 Giới & Liên từ",
+      "question": "We hired Okafor Construction to do the renovation _______ it was not the lowest bidder on the project.",
+      "options": [
+        "if only",
+        "alternatively",
+        "whereas",
+        "even though"
+      ],
+      "correctIndex": 3,
+      "explanation": "Quan hệ nhượng bộ giữa 2 mệnh đề ('đã thuê ... mặc dù không phải nhà thầu giá thấp nhất') ➔ 'even though'."
+    },
+    {
+      "id": "hw_79",
+      "category": "bt_5_3",
+      "categoryLabel": "5.3 Giới & Liên từ",
+      "question": "Our copy editors will review the manuscript _______ will not return it until the end of next week.",
+      "options": [
+        "or",
+        "once",
+        "either",
+        "but"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hai vế đối lập ('sẽ duyệt bản thảo NHƯNG sẽ không trả lại cho đến cuối tuần tới') ➔ liên từ 'but'."
+    },
+    {
+      "id": "hw_80",
+      "category": "bt_5_3",
+      "categoryLabel": "5.3 Giới & Liên từ",
+      "question": "_______ she travels, Jacintha Flores collects samples of local fabrics and patterns.",
+      "options": [
+        "Wherever",
+        "In addition to",
+        "Either",
+        "In contrast to"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Wherever she travels' = Bất cứ nơi đâu cô ấy đi du lịch (theo sau là S+V)."
+    },
+    {
+      "id": "hw_81",
+      "category": "bt_5_3",
+      "categoryLabel": "5.3 Giới & Liên từ",
+      "question": "Ms. Charisse is taking on a new account _______ she finishes the Morrison project.",
+      "options": [
+        "with",
+        "going",
+        "after",
+        "between"
+      ],
+      "correctIndex": 2,
+      "explanation": "Phía sau là Mệnh đề ('she finishes...') ➔ cần Liên từ chỉ thời gian 'after' (sau khi)."
+    },
+    {
+      "id": "hw_82",
+      "category": "bt_5_3",
+      "categoryLabel": "5.3 Giới & Liên từ",
+      "question": "Remember to submit receipts for reimbursement _______ returning from a business trip.",
+      "options": [
+        "such as",
+        "when",
+        "then",
+        "within"
+      ],
+      "correctIndex": 1,
+      "explanation": "'when returning' (rút gọn của 'when you return') = khi quay về từ chuyến công tác."
+    },
+    {
+      "id": "hw_83",
+      "category": "bt_5_3",
+      "categoryLabel": "5.3 Giới & Liên từ",
+      "question": "_______ a recent surge in demand, Vanita's Catering is hiring four additional servers.",
+      "options": [
+        "Everywhere",
+        "Possibly",
+        "In total",
+        "Owing to"
+      ],
+      "correctIndex": 3,
+      "explanation": "Sau chỗ trống là Cụm danh từ ('a recent surge in demand') chỉ nguyên nhân ➔ giới từ 'Owing to' (nhờ vào / do)."
+    },
+    {
+      "id": "hw_84",
+      "category": "bt_5_3",
+      "categoryLabel": "5.3 Giới & Liên từ",
+      "question": "_______ you are a Doyon Art Museum member, you will have early access to special exhibitions.",
+      "options": [
+        "In that case",
+        "Now that",
+        "Throughout",
+        "In order for"
+      ],
+      "correctIndex": 1,
+      "explanation": "Phía sau là Mệnh đề ('you are...') ➔ Liên từ nhân quả 'Now that' (Vì giờ đây bạn đã là thành viên...)."
+    },
+    {
+      "id": "hw_85",
+      "category": "bt_5_3",
+      "categoryLabel": "5.3 Giới & Liên từ",
+      "question": "McGee Logistics will soon be able to purchase more trucks, _______ its loan application is approved.",
+      "options": [
+        "unless",
+        "rather than",
+        "regardless of",
+        "assuming that"
+      ],
+      "correctIndex": 3,
+      "explanation": "'assuming that + S+V' = giả sử rằng / miễn là (đơn vay được duyệt)."
+    },
+    {
+      "id": "hw_86",
+      "category": "bt_5_4",
+      "categoryLabel": "5.4 Động từ & Thì",
+      "question": "Members of the finance department _______ to Mr. Chua's lecture on risk avoidance.",
+      "options": [
+        "to be invited",
+        "inviting",
+        "invite",
+        "are invited"
+      ],
+      "correctIndex": 3,
+      "explanation": "Chưa có V chính ➔ loại (A), (B). Chủ ngữ 'Members' (số nhiều) được mời (bị động, không có O) ➔ 'are invited'."
+    },
+    {
+      "id": "hw_87",
+      "category": "bt_5_4",
+      "categoryLabel": "5.4 Động từ & Thì",
+      "question": "We cannot send the store's coupon booklet to the printers until it _______ by Ms. Jeon.",
+      "options": [
+        "is approving",
+        "approves",
+        "has been approved",
+        "will be approved"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mệnh đề thời gian sau 'until' KHÔNG chia 'will' (loại D). 'it' (booklet) được duyệt (bị động + 'by Ms. Jeon') ➔ 'has been approved'."
+    },
+    {
+      "id": "hw_88",
+      "category": "bt_5_4",
+      "categoryLabel": "5.4 Động từ & Thì",
+      "question": "Once everyone _______, we can begin the conference call.",
+      "options": [
+        "arrived",
+        "is arriving",
+        "to arrive",
+        "has arrived"
+      ],
+      "correctIndex": 3,
+      "explanation": "Sau 'Once' (một khi, mệnh đề thời gian hướng tới hiện tại/tương lai 'can begin') và 'everyone' số ít ➔ 'has arrived'."
+    },
+    {
+      "id": "hw_89",
+      "category": "bt_5_4",
+      "categoryLabel": "5.4 Động từ & Thì",
+      "question": "We _______ that you bring a portfolio of work samples to the interview.",
+      "options": [
+        "was asking",
+        "having asked",
+        "ask",
+        "asks"
+      ],
+      "correctIndex": 2,
+      "explanation": "Chủ ngữ 'We' (số nhiều) và câu chưa có V chính ➔ chọn 'ask'."
+    },
+    {
+      "id": "hw_90",
+      "category": "bt_5_4",
+      "categoryLabel": "5.4 Động từ & Thì",
+      "question": "The new hires _______ for an orientation on May 10 at 9:00 A.M.",
+      "options": [
+        "to be gathering",
+        "will gather",
+        "gathering",
+        "to gather"
+      ],
+      "correctIndex": 1,
+      "explanation": "Câu chưa có V chính ➔ loại tất cả V phụ (A), (C), (D) ➔ chọn 'will gather'."
+    },
+    {
+      "id": "hw_91",
+      "category": "bt_5_4",
+      "categoryLabel": "5.4 Động từ & Thì",
+      "question": "Kennedy Sports will _______ its end-of-season sale through the month of January.",
+      "options": [
+        "continuing",
+        "continued",
+        "continues",
+        "continue"
+      ],
+      "correctIndex": 3,
+      "explanation": "Sau động từ khiếm khuyết 'will' + Vo ➔ chọn 'continue'."
+    },
+    {
+      "id": "hw_92",
+      "category": "bt_5_4",
+      "categoryLabel": "5.4 Động từ & Thì",
+      "question": "Ms. Okada is _______ a new social media campaign at the request of our office manager.",
+      "options": [
+        "organize",
+        "organized",
+        "organizing",
+        "organization"
+      ],
+      "correctIndex": 2,
+      "explanation": "Phía sau có Tân ngữ ('a new social media campaign') ➔ Chủ động Hiện tại tiếp diễn: is + V-ing 'organizing'."
+    },
+    {
+      "id": "hw_93",
+      "category": "bt_5_4",
+      "categoryLabel": "5.4 Động từ & Thì",
+      "question": "Mr. Perez _______ as an industrial engineer at Gaberly Logistics for almost twenty years.",
+      "options": [
+        "employs",
+        "to be employed",
+        "is employing",
+        "has been employed"
+      ],
+      "correctIndex": 3,
+      "explanation": "Dấu hiệu 'for almost twenty years' ➔ Hiện tại hoàn thành; nghĩa bị động ('được tuyển dụng làm kỹ sư') ➔ 'has been employed'."
+    },
+    {
+      "id": "hw_94",
+      "category": "bt_5_4",
+      "categoryLabel": "5.4 Động từ & Thì",
+      "question": "The financial review board has stated that no budget proposal may _______ ten pages.",
+      "options": [
+        "excessive",
+        "excess",
+        "exceeding",
+        "exceed"
+      ],
+      "correctIndex": 3,
+      "explanation": "Sau Modal Verb 'may' bắt buộc dùng động từ nguyên mẫu Vo ➔ 'exceed' (vượt quá)."
+    },
+    {
+      "id": "hw_95",
+      "category": "bt_5_4",
+      "categoryLabel": "5.4 Động từ & Thì",
+      "question": "For the last fifteen years, Tatella, Inc. has _______ consistently among the nation's ten leading toy manufacturers.",
+      "options": [
+        "rank",
+        "ranked",
+        "ranking",
+        "ranks"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sau 'has' trong thì Hiện tại hoàn thành ('For the last fifteen years') + V3/ed ➔ 'ranked'."
+    },
+    {
+      "id": "hw_96",
+      "category": "bt_5_4",
+      "categoryLabel": "5.4 Động từ & Thì",
+      "question": "Keymon restaurants can be _______ in a wide variety of locations, from urban centers to coastal towns.",
+      "options": [
+        "finding",
+        "found",
+        "having found",
+        "find"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cấu trúc bị động với Modal Verb: 'can be + V3/ed' ➔ 'found'."
+    },
+    {
+      "id": "hw_97",
+      "category": "bt_5_4",
+      "categoryLabel": "5.4 Động từ & Thì",
+      "question": "Trains for Gruyville _______ at 9:00 A.M. Monday through Friday.",
+      "options": [
+        "depart",
+        "is departed",
+        "departs",
+        "is departing"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lịch trình cố định hàng tuần dùng Hiện tại đơn; chủ ngữ 'Trains' số nhiều ➔ 'depart'."
+    },
+    {
+      "id": "hw_98",
+      "category": "bt_5_4",
+      "categoryLabel": "5.4 Động từ & Thì",
+      "question": "Royce Glass Company's free installation offer _______ from May 1 until August 31.",
+      "options": [
+        "extends",
+        "extending",
+        "extensive",
+        "extensively"
+      ],
+      "correctIndex": 0,
+      "explanation": "Câu chưa có V chính ➔ loại V-ing/Adj/Adv ➔ chọn 'extends' (chủ ngữ 'offer' số ít)."
+    },
+    {
+      "id": "hw_99",
+      "category": "bt_5_4",
+      "categoryLabel": "5.4 Động từ & Thì",
+      "question": "Maggie Williams, the purchasing manager, currently _______ requested supplies at the end of each week.",
+      "options": [
+        "ordered",
+        "orders",
+        "order",
+        "ordering"
+      ],
+      "correctIndex": 1,
+      "explanation": "'currently ... at the end of each week' (thói quen hiện tại) và chủ ngữ số ít 'Maggie Williams' ➔ 'orders'."
+    },
+    {
+      "id": "hw_100",
+      "category": "bt_5_4",
+      "categoryLabel": "5.4 Động từ & Thì",
+      "question": "Dr. Suzuki arrived for the awards ceremony on time even though her train _______ twenty minutes late.",
+      "options": [
+        "is leaving",
+        "will leave",
+        "to leave",
+        "had left"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mệnh đề chính ở quá khứ ('arrived') ➔ hành động tàu rời đi dùng quá khứ ('had left')."
+    },
+    {
+      "id": "hw_101",
+      "category": "bt_5_4",
+      "categoryLabel": "5.4 Động từ & Thì",
+      "question": "By the time the magazine article on home security devices _______ on the newsstands, the pricing information was already outdated.",
+      "options": [
+        "appears",
+        "appeared",
+        "will appear",
+        "appearing"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vế chính ở Quá khứ ('was already outdated') ➔ sau 'By the time' chia Quá khứ đơn 'appeared'."
+    },
+    {
+      "id": "hw_102",
+      "category": "bt_5_4",
+      "categoryLabel": "5.4 Động từ & Thì",
+      "question": "Because of a sudden decrease in sales, Mikkelsen Clothing suspended its current advertising campaign and _______ it substantially.",
+      "options": [
+        "to modify",
+        "will modifying",
+        "having modified",
+        "modifying"
+      ],
+      "correctIndex": 2,
+      "explanation": "Theo đáp án chữa trên lớp trong sách (loại 'to modify', 'will modifying' sai cấu trúc will+Ving) ➔ chọn (C) 'having modified'."
+    },
+    {
+      "id": "hw_103",
+      "category": "bt_5_4",
+      "categoryLabel": "5.4 Động từ & Thì",
+      "question": "Dave Minsent, a lawyer from Alsager, was _______ to serve on the town council.",
+      "options": [
+        "election",
+        "electoral",
+        "elect",
+        "elected"
+      ],
+      "correctIndex": 3,
+      "explanation": "Thể bị động Quá khứ đơn: 'was + V3/ed' ➔ 'elected' (được bầu chọn)."
+    },
+    {
+      "id": "hw_104",
+      "category": "bt_5_4",
+      "categoryLabel": "5.4 Động từ & Thì",
+      "question": "All passengers _______ to stay seated while the bus is in motion.",
+      "options": [
+        "can require",
+        "are required",
+        "are requiring",
+        "have required"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hành khách 'được yêu cầu' (bị động, phía sau không có Tân ngữ N mà là to V) ➔ 'are required'."
+    },
+    {
+      "id": "hw_105",
+      "category": "bt_5_4",
+      "categoryLabel": "5.4 Động từ & Thì",
+      "question": "Jae Kwon's collection of photographs _______ the subtle changes of light across the mountain landscape.",
+      "options": [
+        "exposes",
+        "expose",
+        "is exposed",
+        "are exposing"
+      ],
+      "correctIndex": 0,
+      "explanation": "Quy tắc 'A giới từ B': Chủ ngữ chính là 'collection' (số ít) trước giới từ 'of' ➔ chia V số ít chủ động 'exposes' (vì sau đó có NP 'the subtle changes...')."
+    },
+    {
+      "id": "hw_106",
+      "category": "bt_5_5",
+      "categoryLabel": "5.5 MĐQH & Rút gọn",
+      "question": "Small businesses _______ participate in the Get Ahead program will receive marketing tools to help them attract customers.",
+      "options": [
+        "that",
+        "they",
+        "what",
+        "whoever"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thay thế cho danh từ chỉ vật/tổ chức ('Small businesses') làm chủ ngữ trước V ('participate') ➔ dùng ĐTQH 'that'."
+    },
+    {
+      "id": "hw_107",
+      "category": "bt_5_5",
+      "categoryLabel": "5.5 MĐQH & Rút gọn",
+      "question": "The business card template _______ you have chosen does not have space for a large image.",
+      "options": [
+        "which",
+        "what",
+        "when",
+        "whom"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thay thế cho N vật ('template') làm tân ngữ trước 'you have chosen' ➔ chọn 'which'."
+    },
+    {
+      "id": "hw_108",
+      "category": "bt_5_5",
+      "categoryLabel": "5.5 MĐQH & Rút gọn",
+      "question": "Trendy Style Fashions features a line of colorful suits and dresses for those customers _______ prefer vibrant clothing.",
+      "options": [
+        "them",
+        "who",
+        "it",
+        "they"
+      ],
+      "correctIndex": 1,
+      "explanation": "Thay thế cho N người ('those customers') làm chủ ngữ cho động từ 'prefer' ➔ chọn 'who'."
+    },
+    {
+      "id": "hw_109",
+      "category": "bt_5_5",
+      "categoryLabel": "5.5 MĐQH & Rút gọn",
+      "question": "Mr. Yi was interviewed for an article _______ will appear in next month's issue of Smart Investor Magazine.",
+      "options": [
+        "who",
+        "about",
+        "its",
+        "that"
+      ],
+      "correctIndex": 3,
+      "explanation": "Thay thế cho N vật ('an article') làm chủ ngữ cho 'will appear' ➔ chọn 'that'."
+    },
+    {
+      "id": "hw_110",
+      "category": "bt_5_5",
+      "categoryLabel": "5.5 MĐQH & Rút gọn",
+      "question": "Esquivel University provides financial aid to all students _______ household income is below a certain amount.",
+      "options": [
+        "why",
+        "whose",
+        "which",
+        "who"
+      ],
+      "correctIndex": 1,
+      "explanation": "Giữa N người ('students') và Danh từ thuộc sở hữu ('household income' - thu nhập hộ gia đình của sinh viên) ➔ 'whose'."
+    },
+    {
+      "id": "hw_111",
+      "category": "bt_5_5",
+      "categoryLabel": "5.5 MĐQH & Rút gọn",
+      "question": "The participants closely _______ the fitness instructor's movements tend to learn the proper technique more quickly.",
+      "options": [
+        "imitate",
+        "imitations",
+        "imitative",
+        "imitating"
+      ],
+      "correctIndex": 3,
+      "explanation": "Câu đã có V chính ('tend') ➔ rút gọn MĐQH chủ động (người tham gia chủ động bắt chước theo) ➔ V-ing 'imitating'."
+    },
+    {
+      "id": "hw_112",
+      "category": "bt_5_5",
+      "categoryLabel": "5.5 MĐQH & Rút gọn",
+      "question": "Anyone who still _______ to take the fire safety training should do so before the end of the month.",
+      "options": [
+        "needing",
+        "needs",
+        "has needed",
+        "were needing"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sau đại từ quan hệ 'who' thay cho đại từ bất định 'Anyone' (luôn số ít) ➔ cần V chính số ít 'needs'."
+    },
+    {
+      "id": "hw_113",
+      "category": "bt_5_5",
+      "categoryLabel": "5.5 MĐQH & Rút gọn",
+      "question": "Most picture _______ at Glowing Photo Lab go on sale at 3:00 P.M. today.",
+      "options": [
+        "framer",
+        "framing",
+        "framed",
+        "frames"
+      ],
+      "correctIndex": 3,
+      "explanation": "Động từ chính 'go' đang chia số nhiều (Vo). 'picture' là danh từ số ít nên không thể làm chủ ngữ sau 'Most', mà phải ghép danh từ số nhiều 'picture frames' (các khung tranh) ➔ chọn (D) 'frames'."
+    },
+    {
+      "id": "hw_114",
+      "category": "bt_5_5",
+      "categoryLabel": "5.5 MĐQH & Rút gọn",
+      "question": "We hired Noah Wan of Shengyao Accounting Ltd. _______ our company's financial assets.",
+      "options": [
+        "to evaluate",
+        "to be evaluated",
+        "will be evaluated",
+        "evaluate"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cấu trúc 'hire someone + to Vo' (thuê ai đó ĐỂ làm gì) mang nghĩa chủ động ➔ 'to evaluate'."
+    },
+    {
+      "id": "hw_115",
+      "category": "bt_5_5",
+      "categoryLabel": "5.5 MĐQH & Rút gọn",
+      "question": "Funds have been added to the budget for expenses _______ with the new building.",
+      "options": [
+        "associated",
+        "association",
+        "associate",
+        "associates"
+      ],
+      "correctIndex": 0,
+      "explanation": "Rút gọn MĐQH bị động ('expenses which are associated with...') ➔ V3/ed 'associated'."
+    },
+    {
+      "id": "hw_116",
+      "category": "bt_5_5",
+      "categoryLabel": "5.5 MĐQH & Rút gọn",
+      "question": "Employees who wish to attend the retirement dinner _______ Ms. Howell's 30 years of service should contact Mr. Lee.",
+      "options": [
+        "honor",
+        "to honor",
+        "will honor",
+        "will be honored"
+      ],
+      "correctIndex": 1,
+      "explanation": "Câu đã có V chính ('should contact') và MĐQH ('who wish'). Cần V phụ chỉ mục đích ('ĐỂ vinh danh 30 năm cống hiến') ➔ 'to honor'."
+    },
+    {
+      "id": "hw_117",
+      "category": "bt_5_5",
+      "categoryLabel": "5.5 MĐQH & Rút gọn",
+      "question": "Sharswood Landscaping has received dozens of five-star _______ for its work.",
+      "options": [
+        "reviews",
+        "reviewer",
+        "reviewed",
+        "reviewing"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sau 'dozens of five-star' (hàng tá ...) cần Danh từ đếm được số nhiều chỉ vật ➔ 'reviews' (những bài đánh giá 5 sao)."
+    },
+    {
+      "id": "hw_118",
+      "category": "bt_5_5",
+      "categoryLabel": "5.5 MĐQH & Rút gọn",
+      "question": "The first _______ of the training will introduce staff to certain workplace responsibilities.",
+      "options": [
+        "part",
+        "parted",
+        "parting",
+        "partial"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sau 'The first' và trước 'of' cần Danh từ ➔ 'part' (phần đầu tiên)."
+    },
+    {
+      "id": "hw_119",
+      "category": "bt_5_5",
+      "categoryLabel": "5.5 MĐQH & Rút gọn",
+      "question": "Mr. Telguld submitted the _______ surveys before the monthly board meeting.",
+      "options": [
+        "completely",
+        "completed",
+        "completing",
+        "completes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Trước Danh từ 'surveys' (các bản khảo sát đã ĐƯỢC hoàn thành) ➔ dùng phân từ bị động 'completed'."
+    },
+    {
+      "id": "hw_120",
+      "category": "bt_5_5",
+      "categoryLabel": "5.5 MĐQH & Rút gọn",
+      "question": "Our app includes a _______ so that users can determine whether they are within their budget goals.",
+      "options": [
+        "calculator",
+        "calculated",
+        "calculating",
+        "calculations"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sau mạo từ 'a' cần Danh từ số ít ➔ 'calculator' (công cụ tính toán)."
+    },
+    {
+      "id": "hw_121",
+      "category": "bt_5_5",
+      "categoryLabel": "5.5 MĐQH & Rút gọn",
+      "question": "Phone orders that are _______ to local stores by 11:00 A.M. are eligible for same-day pickup.",
+      "options": [
+        "submitted",
+        "submission",
+        "submitting",
+        "submits"
+      ],
+      "correctIndex": 0,
+      "explanation": "Trong MĐQH có 'that are ___' (bị động: đơn hàng được gửi tới) ➔ V3/ed 'submitted'."
+    },
+    {
+      "id": "hw_122",
+      "category": "bt_5_5",
+      "categoryLabel": "5.5 MĐQH & Rút gọn",
+      "question": "Mia Daushvili performed with the Bayhead Orchestra on Monday evening, _______ her virtuosic skills on the piccolo.",
+      "options": [
+        "displays",
+        "had displayed",
+        "displaying",
+        "was displayed"
+      ],
+      "correctIndex": 2,
+      "explanation": "Câu đã có V chính ('performed'). Sau dấu phẩy rút gọn mệnh đề đồng thời mang nghĩa chủ động (phía sau có NP 'her skills') ➔ V-ing 'displaying'."
+    },
+    {
+      "id": "hw_123",
+      "category": "bt_5_5",
+      "categoryLabel": "5.5 MĐQH & Rút gọn",
+      "question": "When _______ in combination with a maintenance package, the Auto Tech Computer includes a three-year warranty.",
+      "options": [
+        "was purchasing",
+        "purchased",
+        "is purchased",
+        "purchases"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rút gọn mệnh đề trạng ngữ sau 'When' ('When it is purchased...') ➔ bỏ S & 'be', giữ V3/ed 'purchased'."
+    },
+    {
+      "id": "hw_124",
+      "category": "bt_5_6",
+      "categoryLabel": "5.6 So sánh & ĐK",
+      "question": "Cormet Motors' profits are _______ this year than last year.",
+      "options": [
+        "higher",
+        "high",
+        "highly",
+        "highest"
+      ],
+      "correctIndex": 0,
+      "explanation": "Có từ khóa 'than' ➔ So sánh hơn: 'higher'."
+    },
+    {
+      "id": "hw_125",
+      "category": "bt_5_6",
+      "categoryLabel": "5.6 So sánh & ĐK",
+      "question": "Blaine botanical garden has the _______ selection of exotic plants in the Ledford region.",
+      "options": [
+        "widely",
+        "widen",
+        "wider",
+        "widest"
+      ],
+      "correctIndex": 3,
+      "explanation": "Cấu trúc 'the + Adj-est + N' (phạm vi 'in the Ledford region') ➔ So sánh nhất 'widest'."
+    },
+    {
+      "id": "hw_126",
+      "category": "bt_5_6",
+      "categoryLabel": "5.6 So sánh & ĐK",
+      "question": "The recent cut to our department's budget means that we must work _______ more efficiently than before.",
+      "options": [
+        "very",
+        "hardly",
+        "enough",
+        "even"
+      ],
+      "correctIndex": 3,
+      "explanation": "Nhấn mạnh trước So sánh hơn ('more efficiently') ➔ dùng 'much / far / even' (KHÔNG dùng 'very')."
+    },
+    {
+      "id": "hw_127",
+      "category": "bt_5_6",
+      "categoryLabel": "5.6 So sánh & ĐK",
+      "question": "To meet our publishing deadline, the translator must submit her first draft _______ April 3.",
+      "options": [
+        "otherwise",
+        "no later than",
+        "instead of",
+        "by the end"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cụm từ so sánh cố định: 'no later than + mốc thời gian' (chậm nhất là / không muộn hơn ngày 3/4)."
+    },
+    {
+      "id": "hw_128",
+      "category": "bt_5_6",
+      "categoryLabel": "5.6 So sánh & ĐK",
+      "question": "Extensive media coverage of Mr. Vail's new paintings has helped make this his _______ exhibition to date.",
+      "options": [
+        "popularizes",
+        "popularity",
+        "must popularize",
+        "most popular"
+      ],
+      "correctIndex": 3,
+      "explanation": "Cấu trúc So sánh nhất sau TTSH (không có 'the'): 'his + most + Adj + N' ('his most popular exhibition to date')."
+    },
+    {
+      "id": "hw_129",
+      "category": "bt_5_6",
+      "categoryLabel": "5.6 So sánh & ĐK",
+      "question": "Architects' models of the proposed bridge are _______ easier to understand than their drawings alone.",
+      "options": [
+        "very",
+        "much",
+        "so",
+        "too"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nhấn mạnh trước So sánh hơn ('easier') ➔ dùng 'much / far / even'."
+    },
+    {
+      "id": "hw_130",
+      "category": "bt_5_6",
+      "categoryLabel": "5.6 So sánh & ĐK",
+      "question": "Although no additional workers were scheduled, the inventory review was completed _______ than expected.",
+      "options": [
+        "most rapidly",
+        "rapid",
+        "rapidly",
+        "more rapidly"
+      ],
+      "correctIndex": 3,
+      "explanation": "Có 'than' và bổ nghĩa cho động từ 'was completed' ➔ So sánh hơn của trạng từ dài: 'more rapidly'."
+    },
+    {
+      "id": "hw_131",
+      "category": "bt_5_6",
+      "categoryLabel": "5.6 So sánh & ĐK",
+      "question": "Once the most recent update is installed, the phone's platform will _______ longer support this application.",
+      "options": [
+        "not",
+        "none",
+        "no",
+        "nowhere"
+      ],
+      "correctIndex": 2,
+      "explanation": "Cụm cố định: 'no longer' = không còn ... nữa."
+    },
+    {
+      "id": "hw_132",
+      "category": "bt_5_6",
+      "categoryLabel": "5.6 So sánh & ĐK",
+      "question": "According to annual employee surveys, morale at the Juntasa Toy factory has become _______ better over the last five years.",
+      "options": [
+        "progresses",
+        "progressive",
+        "progressing",
+        "progressively"
+      ],
+      "correctIndex": 3,
+      "explanation": "Trước tính từ so sánh hơn 'better' cần Trạng từ 'progressively' (ngày càng tiến bộ/tốt hơn)."
+    },
+    {
+      "id": "hw_133",
+      "category": "bt_5_6",
+      "categoryLabel": "5.6 So sánh & ĐK",
+      "question": "The newly released Nivido mobile phone is almost _______ as expensive as the company's other models.",
+      "options": [
+        "double",
+        "two",
+        "second",
+        "twice"
+      ],
+      "correctIndex": 3,
+      "explanation": "Cấu trúc so sánh bội số chuẩn: 'twice / three times + as Adj as' ➔ chọn 'twice'."
+    },
+    {
+      "id": "hw_134",
+      "category": "bt_5_6",
+      "categoryLabel": "5.6 So sánh & ĐK",
+      "question": "If the computer malfunction had not been reported so quickly, we _______ the necessary support.",
+      "options": [
+        "are not receiving",
+        "will not receive",
+        "would not have received",
+        "cannot receive"
+      ],
+      "correctIndex": 2,
+      "explanation": "Câu ĐK Loại 3: Vế If có 'had not been reported' (had V3) ➔ vế chính: 'would not have received'."
+    },
+    {
+      "id": "hw_135",
+      "category": "bt_5_6",
+      "categoryLabel": "5.6 So sánh & ĐK",
+      "question": "_______ you want to receive additional information regarding the services we offer, log onto our website today.",
+      "options": [
+        "Must",
+        "Should",
+        "Despite",
+        "Whether"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đảo ngữ Câu ĐK Loại 1: 'Should + S + Vo, V_mệnh lệnh (log onto...)' ➔ chọn 'Should'."
+    },
+    {
+      "id": "hw_136",
+      "category": "bt_5_6",
+      "categoryLabel": "5.6 So sánh & ĐK",
+      "question": "_______ she to have the permit to travel to Canada, she would pack up and go right away.",
+      "options": [
+        "Had",
+        "Should",
+        "If",
+        "Were"
+      ],
+      "correctIndex": 3,
+      "explanation": "Đảo ngữ Câu ĐK Loại 2: 'Were + S + to Vo, S + would Vo' ➔ chọn 'Were'."
+    },
+    {
+      "id": "hw_137",
+      "category": "bt_5_6",
+      "categoryLabel": "5.6 So sánh & ĐK",
+      "question": "_______ he had free time, he'd have played volleyball.",
+      "options": [
+        "Had",
+        "Should",
+        "Could",
+        "Were"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đảo ngữ Câu ĐK Loại 3: Vế sau có 'he'd have played' (= would have V3) ➔ vế trước dùng 'Had + S + V3 (had)'."
+    },
+    {
+      "id": "hw_138",
+      "category": "bt_5_6",
+      "categoryLabel": "5.6 So sánh & ĐK",
+      "question": "_______ he trained hard, he wouldn't have lost the final match.",
+      "options": [
+        "Had",
+        "Would",
+        "Should",
+        "Could"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đảo ngữ Câu ĐK Loại 3: 'Had + S + V3 (trained), S + wouldn't have V3'."
+    },
+    {
+      "id": "hw_139",
+      "category": "bt_5_6",
+      "categoryLabel": "5.6 So sánh & ĐK",
+      "question": "All staff members are reminded that they should not use the executive restroom _______ they have written authorization to do so.",
+      "options": [
+        "for",
+        "unless",
+        "without",
+        "although"
+      ],
+      "correctIndex": 1,
+      "explanation": "Phía sau là Mệnh đề (S+V: 'they have written authorization') mang nghĩa 'trừ khi / nếu không' ➔ 'unless'."
+    },
+    {
+      "id": "hw_140",
+      "category": "bt_5_6",
+      "categoryLabel": "5.6 So sánh & ĐK",
+      "question": "If water is heated to 100°C, it _______ to steam.",
+      "options": [
+        "turn",
+        "turns",
+        "turned",
+        "would turn"
+      ],
+      "correctIndex": 1,
+      "explanation": "Câu ĐK Loại 0 (chân lý khoa học hiển nhiên): 'If S + Vs/es, S + Vs/es'. Chủ ngữ 'it' số ít ➔ 'turns'."
+    },
+    {
+      "id": "hw_141",
+      "category": "bt_5_6",
+      "categoryLabel": "5.6 So sánh & ĐK",
+      "question": "If I _______ harder, I wouldn't be so poor and miserable now.",
+      "options": [
+        "work",
+        "working",
+        "had worked",
+        "will work"
+      ],
+      "correctIndex": 2,
+      "explanation": "Câu ĐK Hỗn hợp (trái quá khứ dẫn tới kết quả hiện tại 'now'): Vế sau 'wouldn't be ... now' ➔ vế If dùng Quá khứ hoàn thành 'had worked'."
+    }
   ]
 };
 
