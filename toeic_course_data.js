@@ -22852,6 +22852,3486 @@ var TOEIC_COURSE_DECKS = [
     "exercise_count": 0
   },
   {
+    "id": "deck_p5_tong_hop",
+    "category": "part5",
+    "category_name": "📝 Ngữ Pháp & Từ Loại Part 5",
+    "name": "🔥 Tổng Hợp Từ Vựng Part 5 (Unit 5 - 5.6 & Phụ Lục 2)",
+    "icon": "🔥",
+    "desc": "Tổng hợp đầy đủ 158 từ vựng và 108 câu điền từ toàn bộ Part 5 (Unit 5, 5.1, 5.2, 5.3, 5.4, 5.5, 5.6 và Phụ Lục 2)",
+    "words": [
+      {
+        "id": "deck_p5_tong_hop_w0",
+        "en": "Staff",
+        "ipa": "/stæf/",
+        "pos": "Danh từ (N)",
+        "vi": "Nhân viên",
+        "sentence": "The staff evaluates the report.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w1",
+        "en": "Brochure",
+        "ipa": "/ˈbroʊ.ʃʊr/",
+        "pos": "Danh từ (N)",
+        "vi": "Tờ rơi quảng cáo",
+        "sentence": "The brochure is clear.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w2",
+        "en": "Proposal",
+        "ipa": "/prəˈpoʊ.zəl/",
+        "pos": "Danh từ (N)",
+        "vi": "Đề xuất",
+        "sentence": "Discuss the proposal.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w3",
+        "en": "Report",
+        "ipa": "/rɪˈpɔːrt/",
+        "pos": "Danh từ (N)",
+        "vi": "Báo cáo",
+        "sentence": "The document is a report.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w4",
+        "en": "Strategy",
+        "ipa": "/ˈstræt.ə.dʒi/",
+        "pos": "Danh từ (N)",
+        "vi": "Chiến lược",
+        "sentence": "A new strategy.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w5",
+        "en": "Employee",
+        "ipa": "/ɪmˈplɔɪ.iː/",
+        "pos": "Danh từ (N)",
+        "vi": "Nhân viên",
+        "sentence": "An employee interprets.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w6",
+        "en": "Manager",
+        "ipa": "/ˈmæn.ə.dʒɚ/",
+        "pos": "Danh từ (N)",
+        "vi": "Quản lý",
+        "sentence": "The manager is a leader.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w7",
+        "en": "Representative",
+        "ipa": "/ˌrɛp.rɪˈzɛn.tə.tɪv/",
+        "pos": "Danh từ (N)",
+        "vi": "Người đại diện",
+        "sentence": "The representative is impressive.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w8",
+        "en": "Document",
+        "ipa": "/ˈdɒk.jʊ.mənt/",
+        "pos": "Danh từ (N)",
+        "vi": "Tài liệu",
+        "sentence": "The document is a report.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w9",
+        "en": "Contract",
+        "ipa": "/ˈkɒn.trækt/",
+        "pos": "Danh từ (N)",
+        "vi": "Hợp đồng",
+        "sentence": "Review the contract.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w10",
+        "en": "Launch",
+        "ipa": "/lɔːntʃ/",
+        "pos": "Động từ (V)",
+        "vi": "Ra mắt",
+        "sentence": "The company launched a product.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w11",
+        "en": "Interpret",
+        "ipa": "/ɪnˈtɝː.prɪt/",
+        "pos": "Động từ (V)",
+        "vi": "Phiên dịch",
+        "sentence": "An employee interprets.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w12",
+        "en": "Evaluate",
+        "ipa": "/ɪˈvæl.ju.eɪt/",
+        "pos": "Động từ (V)",
+        "vi": "Đánh giá",
+        "sentence": "The staff evaluates the report.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w13",
+        "en": "Approve",
+        "ipa": "/əˈpruːv/",
+        "pos": "Động từ (V)",
+        "vi": "Phê duyệt",
+        "sentence": "Approve the proposal.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w14",
+        "en": "Complete",
+        "ipa": "/kəmˈpliːt/",
+        "pos": "Động từ (V)",
+        "vi": "Hoàn thành",
+        "sentence": "Complete a report.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w15",
+        "en": "Detail",
+        "ipa": "/ˈdiːteɪl/",
+        "pos": "Động từ (V)",
+        "vi": "Liệt kê",
+        "sentence": "The report details the quarterly performance metrics.",
+        "related": "List (v)",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w16",
+        "en": "Consultant",
+        "ipa": "/kənˈsʌl.tənt/",
+        "pos": "Danh từ (N)",
+        "vi": "Tư vấn viên",
+        "sentence": "The highly experienced team of consultants reviewed the detailed financial analysis report for the upcoming project.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w17",
+        "en": "Standard",
+        "ipa": "/ˈstæn.dɚd/",
+        "pos": "Danh từ (N)",
+        "vi": "Tiêu chuẩn",
+        "sentence": "The company handbook outlines the high standards that employees are expected to meet every day.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w18",
+        "en": "Warranty",
+        "ipa": "/ˈwɔːr.ən.ti/",
+        "pos": "Danh từ (N)",
+        "vi": "Bảo hành",
+        "sentence": "Maihama vehicles include an extended warranty to cover engine repairs.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w19",
+        "en": "Distance",
+        "ipa": "/ˈdɪs.təns/",
+        "pos": "Danh từ (N)",
+        "vi": "Khoảng cách",
+        "sentence": "Travel funds are available to student presenters coming to the conference from a significant distance.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w20",
+        "en": "Frustrated",
+        "ipa": "/ˈfrʌstreɪtɪd/",
+        "pos": "Tính từ (Adj)",
+        "vi": "Nản lòng",
+        "sentence": "The delays in the project were frustrating, leaving the manager feeling frustrated.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w21",
+        "en": "Innovative",
+        "ipa": "/ˈɪn.ə.veɪ.tɪv/",
+        "pos": "Tính từ (Adj)",
+        "vi": "Sáng tạo",
+        "sentence": "The innovative marketing strategy helped the company stand out.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w22",
+        "en": "Prior",
+        "ipa": "/ˈpraɪ.ɚ/",
+        "pos": "Tính từ (Adj)",
+        "vi": "Trước đó",
+        "sentence": "When reviewing applicants for the clerk position, Ms. Ng will consider both education and prior experience.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w23",
+        "en": "Temporarily",
+        "ipa": "/ˌtempəˈrerəli/",
+        "pos": "Phó từ (Adv)",
+        "vi": "Tạm thời",
+        "sentence": "The elevators in the north wing will be temporarily closed for maintenance next week.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w24",
+        "en": "Reasonably",
+        "ipa": "/ˈriː.zən.ə.bli/",
+        "pos": "Phó từ (Adv)",
+        "vi": "Hợp lý",
+        "sentence": "Kristi Driver is a well-known therapist, and her services are very reasonably priced.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w25",
+        "en": "Quickly",
+        "ipa": "/ˈkwɪk.li/",
+        "pos": "Phó từ (Adv)",
+        "vi": "Nhanh",
+        "sentence": "He runs quickly.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w26",
+        "en": "Securely",
+        "ipa": "/sɪˈkjʊr.li/",
+        "pos": "Phó từ (Adv)",
+        "vi": "Chắc chắn",
+        "sentence": "All passengers’ seat belts are securely fastened prior to takeoff.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w27",
+        "en": "Conveniently",
+        "ipa": "/kənˈviː.ni.ənt.li/",
+        "pos": "Phó từ (Adv)",
+        "vi": "Thuận tiện",
+        "sentence": "There is a coffee machine conveniently located on the second floor.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w28",
+        "en": "Closely",
+        "ipa": "/ˈkloʊs.li/",
+        "pos": "Phó từ (Adv)",
+        "vi": "Sát sao",
+        "sentence": "Mr. Grappin will be returning to New York closely to finalize the project details.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w29",
+        "en": "Unpredictable",
+        "ipa": "/ˌʌn.prɪˈdɪk.tə.bəl/",
+        "pos": "Tính từ (Adj)",
+        "vi": "Khó đoán",
+        "sentence": "The weather is unpredictable.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w30",
+        "en": "Informative",
+        "ipa": "/ɪnˈfɔːr.mə.tɪv/",
+        "pos": "Tính từ (Adj)",
+        "vi": "Cung cấp nhiều thông tin",
+        "sentence": "The company found the report informative.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w31",
+        "en": "Ambitious",
+        "ipa": "/æmˈbɪʃ.əs/",
+        "pos": "Tính từ (Adj)",
+        "vi": "Tham vọng",
+        "sentence": "The proposal is ambitious.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w32",
+        "en": "Potential",
+        "ipa": "/pəˈtɛn.ʃəl/",
+        "pos": "Tính từ (Adj)",
+        "vi": "Tiềm năng",
+        "sentence": "Pyxie Print’s business is so new that we need to explain the full range of our services to potential clients.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w33",
+        "en": "Promising",
+        "ipa": "/ˈprɒm.ɪ.sɪŋ/",
+        "pos": "Tính từ (Adj)",
+        "vi": "Đầy hứa hẹn",
+        "sentence": "Because the IT development education industry looks promising, there has been a lot of investment there.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w34",
+        "en": "Currently",
+        "ipa": "/ˈkɜːrəntli/",
+        "pos": "Phó từ (Adv)",
+        "vi": "Hiện tại",
+        "sentence": "The municipal road repaving project is currently on schedule.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w35",
+        "en": "Successful",
+        "ipa": "/səkˈsɛs.fəl/",
+        "pos": "Tính từ (Adj)",
+        "vi": "Thành công",
+        "sentence": "The clothing shop is successful because it sells quality uniforms at competitive prices.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w36",
+        "en": "Competitive",
+        "ipa": "/kəmˈpɛt.ɪ.tɪv/",
+        "pos": "Tính từ (Adj)",
+        "vi": "Cạnh tranh",
+        "sentence": "The clothing shop is successful because it sells quality uniforms at competitive prices.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w37",
+        "en": "Gradually",
+        "ipa": "/ˈɡrædʒ.u.ə.li/",
+        "pos": "Phó từ (Adv)",
+        "vi": "Dần dần",
+        "sentence": "Rather than replacing all machinery at once, engineers at the Hartford plant decided to replace it gradually over the next five years.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w38",
+        "en": "Impressive",
+        "ipa": "/ɪmˈprɛs.ɪv/",
+        "pos": "Tính từ (Adj)",
+        "vi": "Ấn tượng",
+        "sentence": "The hotel’s new Web site features an impressive collection of high-quality images.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w39",
+        "en": "Previously",
+        "ipa": "/ˈpriː.vi.əs.li/",
+        "pos": "Phó từ (Adv)",
+        "vi": "Trước đây",
+        "sentence": "Ms. Swan’s résumé says that she was previously the assistant director of operations for Wilhite, Inc.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w40",
+        "en": "All",
+        "ipa": "/ɔːl/",
+        "pos": "Pronoun",
+        "vi": "Tất cả",
+        "sentence": "All need to renew their subscription before it expires next month.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w41",
+        "en": "Anyone",
+        "ipa": "/ˈɛniˌwʌn/",
+        "pos": "Pronoun",
+        "vi": "Bất kỳ ai",
+        "sentence": "Granolin Café offers discount coupons to anyone who posts about it on social media.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w42",
+        "en": "None",
+        "ipa": "/nʌn/",
+        "pos": "Pronoun",
+        "vi": "Không (cái nào)",
+        "sentence": "None of the proposals met the client’s expectations, so we need to revise them.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w43",
+        "en": "Those",
+        "ipa": "/ðoʊz/",
+        "pos": "Pronoun",
+        "vi": "Những cái mà; Những người mà",
+        "sentence": "Those with red tags are on sale.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w44",
+        "en": "That",
+        "ipa": "/ðæt/",
+        "pos": "Pronoun",
+        "vi": "Cái đó",
+        "sentence": "The sales figures for real vanilla extract are much higher than that of imitation vanilla.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w45",
+        "en": "One",
+        "ipa": "/wʌn/",
+        "pos": "Pronoun",
+        "vi": "Cái",
+        "sentence": "Although high-end laptop computers attract a lot of attention, people actually buy affordable ones.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w46",
+        "en": "Both",
+        "ipa": "/boʊθ/",
+        "pos": "Pronoun",
+        "vi": "Cả hai",
+        "sentence": "The bike rack and the planter box were damaged in last night’s storm, so both need to be repaired or replaced.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w47",
+        "en": "Little",
+        "ipa": "/ˈlɪt.əl/",
+        "pos": "Pronoun",
+        "vi": "Ít",
+        "sentence": "Little of the information discussed at the workshop was relevant to our team’s work.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w48",
+        "en": "Many",
+        "ipa": "/ˈmɛ.ni/",
+        "pos": "Pronoun",
+        "vi": "Nhiều (cái)",
+        "sentence": "The packages in this shipment should be handled with care, as many contain fragile goods.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w49",
+        "en": "This",
+        "ipa": "/ðɪs/",
+        "pos": "Pronoun",
+        "vi": "Cái này",
+        "sentence": "This is the last announcement for Train 101 to Da Nang.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w50",
+        "en": "Most",
+        "ipa": "/məʊst/",
+        "pos": "Pronoun",
+        "vi": "Hầu hết",
+        "sentence": "Most of the employees who have attended the seminar rate it highly.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w51",
+        "en": "Their",
+        "ipa": "/ðer/",
+        "pos": "Determiner",
+        "vi": "Của họ",
+        "sentence": "They are living in their house.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w52",
+        "en": "Mine",
+        "ipa": "/maɪn/",
+        "pos": "Pronoun",
+        "vi": "Cái của tôi",
+        "sentence": "This book is mine. I have lent it to you last week.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w53",
+        "en": "Yours",
+        "ipa": "/jɔːrz/",
+        "pos": "Pronoun",
+        "vi": "Cái của bạn",
+        "sentence": "The house is mine, but the car is yours.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w54",
+        "en": "Her",
+        "ipa": "/hɝː/",
+        "pos": "Determiner",
+        "vi": "Của cô ấy",
+        "sentence": "Ms. Sieglak stated that the app design was based on her own research.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w55",
+        "en": "Theirs",
+        "ipa": "/ðerz/",
+        "pos": "Pronoun",
+        "vi": "Cái của họ",
+        "sentence": "Members of the Marvale marketing team claimed that theirs was the best design for the new corporate logo.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w56",
+        "en": "His",
+        "ipa": "/hɪz/",
+        "pos": "Determiner",
+        "vi": "Của anh ấy",
+        "sentence": "Former Sendai Company CEO Ken Nakata spoke about his career experiences.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w57",
+        "en": "Its",
+        "ipa": "/ɪts/",
+        "pos": "Pronoun",
+        "vi": "Của nó",
+        "sentence": "Hold the tomato seedling gently by the stem in order to avoid harming its roots.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w58",
+        "en": "Some",
+        "ipa": "/sʌm/",
+        "pos": "Pronoun",
+        "vi": "Một vài (người/vật)",
+        "sentence": "Because some of the board members have scheduling conflicts, the board meeting will be moved to a date when all can attend.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w59",
+        "en": "During",
+        "ipa": "/ˈdʊr.ɪŋ/",
+        "pos": "Preposition",
+        "vi": "Trong suốt",
+        "sentence": "They minimized the expenses during the campaign.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w60",
+        "en": "Despite",
+        "ipa": "/dɪˈspaɪt/",
+        "pos": "Preposition",
+        "vi": "Mặc dù",
+        "sentence": "Despite the high costs, the team remained focused on the reimbursement process.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w61",
+        "en": "Between",
+        "ipa": "/bɪˈtwiːn/",
+        "pos": "Preposition",
+        "vi": "Giữa",
+        "sentence": "Mr. Cole regularly takes the express train between Paris and Barcelona.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w62",
+        "en": "Throughout",
+        "ipa": "/θruːˈaʊt/",
+        "pos": "Preposition",
+        "vi": "Suốt",
+        "sentence": "Throughout the month of August, the Rochester Modern Art Gallery will be closed for renovations.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w63",
+        "en": "Ahead of",
+        "ipa": "/əˈhɛd ʌv/",
+        "pos": "Preposition",
+        "vi": "Trước",
+        "sentence": "As several of the team members worked overtime, they completed the logo design project ahead of schedule.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w64",
+        "en": "Whereas",
+        "ipa": "/ˌwerˈæz/",
+        "pos": "Conjunction",
+        "vi": "Trong khi đó",
+        "sentence": "Many people like the summer, whereas others do not.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w65",
+        "en": "Moreover",
+        "ipa": "/mɔːrˈoʊ.vɚ/",
+        "pos": "Conjunction",
+        "vi": "Hơn nữa",
+        "sentence": "He stole two watches. Moreover, he broke the window.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w66",
+        "en": "Otherwise",
+        "ipa": "/ˈʌð.ɚ.waɪz/",
+        "pos": "Conjunction",
+        "vi": "Nếu không thì",
+        "sentence": "You must find the ticket before the concert begins. Otherwise, you cannot enter.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w67",
+        "en": "Besides",
+        "ipa": "/bɪˈsaɪdz/",
+        "pos": "Conjunction",
+        "vi": "Ngoài ra",
+        "sentence": "We have to study hard at school. Besides, we must pay attention to physical exercises.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w68",
+        "en": "Until",
+        "ipa": "/ʌnˈtɪl/",
+        "pos": "Conjunction",
+        "vi": "Cho đến khi",
+        "sentence": "I wait until the sun comes back.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w69",
+        "en": "Unless",
+        "ipa": "/ʌnˈlɛs/",
+        "pos": "Conjunction",
+        "vi": "Trừ khi",
+        "sentence": "You cannot go out unless you finish all the homework.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w70",
+        "en": "Since",
+        "ipa": "/sɪns/",
+        "pos": "Conjunction",
+        "vi": "Vì",
+        "sentence": "Since he is young, he is not allowed to go to the cinema alone.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w71",
+        "en": "In spite of",
+        "ipa": "/ɪn spaɪt ʌv/",
+        "pos": "Preposition",
+        "vi": "Mặc dù",
+        "sentence": "In spite of his broken leg, he is still positive.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w72",
+        "en": "According to",
+        "ipa": "/əˈkɔːr.dɪŋ tuː/",
+        "pos": "Preposition",
+        "vi": "Theo",
+        "sentence": "According to company policy",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w73",
+        "en": "Adhere to",
+        "ipa": "/ədˈhɪr tuː/",
+        "pos": "Động từ (V)",
+        "vi": "Tuân theo",
+        "sentence": "The company expects all staff to adhere to the established code of conduct.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w74",
+        "en": "In light of",
+        "ipa": "/ɪn laɪt ʌv/",
+        "pos": "Preposition",
+        "vi": "Bởi vì",
+        "sentence": "In light of the closure of Verdigold Transport Services, we are looking for a new shipping company.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w75",
+        "en": "Along",
+        "ipa": "/əˈlɔːŋ/",
+        "pos": "Preposition",
+        "vi": "Dọc theo",
+        "sentence": "Our premium day tour takes visitors to historic sites along the Aprico River.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w76",
+        "en": "While",
+        "ipa": "/waɪl/",
+        "pos": "Conjunction",
+        "vi": "Trong khi",
+        "sentence": "While your order is being processed, please call customer service with any questions.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w77",
+        "en": "Owing to",
+        "ipa": "/ˈəʊɪŋ tu/",
+        "pos": "Preposition",
+        "vi": "Bởi vì",
+        "sentence": "Owing to a recent surge in demand, Vanita’s Catering is hiring four additional servers.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w78",
+        "en": "Now that",
+        "ipa": "/naʊ ðæt/",
+        "pos": "Conjunction",
+        "vi": "Bởi vì",
+        "sentence": "Now that you are a Doyon Art Museum member, you will have early access to special exhibitions.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w79",
+        "en": "Distribute",
+        "ipa": "/dɪˈstrɪbjuːt/",
+        "pos": "Động từ (V)",
+        "vi": "Phân phối",
+        "sentence": "The company distributes products to over 50 countries worldwide.",
+        "related": "Distribute products",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w80",
+        "en": "Attend",
+        "ipa": "/əˈtend/",
+        "pos": "Động từ (V)",
+        "vi": "Tham dự",
+        "sentence": "He was attending the conference.",
+        "related": "Attend a conference",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w81",
+        "en": "Recommend",
+        "ipa": "/ˌrekəˈmend/",
+        "pos": "Động từ (V)",
+        "vi": "Đề nghị",
+        "sentence": "Doctors recommend that a person over 60 exercise regularly",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w82",
+        "en": "Critical",
+        "ipa": "/ˈkrɪtɪkl/",
+        "pos": "Tính từ (Adj)",
+        "vi": "Quan trong",
+        "sentence": "It is critical that your password be changed every three months.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w83",
+        "en": "Leave for",
+        "ipa": "/liːv fɔːr/",
+        "pos": "Động từ (V)",
+        "vi": "Đến",
+        "sentence": "They are leaving for Toronto tomorrow morning.",
+        "related": "Come to Go to",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w84",
+        "en": "Vendor",
+        "ipa": "/ˈvendər/",
+        "pos": "Danh từ (N)",
+        "vi": "Người bán",
+        "sentence": "Event organizers anticipate an increase in the number of vendors at this year’s art festival.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w85",
+        "en": "Anticipate",
+        "ipa": "/ænˈtɪs.ɪ.peɪt/",
+        "pos": "Động từ (V)",
+        "vi": "Mong chờ",
+        "sentence": "Event organizers anticipate an increase in the number of vendors at this year’s art festival.",
+        "related": "expect",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w86",
+        "en": "Feature",
+        "ipa": "/ˈfiːtʃər/",
+        "pos": "Động từ (V)",
+        "vi": "Có",
+        "sentence": "Few of the items featured on the Web site are popular with customers.",
+        "related": "Have Appear",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w87",
+        "en": "Appreciate",
+        "ipa": "/ænˈtɪsɪpeɪt/",
+        "pos": "Động từ (V)",
+        "vi": "Đánh gia cao",
+        "sentence": "Much of the feedback given by our customers in the surveys has been well appreciated and will be applied to our products.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w88",
+        "en": "Schedule",
+        "ipa": "/ˈskɛdʒ.uːl/",
+        "pos": "Động từ (V)",
+        "vi": "Lên lịch",
+        "sentence": "Mr. Marsh frequently schedules managerial meetings early in the morning.",
+        "related": "Schedule (n)",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w89",
+        "en": "Sign",
+        "ipa": "/saɪ.n/",
+        "pos": "Động từ (V)",
+        "vi": "Ký kết",
+        "sentence": "The CEO of the Arlington Group is signing a contract with Bannington, Inc., in a few moments.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w90",
+        "en": "Negotiate",
+        "ipa": "/nɪˈɡoʊ.ʃi.eɪ.t/",
+        "pos": "Động từ (V)",
+        "vi": "Đàm phán",
+        "sentence": "Mr. Adams negotiated an advertising contract with a client from Patterson Realty.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w91",
+        "en": "Suspend",
+        "ipa": "/səˈspɛnd/",
+        "pos": "Động từ (V)",
+        "vi": "Ngừng",
+        "sentence": "New orders of the Bazeli RX300 truck have been suspended until the GPS issue can be resolved.",
+        "related": "Stop",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w92",
+        "en": "Rise",
+        "ipa": "/raɪz/",
+        "pos": "Động từ (V)",
+        "vi": "Tăng",
+        "sentence": "The exchange rate has risen sharply recently, so the government needs to take action.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w93",
+        "en": "Offer",
+        "ipa": "/ˈɒf.ɚ/",
+        "pos": "Động từ (V)",
+        "vi": "Đề nghị",
+        "sentence": "Ms. Hampton was offered a managerial position at the company’s new branch in Milan.",
+        "related": "Offer a position/job",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w94",
+        "en": "Invite",
+        "ipa": "/ɪnˈvaɪ.t/",
+        "pos": "Invite",
+        "vi": "Members of the finance department are invited to Mr. Chua’s lecture on risk avoidance.",
+        "sentence": "/ɪnˈvaɪ.t/",
+        "related": "Mời",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w95",
+        "en": "Arrive",
+        "ipa": "/əˈraɪv/",
+        "pos": "Arrive",
+        "vi": "Once everyone has arrived, we can begin the conference call.",
+        "sentence": "/əˈraɪv/",
+        "related": "Đến",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w96",
+        "en": "Ask",
+        "ipa": "/æsk/",
+        "pos": "Ask",
+        "vi": "We ask that you bring a portfolio of work samples to the interview.",
+        "sentence": "/æsk/",
+        "related": "Yêu cầu",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w97",
+        "en": "Gather",
+        "ipa": "/ˈɡæð.ɚ/",
+        "pos": "Gather",
+        "vi": "The new hires will gather for an orientation on May 10 at 9:00 A.M.",
+        "sentence": "/ˈɡæð.ɚ/",
+        "related": "Tập hợp",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w98",
+        "en": "Employ",
+        "ipa": "/ɪmˈplɔɪ/",
+        "pos": "Employ",
+        "vi": "Mr. Perez has been employed as an industrial engineer at Gaberly Logistics for almost twenty years.",
+        "sentence": "/ɪmˈplɔɪ/",
+        "related": "Thuê",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w99",
+        "en": "Finish",
+        "ipa": "/ˈfɪnɪʃ/",
+        "pos": "Động từ (V)",
+        "vi": "Hoàn thành",
+        "sentence": "Because she had finished her report, she went home early.",
+        "related": "Finish a report",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w100",
+        "en": "Deliver",
+        "ipa": "/dɪˈlɪvər/",
+        "pos": "Động từ (V)",
+        "vi": "Giao",
+        "sentence": "After the package was delivered, the customer signed the receipt.",
+        "related": "Deliver a package",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w101",
+        "en": "Be located",
+        "ipa": "/bi ˈləʊkeɪtɪd/",
+        "pos": "Động từ (V)",
+        "vi": "Tọa lạc",
+        "sentence": "Since it is located near the city center, the hotel attracts many tourists.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w102",
+        "en": "Promote",
+        "ipa": "/prəˈməʊt/",
+        "pos": "Động từ (V)",
+        "vi": "Thăng chức",
+        "sentence": "The employee whom the manager promoted was very grateful.",
+        "related": "Promote an employee",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w103",
+        "en": "Implement",
+        "ipa": "/ˈɪmplɪment/",
+        "pos": "Động từ (V)",
+        "vi": "Thực hiện",
+        "sentence": "The new policy, which will be implemented next month, aims to improve efficiency.",
+        "related": "Implement a policy",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w104",
+        "en": "Improve",
+        "ipa": "/ɪmˈpruːv/",
+        "pos": "Động từ (V)",
+        "vi": "Nâng cao",
+        "sentence": "The new policy, which will be implemented next month, aims to improve efficiency.",
+        "related": "Improve efficiency Improve productivity",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w105",
+        "en": "Exceed",
+        "ipa": "/ɪkˈsiːd/",
+        "pos": "Động từ (V)",
+        "vi": "Vượt quá",
+        "sentence": "The employee whose performance exceeded expectations received a bonus.",
+        "related": "Exceed expectations",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w106",
+        "en": "Place",
+        "ipa": "/ˈpleɪ.s/",
+        "pos": "Động từ (V)",
+        "vi": "Đặt (hàng)",
+        "sentence": "Customers are allowed to see and touch fabric samples before placing an order.",
+        "related": "Place an order",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w107",
+        "en": "Assemble",
+        "ipa": "/əˈsɛm.bəl/",
+        "pos": "Động từ (V)",
+        "vi": "Lắp ráp",
+        "sentence": "When properly assembled, Potten Home furniture is extremely sturdy.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w108",
+        "en": "Respond",
+        "ipa": "/rɪˈspɒn.d/",
+        "pos": "Động từ (V)",
+        "vi": "Phản hồi",
+        "sentence": "Responding to a question from a journalist, Ms. Huang said she had no plans to sell Spensley Football Club.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w109",
+        "en": "Develop",
+        "ipa": "/dɪˈvɛl.əpt/",
+        "pos": "Động từ (V)",
+        "vi": "Phát triển",
+        "sentence": "Developed in collaboration with Aguna Games, the LingoQuest app makes learning a foreign language fun and easy.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w110",
+        "en": "Install",
+        "ipa": "/ɪnˈstɔːl/",
+        "pos": "Động từ (V)",
+        "vi": "Lắp đặt",
+        "sentence": "At the Podell Automotive plant, Ms. Krystle oversees workers who install rebuilt engines in vehicles.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w111",
+        "en": "Connect",
+        "ipa": "/kəˈnɛkt/",
+        "pos": "Động từ (V)",
+        "vi": "Kết nối",
+        "sentence": "Tokyo International Airport offers a free shuttle bus service for passengers that connects the international and domestic flight terminals.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w112",
+        "en": "Consist of",
+        "ipa": "/kənˈsɪst əv/",
+        "pos": "Động từ (V)",
+        "vi": "Bao gồm",
+        "sentence": "There will be a panel consisting of pharmaceutical company spokespersons and consumer advocates to debate current health concerns.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w113",
+        "en": "Participate",
+        "ipa": "/pɑːrˈtɪs.ɪ.peɪ.t/",
+        "pos": "Động từ (V)",
+        "vi": "Tham gia",
+        "sentence": "Employees participating in the time management seminar are learning how to utilize their time more efficiently at work.",
+        "related": "Participate in a seminar",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w114",
+        "en": "Display",
+        "ipa": "/dɪsˈpleɪ/",
+        "pos": "Động từ (V)",
+        "vi": "Thể hiện",
+        "sentence": "Mia Daushvili performed with the Bayhead Orchestra on Monday evening, displaying her virtuosic skills on the piccolo.",
+        "related": "Display a skill",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w115",
+        "en": "Purchase",
+        "ipa": "/ˈpɝː.tʃəs/",
+        "pos": "Động từ (V)",
+        "vi": "Mua",
+        "sentence": "When purchased in combination with a maintenance package, the Auto Tech Computer includes a three-year warranty.",
+        "related": "Buy",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w116",
+        "en": "Need",
+        "ipa": "/niːd/",
+        "pos": "Động từ (V)",
+        "vi": "Cần",
+        "sentence": "Anyone who still needs to take the fire safety training should do so before the end of the month.",
+        "related": "Need to do ST",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w117",
+        "en": "Organize",
+        "ipa": "/ˈɔːrɡənaɪz/",
+        "pos": "Động từ (V)",
+        "vi": "Tổ chức",
+        "sentence": "Ms. Okada is organizing a new social media campaign at the request of our office manager.",
+        "related": "Organize a campaign",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w118",
+        "en": "Review",
+        "ipa": "/rɪˈvjuː/",
+        "pos": "Danh từ (N)",
+        "vi": "Sự đánh giá",
+        "sentence": "Sharswood Landscaping has received dozens of five-star reviews for its work.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w119",
+        "en": "Have",
+        "ipa": "/hæv/",
+        "pos": "Động từ (V)",
+        "vi": "Có",
+        "sentence": "If we meet at 8:30, we have plenty of time.",
+        "related": "feature",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w120",
+        "en": "Look",
+        "ipa": "/lʊk/",
+        "pos": "Động từ (V)",
+        "vi": "Nhìn",
+        "sentence": "Elie would have found the milk if she had looked in the fridge.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w121",
+        "en": "Feed",
+        "ipa": "/fiːd/",
+        "pos": "Động từ (V)",
+        "vi": "Cho ăn",
+        "sentence": "The zookeeper would have punished her with a fine if she had fed the animals.",
+        "related": "Feed animals",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w122",
+        "en": "Understand",
+        "ipa": "/ˌʌndərˈstænd/",
+        "pos": "Động từ (V)",
+        "vi": "Hiểu",
+        "sentence": "If you spoke louder, your classmates would have understood you.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w123",
+        "en": "Contact",
+        "ipa": "/ˈkɑːntækt/",
+        "pos": "Động từ (V)",
+        "vi": "Liên hệ",
+        "sentence": "Should you have any trouble, contact us immediately.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w124",
+        "en": "Answer",
+        "ipa": "/ˈænsər/",
+        "pos": "Động từ (V)",
+        "vi": "Trả lời",
+        "sentence": "Had Greenie asked her teacher, he would have answered her questions.",
+        "related": "Answer a question",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w125",
+        "en": "Call",
+        "ipa": "/kɔːl/",
+        "pos": "Động từ (V)",
+        "vi": "Gọi",
+        "sentence": "Were I you, I would have called the police.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w126",
+        "en": "Enjoyable",
+        "ipa": "/ɪnˈdʒɔɪ.ə.bəl/",
+        "pos": "Tính từ (Adj)",
+        "vi": "Thú vị",
+        "sentence": "Mr. Durham always looks for ways to make the learning process more enjoyable for his young students.",
+        "related": "Enjoyable process",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w127",
+        "en": "Carefully",
+        "ipa": "/ˈkeə.fəl.i/",
+        "pos": "Phó từ (Adv)",
+        "vi": "Cẩn thận",
+        "sentence": "Ms. Lai is known for examining goods more carefully than any other quality control inspector.",
+        "related": "Examine carefully",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w128",
+        "en": "Frequently",
+        "ipa": "/ˈfriː.kwənt.li/",
+        "pos": "Phó từ (Adv)",
+        "vi": "Thường xuyên",
+        "sentence": "Because it is her hometown, comedian Jackie Stokes performs more frequently in Vannet than other small cities.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w129",
+        "en": "Direct",
+        "ipa": "/dɪˈrɛkt/",
+        "pos": "Tính từ (Adj)",
+        "vi": "Trực tiếp",
+        "sentence": "Use the Beeline navigation app to find the most direct route to any destination in the country.",
+        "related": "Direct route",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w130",
+        "en": "High",
+        "ipa": "/haɪ/",
+        "pos": "Tính từ (Adj)",
+        "vi": "Cao",
+        "sentence": "Mr. Chan had the highest sales figures out of the entire team last month.",
+        "related": "High sales figures",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w131",
+        "en": "Choose",
+        "ipa": "/tʃuːz/",
+        "pos": "Động từ (V)",
+        "vi": "Chọn",
+        "sentence": "Our exhibit at the exposition would have been more successful if we had chosen a booth near the entrance.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w132",
+        "en": "Shop",
+        "ipa": "/ʃɒp/",
+        "pos": "Động từ (V)",
+        "vi": "Mua sắm",
+        "sentence": "More people would shop at downtown retailers if parking in the area were not so expensive.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w133",
+        "en": "Find",
+        "ipa": "/faɪnd/",
+        "pos": "Động từ (V)",
+        "vi": "Tìm thấy",
+        "sentence": "If you should find your charger cable does not display a serial number, please call customer service.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w134",
+        "en": "Wide",
+        "ipa": "/ˈwaɪ.d/",
+        "pos": "Tính từ (Adj)",
+        "vi": "Rộng",
+        "sentence": "Blaine botanical garden has the widest selection of exotic plants in the Ledford region.",
+        "related": "A wide selection of",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w135",
+        "en": "Even",
+        "ipa": "/ˈiː.vən/",
+        "pos": "Phó từ (Adv)",
+        "vi": "Thậm chí",
+        "sentence": "The recent cut to our department’s budget means that we must work even more efficiently than before.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w136",
+        "en": "No later than",
+        "ipa": "/noʊ ˈleɪ.tɚ ðæn/",
+        "pos": "Phrase",
+        "vi": "Không trễ hơn",
+        "sentence": "To meet our publishing deadline, the translator must submit her first draft no later than April 3.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w137",
+        "en": "Popular",
+        "ipa": "/ˈpɑː.pjə.lɚ/",
+        "pos": "Tính từ (Adj)",
+        "vi": "Phổ biến nhất",
+        "sentence": "This is his most popular art exhibition to date.",
+        "related": "Popular exhibition",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w138",
+        "en": "Emphasis",
+        "ipa": "/ˈɛm.fə.sɪs/",
+        "pos": "Danh từ (N)",
+        "vi": "Sự nhấn mạnh",
+        "sentence": "The emphasis at Luigi’s Body Shop is on fast, reliable service.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w139",
+        "en": "Option",
+        "ipa": "/ˈɒp.ʃən/",
+        "pos": "Danh từ (N)",
+        "vi": "Lựa chọn",
+        "sentence": "The luncheon menu at the Bristol Leaders’ celebration will include a vegetarian option.",
+        "related": "Vegetarian option",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w140",
+        "en": "Consent",
+        "ipa": "/kənˈsɛnt/",
+        "pos": "Danh từ (N)",
+        "vi": "Sự đồng ý",
+        "sentence": "The content on this Web site may not be used or reproduced without our written consent.",
+        "related": "Written consent",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w141",
+        "en": "Visitation",
+        "ipa": "/ˌvɪz.ɪˈteɪ.ʃən/",
+        "pos": "Danh từ (N)",
+        "vi": "Sự thăm viếng",
+        "sentence": "Guests at Lambert Heavy Industries must follow the rules for visitation at all times.",
+        "related": "visit (v)",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w142",
+        "en": "Expansion",
+        "ipa": "/ɪkˈspænʃn/",
+        "pos": "Danh từ (N)",
+        "vi": "Việc mở rộng",
+        "sentence": "As part of its business expansion strategy, Ausgaard Automobiles plans to launch a line of small utility trucks.",
+        "related": "Expansion strategy",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w143",
+        "en": "Production",
+        "ipa": "/prəˈdʌk.ʃən/",
+        "pos": "Danh từ (N)",
+        "vi": "Sự sản xuất",
+        "sentence": "Fargo Electronics will halt production of its newest line of video games until retailers sell off the existing surplus.",
+        "related": "Halt production",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w144",
+        "en": "Photocopying",
+        "ipa": "/ˈfoʊ.təˌkɑː.pi.ɪŋ/",
+        "pos": "Danh từ (N)",
+        "vi": "Việc sao chép",
+        "sentence": "The photocopying of classified documents is allowed only with the permission of a manager.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w145",
+        "en": "Rough",
+        "ipa": "/rʌf/",
+        "pos": "Tính từ (Adj)",
+        "vi": "Sơ bộ",
+        "sentence": "If final sales figures are not available, department managers may include rough estimates in their weekly report.",
+        "related": "Rough estimate",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w146",
+        "en": "Complicated",
+        "ipa": "/ˈkɒm.plɪ.keɪ.tɪd/",
+        "pos": "Tính từ (Adj)",
+        "vi": "Phức tạp",
+        "sentence": "Web designers should avoid creating Websites that are too complicated.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w147",
+        "en": "Confidential",
+        "ipa": "/ˌkɒn.fɪˈdɛn.ʃəl/",
+        "pos": "Tính từ (Adj)",
+        "vi": "Bí mật",
+        "sentence": "Human Resources requires managers to give a valid reason in order to access employees’ confidential information.",
+        "related": "Classified (adj)",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w148",
+        "en": "Energetically",
+        "ipa": "/ˌɛn.ɚˈdʒɛt.ɪ.kli/",
+        "pos": "Phó từ (Adv)",
+        "vi": "Kịch liệt",
+        "sentence": "Afrivest’s new CEO, Janet Gachobe, energetically opposes making new capital investments at this time.",
+        "related": "Energy (n) Energetically oppose",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w149",
+        "en": "Completely",
+        "ipa": "/kəmˈpliːt.li/",
+        "pos": "Phó từ (Adv)",
+        "vi": "Hoàn toàn",
+        "sentence": "If you are not completely satisfied with the craftsmanship of the bowl, please let us know.",
+        "related": "Complete (v/adj)",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w150",
+        "en": "Remarkably",
+        "ipa": "/rɪˈmɑːr.kə.bli/",
+        "pos": "Phó từ (Adv)",
+        "vi": "Đáng chú ý",
+        "sentence": "The companywide end-of-the-year party went remarkably well despite the last-minute change in venue.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w151",
+        "en": "Fascinating",
+        "ipa": "/ˈfæs.ɪ.neɪ.tɪŋ/",
+        "pos": "Tính từ (Adj)",
+        "vi": "Hấp dẫn",
+        "sentence": "While some aspects still confuse me, I found the movie fascinating.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w152",
+        "en": "Consult",
+        "ipa": "/kənˈsʌlt/",
+        "pos": "Động từ (V)",
+        "vi": "Tham vấn",
+        "sentence": "Because of such a large and complicated set of tax laws, we need to consult with the tax department before proceeding with these plans.",
+        "related": "Consult with",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w153",
+        "en": "Sociable",
+        "ipa": "/ˈsoʊ.ʃə.bəl/",
+        "pos": "Tính từ (Adj)",
+        "vi": "Hòa đồng",
+        "sentence": "He is a very sociable person.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w154",
+        "en": "Readily",
+        "ipa": "/ˈrɛd.ɪ.li/",
+        "pos": "Phó từ (Adv)",
+        "vi": "Dễ dàng",
+        "sentence": "Financial information on major companies is readily accessible and clearly presented online.",
+        "related": "Easily",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w155",
+        "en": "Alternative",
+        "ipa": "/ɔːlˈtɝː.nə.tɪv/",
+        "pos": "Danh từ (N)",
+        "vi": "Sự thay thế",
+        "sentence": "A new schedule has been proposed as an alternative to the existing one.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w156",
+        "en": "Resistance",
+        "ipa": "/rɪˈzɪs.təns/",
+        "pos": "Danh từ (N)",
+        "vi": "Sự phản đối",
+        "sentence": "Even if residents in the area have shown strong resistance to the project, the city government may proceed with it.",
+        "related": "Strong resistance",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "deck_p5_tong_hop_w157",
+        "en": "Numerous",
+        "ipa": "/ˈnuː.mə.rəs/",
+        "pos": "Tính từ (Adj)",
+        "vi": "Nhiều",
+        "sentence": "Safari Island offers numerous outdoor activities for travelers.",
+        "related": "",
+        "deck_id": "deck_p5_tong_hop",
+        "deck_name": "Tổng Hợp Part 5"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "ex_p5th_1",
+        "num": 1,
+        "sentence": "The _______ evaluates the report.",
+        "target": "Staff",
+        "full_sentence": "The staff evaluates the report.",
+        "translation": "Nhân viên (Danh từ (N))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Vendor",
+          "Brochure",
+          "Staff",
+          "Evaluate"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_2",
+        "num": 2,
+        "sentence": "The _______ is clear.",
+        "target": "Brochure",
+        "full_sentence": "The brochure is clear.",
+        "translation": "Tờ rơi quảng cáo (Danh từ (N))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Temporarily",
+          "Brochure",
+          "Production",
+          "Document"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_3",
+        "num": 3,
+        "sentence": "Discuss the _______.",
+        "target": "Proposal",
+        "full_sentence": "Discuss the proposal.",
+        "translation": "Đề xuất (Danh từ (N))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Review",
+          "Approve",
+          "Proposal",
+          "Informative"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_4",
+        "num": 4,
+        "sentence": "The document is a _______.",
+        "target": "Report",
+        "full_sentence": "The document is a report.",
+        "translation": "Báo cáo (Danh từ (N))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Report",
+          "Reasonably",
+          "Gradually",
+          "Photocopying"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_5",
+        "num": 5,
+        "sentence": "A new _______.",
+        "target": "Strategy",
+        "full_sentence": "A new strategy.",
+        "translation": "Chiến lược (Danh từ (N))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Complete",
+          "Strategy",
+          "That",
+          "Ambitious"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_6",
+        "num": 6,
+        "sentence": "An _______ interprets.",
+        "target": "Employee",
+        "full_sentence": "An employee interprets.",
+        "translation": "Nhân viên (Danh từ (N))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Impressive",
+          "Quickly",
+          "Employee",
+          "Their"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_7",
+        "num": 7,
+        "sentence": "The _______ is a leader.",
+        "target": "Manager",
+        "full_sentence": "The manager is a leader.",
+        "translation": "Quản lý (Danh từ (N))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "One",
+          "Potential",
+          "Some",
+          "Manager"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_8",
+        "num": 8,
+        "sentence": "The _______ is impressive.",
+        "target": "Representative",
+        "full_sentence": "The representative is impressive.",
+        "translation": "Người đại diện (Danh từ (N))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Mine",
+          "Moreover",
+          "Previously",
+          "Representative"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_9",
+        "num": 9,
+        "sentence": "The _______ is a report.",
+        "target": "Document",
+        "full_sentence": "The document is a report.",
+        "translation": "Tài liệu (Danh từ (N))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "According to",
+          "Both",
+          "Document",
+          "During"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_10",
+        "num": 10,
+        "sentence": "Review the _______.",
+        "target": "Contract",
+        "full_sentence": "Review the contract.",
+        "translation": "Hợp đồng (Danh từ (N))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Yours",
+          "Distribute",
+          "Otherwise",
+          "Contract"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_11",
+        "num": 11,
+        "sentence": "_______ the proposal.",
+        "target": "Approve",
+        "full_sentence": "Approve the proposal.",
+        "translation": "Phê duyệt (Động từ (V))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Approve",
+          "Along",
+          "Between",
+          "Many"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_12",
+        "num": 12,
+        "sentence": "_______ a report.",
+        "target": "Complete",
+        "full_sentence": "Complete a report.",
+        "translation": "Hoàn thành (Động từ (V))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Theirs",
+          "Until",
+          "Arrive",
+          "Complete"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_13",
+        "num": 13,
+        "sentence": "Maihama vehicles include an extended _______ to cover engine repairs.",
+        "target": "Warranty",
+        "full_sentence": "Maihama vehicles include an extended warranty to cover engine repairs.",
+        "translation": "Bảo hành (Danh từ (N))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Warranty",
+          "Choose",
+          "Fascinating",
+          "Organize"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_14",
+        "num": 14,
+        "sentence": "Travel funds are available to student presenters coming to the conference from a significant _______.",
+        "target": "Distance",
+        "full_sentence": "Travel funds are available to student presenters coming to the conference from a significant distance.",
+        "translation": "Khoảng cách (Danh từ (N))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Proposal",
+          "Call",
+          "Distance",
+          "Rough"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_15",
+        "num": 15,
+        "sentence": "The delays in the project were frustrating, leaving the manager feeling _______.",
+        "target": "Frustrated",
+        "full_sentence": "The delays in the project were frustrating, leaving the manager feeling frustrated.",
+        "translation": "Nản lòng (Tính từ (Adj))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Impressive",
+          "Consult",
+          "Frustrated",
+          "Find"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_16",
+        "num": 16,
+        "sentence": "The _______ marketing strategy helped the company stand out.",
+        "target": "Innovative",
+        "full_sentence": "The innovative marketing strategy helped the company stand out.",
+        "translation": "Sáng tạo (Tính từ (Adj))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Innovative",
+          "Informative",
+          "Rough",
+          "Expansion"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_17",
+        "num": 17,
+        "sentence": "When reviewing applicants for the clerk position, Ms. Ng will consider both education and _______ experience.",
+        "target": "Prior",
+        "full_sentence": "When reviewing applicants for the clerk position, Ms. Ng will consider both education and prior experience.",
+        "translation": "Trước đó (Tính từ (Adj))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Prior",
+          "Brochure",
+          "Critical",
+          "Readily"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_18",
+        "num": 18,
+        "sentence": "The elevators in the north wing will be _______ closed for maintenance next week.",
+        "target": "Temporarily",
+        "full_sentence": "The elevators in the north wing will be temporarily closed for maintenance next week.",
+        "translation": "Tạm thời (Phó từ (Adv))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Detail",
+          "Temporarily",
+          "Proposal",
+          "Closely"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_19",
+        "num": 19,
+        "sentence": "Kristi Driver is a well-known therapist, and her services are very _______ priced.",
+        "target": "Reasonably",
+        "full_sentence": "Kristi Driver is a well-known therapist, and her services are very reasonably priced.",
+        "translation": "Hợp lý (Phó từ (Adv))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Contract",
+          "Reasonably",
+          "Energetically",
+          "Prior"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_20",
+        "num": 20,
+        "sentence": "He runs _______.",
+        "target": "Quickly",
+        "full_sentence": "He runs quickly.",
+        "translation": "Nhanh (Phó từ (Adv))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Quickly",
+          "Consultant",
+          "Competitive",
+          "Report"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_21",
+        "num": 21,
+        "sentence": "All passengers’ seat belts are _______ fastened prior to takeoff.",
+        "target": "Securely",
+        "full_sentence": "All passengers’ seat belts are securely fastened prior to takeoff.",
+        "translation": "Chắc chắn (Phó từ (Adv))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "One",
+          "Securely",
+          "Launch",
+          "Unpredictable"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_22",
+        "num": 22,
+        "sentence": "There is a coffee machine _______ located on the second floor.",
+        "target": "Conveniently",
+        "full_sentence": "There is a coffee machine conveniently located on the second floor.",
+        "translation": "Thuận tiện (Phó từ (Adv))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Impressive",
+          "Conveniently",
+          "Standard",
+          "Mine"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_23",
+        "num": 23,
+        "sentence": "Mr. Grappin will be returning to New York _______ to finalize the project details.",
+        "target": "Closely",
+        "full_sentence": "Mr. Grappin will be returning to New York closely to finalize the project details.",
+        "translation": "Sát sao (Phó từ (Adv))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Informative",
+          "Both",
+          "Closely",
+          "During"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_24",
+        "num": 24,
+        "sentence": "The weather is _______.",
+        "target": "Unpredictable",
+        "full_sentence": "The weather is unpredictable.",
+        "translation": "Khó đoán (Tính từ (Adj))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Many",
+          "Unpredictable",
+          "Between",
+          "Conveniently"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_25",
+        "num": 25,
+        "sentence": "The company found the report _______.",
+        "target": "Informative",
+        "full_sentence": "The company found the report informative.",
+        "translation": "Cung cấp nhiều thông tin (Tính từ (Adj))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Theirs",
+          "None",
+          "Until",
+          "Informative"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_26",
+        "num": 26,
+        "sentence": "The proposal is _______.",
+        "target": "Ambitious",
+        "full_sentence": "The proposal is ambitious.",
+        "translation": "Tham vọng (Tính từ (Adj))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "This",
+          "Throughout",
+          "Ambitious",
+          "Along"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_27",
+        "num": 27,
+        "sentence": "Pyxie Print’s business is so new that we need to explain the full range of our services to _______ clients.",
+        "target": "Potential",
+        "full_sentence": "Pyxie Print’s business is so new that we need to explain the full range of our services to potential clients.",
+        "translation": "Tiềm năng (Tính từ (Adj))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Potential",
+          "Leave for",
+          "Unless",
+          "His"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_28",
+        "num": 28,
+        "sentence": "Because the IT development education industry looks _______, there has been a lot of investment there.",
+        "target": "Promising",
+        "full_sentence": "Because the IT development education industry looks promising, there has been a lot of investment there.",
+        "translation": "Đầy hứa hẹn (Tính từ (Adj))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Ahead of",
+          "Promising",
+          "While",
+          "Negotiate"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_29",
+        "num": 29,
+        "sentence": "The municipal road repaving project is _______ on schedule.",
+        "target": "Currently",
+        "full_sentence": "The municipal road repaving project is currently on schedule.",
+        "translation": "Hiện tại (Phó từ (Adv))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Along",
+          "Be located",
+          "Currently",
+          "Schedule"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_30",
+        "num": 30,
+        "sentence": "The clothing shop is _______ because it sells quality uniforms at competitive prices.",
+        "target": "Successful",
+        "full_sentence": "The clothing shop is successful because it sells quality uniforms at competitive prices.",
+        "translation": "Thành công (Tính từ (Adj))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Owing to",
+          "Improve",
+          "Successful",
+          "Suspend"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_31",
+        "num": 31,
+        "sentence": "The clothing shop is successful because it sells quality uniforms at _______ prices.",
+        "target": "Competitive",
+        "full_sentence": "The clothing shop is successful because it sells quality uniforms at competitive prices.",
+        "translation": "Cạnh tranh (Tính từ (Adj))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Employ",
+          "Anticipate",
+          "Competitive",
+          "Connect"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_32",
+        "num": 32,
+        "sentence": "Rather than replacing all machinery at once, engineers at the Hartford plant decided to replace it _______ over the next five years.",
+        "target": "Gradually",
+        "full_sentence": "Rather than replacing all machinery at once, engineers at the Hartford plant decided to replace it gradually over the next five years.",
+        "translation": "Dần dần (Phó từ (Adv))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Develop",
+          "Gradually",
+          "Understand",
+          "Ask"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_33",
+        "num": 33,
+        "sentence": "The hotel’s new Web site features an _______ collection of high-quality images.",
+        "target": "Impressive",
+        "full_sentence": "The hotel’s new Web site features an impressive collection of high-quality images.",
+        "translation": "Ấn tượng (Tính từ (Adj))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Consist of",
+          "Call",
+          "Finish",
+          "Impressive"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_34",
+        "num": 34,
+        "sentence": "Ms. Swan’s résumé says that she was _______ the assistant director of operations for Wilhite, Inc.",
+        "target": "Previously",
+        "full_sentence": "Ms. Swan’s résumé says that she was previously the assistant director of operations for Wilhite, Inc.",
+        "translation": "Trước đây (Phó từ (Adv))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Previously",
+          "Install",
+          "Contact",
+          "Option"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_35",
+        "num": 35,
+        "sentence": "_______ need to renew their subscription before it expires next month.",
+        "target": "All",
+        "full_sentence": "All need to renew their subscription before it expires next month.",
+        "translation": "Tất cả (Pronoun)",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "All",
+          "Answer",
+          "Popular",
+          "Remarkably"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_36",
+        "num": 36,
+        "sentence": "Granolin Café offers discount coupons to _______ who posts about it on social media.",
+        "target": "Anyone",
+        "full_sentence": "Granolin Café offers discount coupons to anyone who posts about it on social media.",
+        "translation": "Bất kỳ ai (Pronoun)",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Numerous",
+          "Anyone",
+          "Photocopying",
+          "Choose"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_37",
+        "num": 37,
+        "sentence": "_______ of the proposals met the client’s expectations, so we need to revise them.",
+        "target": "None",
+        "full_sentence": "None of the proposals met the client’s expectations, so we need to revise them.",
+        "translation": "Không (cái nào) (Pronoun)",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Fascinating",
+          "None",
+          "Emphasis",
+          "Little"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_38",
+        "num": 38,
+        "sentence": "_______ with red tags are on sale.",
+        "target": "Those",
+        "full_sentence": "Those with red tags are on sale.",
+        "translation": "Những cái mà; Những người mà (Pronoun)",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Those",
+          "All",
+          "Its",
+          "Rough"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_39",
+        "num": 39,
+        "sentence": "The sales figures for real vanilla extract are much higher than _______ of imitation vanilla.",
+        "target": "That",
+        "full_sentence": "The sales figures for real vanilla extract are much higher than that of imitation vanilla.",
+        "translation": "Cái đó (Pronoun)",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Employee",
+          "That",
+          "Many",
+          "Consult"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_40",
+        "num": 40,
+        "sentence": "The bike rack and the planter box were damaged in last night’s storm, so _______ need to be repaired or replaced.",
+        "target": "Both",
+        "full_sentence": "The bike rack and the planter box were damaged in last night’s storm, so both need to be repaired or replaced.",
+        "translation": "Cả hai (Pronoun)",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Both",
+          "Distance",
+          "This",
+          "Manager"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_41",
+        "num": 41,
+        "sentence": "_______ of the information discussed at the workshop was relevant to our team’s work.",
+        "target": "Little",
+        "full_sentence": "Little of the information discussed at the workshop was relevant to our team’s work.",
+        "translation": "Ít (Pronoun)",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Approve",
+          "Little",
+          "Staff",
+          "Securely"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_42",
+        "num": 42,
+        "sentence": "The packages in this shipment should be handled with care, as _______ contain fragile goods.",
+        "target": "Many",
+        "full_sentence": "The packages in this shipment should be handled with care, as many contain fragile goods.",
+        "translation": "Nhiều (cái) (Pronoun)",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Promising",
+          "Representative",
+          "Many",
+          "Frustrated"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_43",
+        "num": 43,
+        "sentence": "_______ is the last announcement for Train 101 to Da Nang.",
+        "target": "This",
+        "full_sentence": "This is the last announcement for Train 101 to Da Nang.",
+        "translation": "Cái này (Pronoun)",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "This",
+          "Their",
+          "Complete",
+          "Conveniently"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_44",
+        "num": 44,
+        "sentence": "_______ of the employees who have attended the seminar rate it highly.",
+        "target": "Most",
+        "full_sentence": "Most of the employees who have attended the seminar rate it highly.",
+        "translation": "Hầu hết (Pronoun)",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Most",
+          "Ahead of",
+          "Innovative",
+          "Currently"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_45",
+        "num": 45,
+        "sentence": "They are living in _______ house.",
+        "target": "Their",
+        "full_sentence": "They are living in their house.",
+        "translation": "Của họ (Determiner)",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Since",
+          "Their",
+          "Anyone",
+          "Its"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_46",
+        "num": 46,
+        "sentence": "This book is _______. I have lent it to you last week.",
+        "target": "Mine",
+        "full_sentence": "This book is mine. I have lent it to you last week.",
+        "translation": "Cái của tôi (Pronoun)",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Successful",
+          "Mine",
+          "Owing to",
+          "Whereas"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_47",
+        "num": 47,
+        "sentence": "The house is mine, but the car is _______.",
+        "target": "Yours",
+        "full_sentence": "The house is mine, but the car is yours.",
+        "translation": "Cái của bạn (Pronoun)",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "In spite of",
+          "Yours",
+          "His",
+          "Vendor"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_48",
+        "num": 48,
+        "sentence": "Ms. Sieglak stated that the app design was based on _______ own research.",
+        "target": "Her",
+        "full_sentence": "Ms. Sieglak stated that the app design was based on her own research.",
+        "translation": "Của cô ấy (Determiner)",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Her",
+          "Suspend",
+          "Moreover",
+          "Now that"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_49",
+        "num": 49,
+        "sentence": "Members of the Marvale marketing team claimed that _______ was the best design for the new corporate logo.",
+        "target": "Theirs",
+        "full_sentence": "Members of the Marvale marketing team claimed that theirs was the best design for the new corporate logo.",
+        "translation": "Cái của họ (Pronoun)",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "According to",
+          "Anticipate",
+          "Employ",
+          "Theirs"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_50",
+        "num": 50,
+        "sentence": "Former Sendai Company CEO Ken Nakata spoke about _______ career experiences.",
+        "target": "His",
+        "full_sentence": "Former Sendai Company CEO Ken Nakata spoke about his career experiences.",
+        "translation": "Của anh ấy (Determiner)",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "His",
+          "Distribute",
+          "Rise",
+          "Exceed"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_51",
+        "num": 51,
+        "sentence": "Hold the tomato seedling gently by the stem in order to avoid harming _______ roots.",
+        "target": "Its",
+        "full_sentence": "Hold the tomato seedling gently by the stem in order to avoid harming its roots.",
+        "translation": "Của nó (Pronoun)",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Feature",
+          "Finish",
+          "Its",
+          "Consist of"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_52",
+        "num": 52,
+        "sentence": "Because _______ of the board members have scheduling conflicts, the board meeting will be moved to a date when all can attend.",
+        "target": "Some",
+        "full_sentence": "Because some of the board members have scheduling conflicts, the board meeting will be moved to a date when all can attend.",
+        "translation": "Một vài (người/vật) (Pronoun)",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Some",
+          "Offer",
+          "Have",
+          "Place"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_53",
+        "num": 53,
+        "sentence": "They minimized the expenses _______ the campaign.",
+        "target": "During",
+        "full_sentence": "They minimized the expenses during the campaign.",
+        "translation": "Trong suốt (Preposition)",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "During",
+          "Deliver",
+          "Enjoyable",
+          "Participate"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_54",
+        "num": 54,
+        "sentence": "_______ the high costs, the team remained focused on the reimbursement process.",
+        "target": "Despite",
+        "full_sentence": "Despite the high costs, the team remained focused on the reimbursement process.",
+        "translation": "Mặc dù (Preposition)",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Despite",
+          "Look",
+          "Find",
+          "Assemble"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_55",
+        "num": 55,
+        "sentence": "Mr. Cole regularly takes the express train _______ Paris and Barcelona.",
+        "target": "Between",
+        "full_sentence": "Mr. Cole regularly takes the express train between Paris and Barcelona.",
+        "translation": "Giữa (Preposition)",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Between",
+          "Carefully",
+          "Consent",
+          "Display"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_56",
+        "num": 56,
+        "sentence": "_______ the month of August, the Rochester Modern Art Gallery will be closed for renovations.",
+        "target": "Throughout",
+        "full_sentence": "Throughout the month of August, the Rochester Modern Art Gallery will be closed for renovations.",
+        "translation": "Suốt (Preposition)",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Wide",
+          "Confidential",
+          "Throughout",
+          "Feed"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_57",
+        "num": 57,
+        "sentence": "As several of the team members worked overtime, they completed the logo design project _______ schedule.",
+        "target": "Ahead of",
+        "full_sentence": "As several of the team members worked overtime, they completed the logo design project ahead of schedule.",
+        "translation": "Trước (Preposition)",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Frequently",
+          "Ahead of",
+          "Visitation",
+          "Readily"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_58",
+        "num": 58,
+        "sentence": "Many people like the summer, _______ others do not.",
+        "target": "Whereas",
+        "full_sentence": "Many people like the summer, whereas others do not.",
+        "translation": "Trong khi đó (Conjunction)",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Even",
+          "Energetically",
+          "Until",
+          "Whereas"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_59",
+        "num": 59,
+        "sentence": "He stole two watches. _______, he broke the window.",
+        "target": "Moreover",
+        "full_sentence": "He stole two watches. Moreover, he broke the window.",
+        "translation": "Hơn nữa (Conjunction)",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Expansion",
+          "Moreover",
+          "Alternative",
+          "Proposal"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_60",
+        "num": 60,
+        "sentence": "You must find the ticket before the concert begins. _______, you cannot enter.",
+        "target": "Otherwise",
+        "full_sentence": "You must find the ticket before the concert begins. Otherwise, you cannot enter.",
+        "translation": "Nếu không thì (Conjunction)",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Completely",
+          "Contract",
+          "Unless",
+          "Otherwise"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_61",
+        "num": 61,
+        "sentence": "We have to study hard at school. _______, we must pay attention to physical exercises.",
+        "target": "Besides",
+        "full_sentence": "We have to study hard at school. Besides, we must pay attention to physical exercises.",
+        "translation": "Ngoài ra (Conjunction)",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Besides",
+          "Consultant",
+          "Resistance",
+          "Report"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_62",
+        "num": 62,
+        "sentence": "I wait _______ the sun comes back.",
+        "target": "Until",
+        "full_sentence": "I wait until the sun comes back.",
+        "translation": "Cho đến khi (Conjunction)",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Since",
+          "Launch",
+          "Temporarily",
+          "Until"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_63",
+        "num": 63,
+        "sentence": "You cannot go out _______ you finish all the homework.",
+        "target": "Unless",
+        "full_sentence": "You cannot go out unless you finish all the homework.",
+        "translation": "Trừ khi (Conjunction)",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Unless",
+          "Informative",
+          "Strategy",
+          "Standard"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_64",
+        "num": 64,
+        "sentence": "_______ he is young, he is not allowed to go to the cinema alone.",
+        "target": "Since",
+        "full_sentence": "Since he is young, he is not allowed to go to the cinema alone.",
+        "translation": "Vì (Conjunction)",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Gradually",
+          "Interpret",
+          "Reasonably",
+          "Since"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_65",
+        "num": 65,
+        "sentence": "_______ his broken leg, he is still positive.",
+        "target": "In spite of",
+        "full_sentence": "In spite of his broken leg, he is still positive.",
+        "translation": "Mặc dù (Preposition)",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Standard",
+          "Those",
+          "In spite of",
+          "Informative"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_66",
+        "num": 66,
+        "sentence": "_______ company policy",
+        "target": "According to",
+        "full_sentence": "According to company policy",
+        "translation": "Theo (Preposition)",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Reasonably",
+          "Most",
+          "Gradually",
+          "According to"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_67",
+        "num": 67,
+        "sentence": "The company expects all staff to _______ the established code of conduct.",
+        "target": "Adhere to",
+        "full_sentence": "The company expects all staff to adhere to the established code of conduct.",
+        "translation": "Tuân theo (Động từ (V))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Strategy",
+          "Feed",
+          "Temporarily",
+          "Adhere to"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_68",
+        "num": 68,
+        "sentence": "_______ the closure of Verdigold Transport Services, we are looking for a new shipping company.",
+        "target": "In light of",
+        "full_sentence": "In light of the closure of Verdigold Transport Services, we are looking for a new shipping company.",
+        "translation": "Bởi vì (Preposition)",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "In light of",
+          "Impressive",
+          "Their",
+          "Unless"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_69",
+        "num": 69,
+        "sentence": "Our premium day tour takes visitors to historic sites _______ the Aprico River.",
+        "target": "Along",
+        "full_sentence": "Our premium day tour takes visitors to historic sites along the Aprico River.",
+        "translation": "Dọc theo (Preposition)",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Along",
+          "One",
+          "Recommend",
+          "Some"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_70",
+        "num": 70,
+        "sentence": "_______ your order is being processed, please call customer service with any questions.",
+        "target": "While",
+        "full_sentence": "While your order is being processed, please call customer service with any questions.",
+        "translation": "Trong khi (Conjunction)",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Adhere to",
+          "While",
+          "Yours",
+          "Schedule"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_71",
+        "num": 71,
+        "sentence": "_______ a recent surge in demand, Vanita’s Catering is hiring four additional servers.",
+        "target": "Owing to",
+        "full_sentence": "Owing to a recent surge in demand, Vanita’s Catering is hiring four additional servers.",
+        "translation": "Bởi vì (Preposition)",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Owing to",
+          "Arrive",
+          "Whereas",
+          "Critical"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_72",
+        "num": 72,
+        "sentence": "_______ you are a Doyon Art Museum member, you will have early access to special exhibitions.",
+        "target": "Now that",
+        "full_sentence": "Now that you are a Doyon Art Museum member, you will have early access to special exhibitions.",
+        "translation": "Bởi vì (Conjunction)",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Sign",
+          "Now that",
+          "In light of",
+          "Promote"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_73",
+        "num": 73,
+        "sentence": "Doctors _______ that a person over 60 exercise regularly",
+        "target": "Recommend",
+        "full_sentence": "Doctors recommend that a person over 60 exercise regularly",
+        "translation": "Đề nghị (Động từ (V))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Recommend",
+          "Yours",
+          "Otherwise",
+          "Vendor"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_74",
+        "num": 74,
+        "sentence": "It is _______ that your password be changed every three months.",
+        "target": "Critical",
+        "full_sentence": "It is critical that your password be changed every three months.",
+        "translation": "Quan trong (Tính từ (Adj))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Offer",
+          "Have",
+          "Place",
+          "Critical"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_75",
+        "num": 75,
+        "sentence": "Event organizers _______ an increase in the number of vendors at this year’s art festival.",
+        "target": "Anticipate",
+        "full_sentence": "Event organizers anticipate an increase in the number of vendors at this year’s art festival.",
+        "translation": "Mong chờ (Động từ (V))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Anticipate",
+          "Arrive",
+          "Popular",
+          "Remarkably"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_76",
+        "num": 76,
+        "sentence": "The new policy, which will be implemented next month, aims to _______ efficiency.",
+        "target": "Improve",
+        "full_sentence": "The new policy, which will be implemented next month, aims to improve efficiency.",
+        "translation": "Nâng cao (Động từ (V))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Gather",
+          "Improve",
+          "Its",
+          "Since"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_77",
+        "num": 77,
+        "sentence": "At the Podell Automotive plant, Ms. Krystle oversees workers who _______ rebuilt engines in vehicles.",
+        "target": "Install",
+        "full_sentence": "At the Podell Automotive plant, Ms. Krystle oversees workers who install rebuilt engines in vehicles.",
+        "translation": "Lắp đặt (Động từ (V))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Anticipate",
+          "Install",
+          "Resistance",
+          "Expansion"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_78",
+        "num": 78,
+        "sentence": "If we meet at 8:30, we _______ plenty of time.",
+        "target": "Have",
+        "full_sentence": "If we meet at 8:30, we have plenty of time.",
+        "translation": "Có (Động từ (V))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Have",
+          "Ambitious",
+          "Warranty",
+          "Consult"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_79",
+        "num": 79,
+        "sentence": "Should you have any trouble, _______ us immediately.",
+        "target": "Contact",
+        "full_sentence": "Should you have any trouble, contact us immediately.",
+        "translation": "Liên hệ (Động từ (V))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Promising",
+          "Both",
+          "Contact",
+          "During"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_80",
+        "num": 80,
+        "sentence": "Mr. Durham always looks for ways to make the learning process more _______ for his young students.",
+        "target": "Enjoyable",
+        "full_sentence": "Mr. Durham always looks for ways to make the learning process more enjoyable for his young students.",
+        "translation": "Thú vị (Tính từ (Adj))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Appreciate",
+          "Participate",
+          "Deliver",
+          "Enjoyable"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_81",
+        "num": 81,
+        "sentence": "Ms. Lai is known for examining goods more _______ than any other quality control inspector.",
+        "target": "Carefully",
+        "full_sentence": "Ms. Lai is known for examining goods more carefully than any other quality control inspector.",
+        "translation": "Cẩn thận (Phó từ (Adv))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Employ",
+          "Answer",
+          "Carefully",
+          "Connect"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_82",
+        "num": 82,
+        "sentence": "Because it is her hometown, comedian Jackie Stokes performs more _______ in Vannet than other small cities.",
+        "target": "Frequently",
+        "full_sentence": "Because it is her hometown, comedian Jackie Stokes performs more frequently in Vannet than other small cities.",
+        "translation": "Thường xuyên (Phó từ (Adv))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Review",
+          "Exceed",
+          "Frequently",
+          "Find"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_83",
+        "num": 83,
+        "sentence": "Use the Beeline navigation app to find the most _______ route to any destination in the country.",
+        "target": "Direct",
+        "full_sentence": "Use the Beeline navigation app to find the most direct route to any destination in the country.",
+        "translation": "Trực tiếp (Tính từ (Adj))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Direct",
+          "Respond",
+          "Feed",
+          "Option"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_84",
+        "num": 84,
+        "sentence": "More people would _______ at downtown retailers if parking in the area were not so expensive.",
+        "target": "Shop",
+        "full_sentence": "More people would shop at downtown retailers if parking in the area were not so expensive.",
+        "translation": "Mua sắm (Động từ (V))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Option",
+          "Attend",
+          "Shop",
+          "Sociable"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_85",
+        "num": 85,
+        "sentence": "If you should _______ your charger cable does not display a serial number, please call customer service.",
+        "target": "Find",
+        "full_sentence": "If you should find your charger cable does not display a serial number, please call customer service.",
+        "translation": "Tìm thấy (Động từ (V))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Find",
+          "Complicated",
+          "Evaluate",
+          "Sign"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_86",
+        "num": 86,
+        "sentence": "The recent cut to our department’s budget means that we must work _______ more efficiently than before.",
+        "target": "Even",
+        "full_sentence": "The recent cut to our department’s budget means that we must work even more efficiently than before.",
+        "translation": "Thậm chí (Phó từ (Adv))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Even",
+          "Securely",
+          "Brochure",
+          "Complete"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_87",
+        "num": 87,
+        "sentence": "To meet our publishing deadline, the translator must submit her first draft _______ April 3.",
+        "target": "No later than",
+        "full_sentence": "To meet our publishing deadline, the translator must submit her first draft no later than April 3.",
+        "translation": "Không trễ hơn (Phrase)",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Competitive",
+          "Launch",
+          "Temporarily",
+          "No later than"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_88",
+        "num": 88,
+        "sentence": "This is his most _______ art exhibition to date.",
+        "target": "Popular",
+        "full_sentence": "This is his most popular art exhibition to date.",
+        "translation": "Phổ biến nhất (Tính từ (Adj))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Popular",
+          "Complicated",
+          "Document",
+          "Reasonably"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_89",
+        "num": 89,
+        "sentence": "The _______ at Luigi’s Body Shop is on fast, reliable service.",
+        "target": "Emphasis",
+        "full_sentence": "The emphasis at Luigi’s Body Shop is on fast, reliable service.",
+        "translation": "Sự nhấn mạnh (Danh từ (N))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "All",
+          "Conveniently",
+          "Emphasis",
+          "Launch"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_90",
+        "num": 90,
+        "sentence": "The luncheon menu at the Bristol Leaders’ celebration will include a vegetarian _______.",
+        "target": "Option",
+        "full_sentence": "The luncheon menu at the Bristol Leaders’ celebration will include a vegetarian option.",
+        "translation": "Lựa chọn (Danh từ (N))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Option",
+          "Innovative",
+          "Currently",
+          "Little"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_91",
+        "num": 91,
+        "sentence": "The content on this Web site may not be used or reproduced without our written _______.",
+        "target": "Consent",
+        "full_sentence": "The content on this Web site may not be used or reproduced without our written consent.",
+        "translation": "Sự đồng ý (Danh từ (N))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Anyone",
+          "Her",
+          "Consent",
+          "Closely"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_92",
+        "num": 92,
+        "sentence": "Guests at Lambert Heavy Industries must follow the rules for _______ at all times.",
+        "target": "Visitation",
+        "full_sentence": "Guests at Lambert Heavy Industries must follow the rules for visitation at all times.",
+        "translation": "Sự thăm viếng (Danh từ (N))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Successful",
+          "Many",
+          "Visitation",
+          "Between"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_93",
+        "num": 93,
+        "sentence": "As part of its business _______ strategy, Ausgaard Automobiles plans to launch a line of small utility trucks.",
+        "target": "Expansion",
+        "full_sentence": "As part of its business expansion strategy, Ausgaard Automobiles plans to launch a line of small utility trucks.",
+        "translation": "Việc mở rộng (Danh từ (N))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Expansion",
+          "Theirs",
+          "None",
+          "Until"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_94",
+        "num": 94,
+        "sentence": "Fargo Electronics will halt _______ of its newest line of video games until retailers sell off the existing surplus.",
+        "target": "Production",
+        "full_sentence": "Fargo Electronics will halt production of its newest line of video games until retailers sell off the existing surplus.",
+        "translation": "Sự sản xuất (Danh từ (N))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "This",
+          "Throughout",
+          "Along",
+          "Production"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_95",
+        "num": 95,
+        "sentence": "The _______ of classified documents is allowed only with the permission of a manager.",
+        "target": "Photocopying",
+        "full_sentence": "The photocopying of classified documents is allowed only with the permission of a manager.",
+        "translation": "Việc sao chép (Danh từ (N))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Photocopying",
+          "Critical",
+          "Unless",
+          "His"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_96",
+        "num": 96,
+        "sentence": "If final sales figures are not available, department managers may include _______ estimates in their weekly report.",
+        "target": "Rough",
+        "full_sentence": "If final sales figures are not available, department managers may include rough estimates in their weekly report.",
+        "translation": "Sơ bộ (Tính từ (Adj))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Along",
+          "Rough",
+          "Sign",
+          "Throughout"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_97",
+        "num": 97,
+        "sentence": "Web designers should avoid creating Websites that are too _______.",
+        "target": "Complicated",
+        "full_sentence": "Web designers should avoid creating Websites that are too complicated.",
+        "translation": "Phức tạp (Tính từ (Adj))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Unless",
+          "Ask",
+          "Complicated",
+          "Leave for"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_98",
+        "num": 98,
+        "sentence": "Human Resources requires managers to give a valid reason in order to access employees’ _______ information.",
+        "target": "Confidential",
+        "full_sentence": "Human Resources requires managers to give a valid reason in order to access employees’ confidential information.",
+        "translation": "Bí mật (Tính từ (Adj))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Negotiate",
+          "While",
+          "Implement",
+          "Confidential"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_99",
+        "num": 99,
+        "sentence": "Afrivest’s new CEO, Janet Gachobe, _______ opposes making new capital investments at this time.",
+        "target": "Energetically",
+        "full_sentence": "Afrivest’s new CEO, Janet Gachobe, energetically opposes making new capital investments at this time.",
+        "translation": "Kịch liệt (Phó từ (Adv))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Energetically",
+          "Schedule",
+          "Be located",
+          "Display"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_100",
+        "num": 100,
+        "sentence": "If you are not _______ satisfied with the craftsmanship of the bowl, please let us know.",
+        "target": "Completely",
+        "full_sentence": "If you are not completely satisfied with the craftsmanship of the bowl, please let us know.",
+        "translation": "Hoàn toàn (Phó từ (Adv))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Respond",
+          "Feed",
+          "Arrive",
+          "Completely"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_101",
+        "num": 101,
+        "sentence": "The companywide end-of-the-year party went _______ well despite the last-minute change in venue.",
+        "target": "Remarkably",
+        "full_sentence": "The companywide end-of-the-year party went remarkably well despite the last-minute change in venue.",
+        "translation": "Đáng chú ý (Phó từ (Adv))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Remarkably",
+          "High",
+          "Promote",
+          "Purchase"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_102",
+        "num": 102,
+        "sentence": "While some aspects still confuse me, I found the movie _______.",
+        "target": "Fascinating",
+        "full_sentence": "While some aspects still confuse me, I found the movie fascinating.",
+        "translation": "Hấp dẫn (Tính từ (Adj))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Review",
+          "Exceed",
+          "Even",
+          "Fascinating"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_103",
+        "num": 103,
+        "sentence": "Because of such a large and complicated set of tax laws, we need to _______ with the tax department before proceeding with these plans.",
+        "target": "Consult",
+        "full_sentence": "Because of such a large and complicated set of tax laws, we need to consult with the tax department before proceeding with these plans.",
+        "translation": "Tham vấn (Động từ (V))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Vendor",
+          "Consult",
+          "Even",
+          "Energetically"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_104",
+        "num": 104,
+        "sentence": "He is a very _______ person.",
+        "target": "Sociable",
+        "full_sentence": "He is a very sociable person.",
+        "translation": "Hòa đồng (Tính từ (Adj))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "No later than",
+          "Have",
+          "Alternative",
+          "Sociable"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_105",
+        "num": 105,
+        "sentence": "Financial information on major companies is _______ accessible and clearly presented online.",
+        "target": "Readily",
+        "full_sentence": "Financial information on major companies is readily accessible and clearly presented online.",
+        "translation": "Dễ dàng (Phó từ (Adv))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Complicated",
+          "Closely",
+          "Readily",
+          "Shop"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_106",
+        "num": 106,
+        "sentence": "A new schedule has been proposed as an _______ to the existing one.",
+        "target": "Alternative",
+        "full_sentence": "A new schedule has been proposed as an alternative to the existing one.",
+        "translation": "Sự thay thế (Danh từ (N))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Even",
+          "Numerous",
+          "Alternative",
+          "Warranty"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_107",
+        "num": 107,
+        "sentence": "Even if residents in the area have shown strong _______ to the project, the city government may proceed with it.",
+        "target": "Resistance",
+        "full_sentence": "Even if residents in the area have shown strong resistance to the project, the city government may proceed with it.",
+        "translation": "Sự phản đối (Danh từ (N))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Resistance",
+          "Manager",
+          "Visitation",
+          "Completely"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      },
+      {
+        "id": "ex_p5th_108",
+        "num": 108,
+        "sentence": "Safari Island offers _______ outdoor activities for travelers.",
+        "target": "Numerous",
+        "full_sentence": "Safari Island offers numerous outdoor activities for travelers.",
+        "translation": "Nhiều (Tính từ (Adj))",
+        "deck_id": "deck_p5_tong_hop",
+        "options": [
+          "Direct",
+          "Strategy",
+          "Frustrated",
+          "Numerous"
+        ],
+        "deck_name": "Tổng Hợp Part 5"
+      }
+    ],
+    "word_count": 158,
+    "exercise_count": 108
+  },
+  {
     "id": "deck_p5_unit_5",
     "category": "part5",
     "category_name": "📝 Ngữ Pháp & Từ Loại Part 5",
