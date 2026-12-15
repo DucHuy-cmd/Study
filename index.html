@@ -473,91 +473,303 @@
         </div>
       </section>
 
-      <!-- 2. EN AUDIO DICTATION MODE (LUYỆN TAI NGHE: CHÉP TỪ & ĐIỀN NGHĨA) -->
+      <!-- 2. EN AUDIO DICTATION MODE (15-MINUTE LISTENING STUDIO) -->
       <section id="view-audio" class="en-view hidden space-y-4">
-        <div class="bg-white p-5 sm:p-7 rounded-3xl shadow-xs border border-slate-200 text-center font-sans max-w-lg mx-auto">
-          
-          <!-- Header Tag -->
-          <div class="flex items-center justify-between pb-3 border-b border-slate-100">
-            <span class="text-[11px] font-extrabold px-2.5 py-1 rounded-full bg-purple-50 text-purple-700 border border-purple-200 flex items-center gap-1 shadow-2xs">
-              🎧 Nghe Chép Chính Tả & Điền Nghĩa
-            </span>
-            <span id="audio-pos-badge" class="text-[10px] font-bold text-slate-500 bg-slate-100 px-2 py-0.5 rounded-md">
-              Từ vựng
-            </span>
+        <div class="max-w-xl mx-auto space-y-3.5 font-sans">
+
+          <!-- 15-Minute Daily Listening Sprint Bar -->
+          <div id="audio-sprint-bar" class="bg-gradient-to-r from-indigo-600 via-blue-600 to-purple-600 text-white p-4 rounded-3xl shadow-md">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <div class="flex items-center gap-2">
+                  <span class="text-xs font-extrabold uppercase tracking-wider bg-white/20 px-2.5 py-0.5 rounded-full">⏱️ Lộ Trình 15 Phút/Ngày</span>
+                  <span id="audio-sprint-stage" class="text-[11px] font-bold text-amber-200">Chặng 1/3: Nghe Từ Vựng (5p)</span>
+                </div>
+                <div class="flex items-baseline gap-2.5 mt-1">
+                  <span id="audio-sprint-display" class="text-2xl sm:text-3xl font-black tracking-tight tabular-nums">15:00</span>
+                  <span id="audio-sprint-hint" class="text-[11px] text-blue-100 font-medium">5p Từ vựng → 5p Cả câu → 5p File Part 1-2</span>
+                </div>
+              </div>
+              <div class="flex items-center gap-2">
+                <button id="audio-sprint-toggle-btn" onclick="toggleAudioSprintTimer()" class="px-3.5 py-2 rounded-xl bg-white text-indigo-700 hover:bg-blue-50 font-extrabold text-xs shadow-xs active:scale-95 transition cursor-pointer">
+                  ▶ Bắt đầu 15p
+                </button>
+                <button onclick="resetAudioSprintTimer()" class="px-2.5 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-white font-bold text-xs active:scale-95 transition cursor-pointer" title="Đặt lại đồng hồ 15:00">
+                  🔄
+                </button>
+              </div>
+            </div>
+            <div class="mt-2.5 h-1.5 bg-white/20 rounded-full overflow-hidden">
+              <div id="audio-sprint-progress-fill" class="h-full bg-amber-300 transition-all duration-300" style="width: 0%"></div>
+            </div>
           </div>
 
-          <!-- Audio Prompt Section -->
-          <div class="py-5 text-center">
-            <span class="text-[11px] font-bold text-slate-400 uppercase tracking-wider block mb-2">
-              Lắng nghe phát âm và điền thông tin:
-            </span>
-
-            <!-- Audio Play Buttons (Normal + Slow) -->
-            <div class="flex items-center justify-center gap-2.5 my-2">
-              <button onclick="speakAudioWord(0.9)" class="px-5 py-3 rounded-2xl bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-extrabold text-sm sm:text-base shadow-md shadow-blue-200 flex items-center gap-2 active:scale-95 transition cursor-pointer">
-                <span class="text-xl">🔊</span> <span>Nghe lại (1x)</span>
-              </button>
-              <button onclick="speakAudioWord(0.7)" class="px-3.5 py-3 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs sm:text-sm border border-slate-200 flex items-center gap-1.5 active:scale-95 transition cursor-pointer" title="Nghe với tốc độ chậm hơn">
-                <span>🐢</span> <span>Chậm (0.7x)</span>
-              </button>
-            </div>
-            <p class="text-[11px] text-slate-400 mt-2 font-medium">Bấm nút loa để nghe lại âm thanh</p>
+          <!-- 3 Sub-Mode Switcher -->
+          <div class="grid grid-cols-3 gap-2 bg-white p-1.5 rounded-2xl border border-slate-200 shadow-2xs">
+            <button id="audio-tab-word" onclick="switchAudioSubMode('word')" class="audio-subtab-btn px-2.5 py-2.5 rounded-xl text-xs font-extrabold bg-indigo-600 text-white shadow-xs transition cursor-pointer flex items-center justify-center gap-1">
+              <span>🎧</span><span class="truncate">Nghe Từ Vựng</span>
+            </button>
+            <button id="audio-tab-sentence" onclick="switchAudioSubMode('sentence')" class="audio-subtab-btn px-2.5 py-2.5 rounded-xl text-xs font-bold text-slate-600 hover:bg-slate-100 transition cursor-pointer flex items-center justify-center gap-1">
+              <span>🗣️</span><span class="truncate">Cả Câu (Dictation)</span>
+            </button>
+            <button id="audio-tab-player" onclick="switchAudioSubMode('player')" class="audio-subtab-btn px-2.5 py-2.5 rounded-xl text-xs font-bold text-slate-600 hover:bg-slate-100 transition cursor-pointer flex items-center justify-center gap-1">
+              <span>🎵</span><span class="truncate">File Audio Part 1, 2</span>
+            </button>
           </div>
 
-          <!-- Dual Input Form: English Word & Vietnamese Meaning -->
-          <div class="space-y-3.5 text-left">
-            <div>
-              <label class="block text-xs font-bold text-slate-700 mb-1 flex items-center justify-between">
-                <span>1. Điền từ tiếng Anh bạn nghe được:</span>
-                <span id="audio-en-hint" class="text-[10px] font-semibold text-slate-400"></span>
+          <!-- SUBPANE 1: WORD DICTATION (EXISTING DUAL EN + VI MODE) -->
+          <div id="audio-subpane-word" class="bg-white p-5 sm:p-7 rounded-3xl shadow-xs border border-slate-200 text-center">
+            <!-- Header Tag -->
+            <div class="flex items-center justify-between pb-3 border-b border-slate-100">
+              <span class="text-[11px] font-extrabold px-2.5 py-1 rounded-full bg-purple-50 text-purple-700 border border-purple-200 flex items-center gap-1 shadow-2xs">
+                🎧 Nghe Từ Bằng Tai Trước, Mắt Sau
+              </span>
+              <span id="audio-pos-badge" class="text-[10px] font-bold text-slate-500 bg-slate-100 px-2 py-0.5 rounded-md">
+                Từ vựng
+              </span>
+            </div>
+
+            <!-- Audio Prompt Section -->
+            <div class="py-5 text-center">
+              <span class="text-[11px] font-bold text-slate-400 uppercase tracking-wider block mb-2">
+                Lắng nghe phát âm và điền thông tin:
+              </span>
+
+              <!-- Audio Play Buttons (Normal + Slow) -->
+              <div class="flex items-center justify-center gap-2.5 my-2">
+                <button onclick="speakAudioWord(0.9)" class="px-5 py-3 rounded-2xl bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-extrabold text-sm sm:text-base shadow-md shadow-blue-200 flex items-center gap-2 active:scale-95 transition cursor-pointer">
+                  <span class="text-xl">🔊</span> <span>Nghe lại (1x)</span>
+                </button>
+                <button onclick="speakAudioWord(0.7)" class="px-3.5 py-3 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs sm:text-sm border border-slate-200 flex items-center gap-1.5 active:scale-95 transition cursor-pointer" title="Nghe với tốc độ chậm hơn">
+                  <span>🐢</span> <span>Chậm (0.7x)</span>
+                </button>
+              </div>
+              <p class="text-[11px] text-slate-400 mt-2 font-medium">Bấm nút loa để nghe lại âm thanh &amp; đọc nhẩm theo</p>
+            </div>
+
+            <!-- Dual Input Form: English Word & Vietnamese Meaning -->
+            <div class="space-y-3.5 text-left">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1 flex items-center justify-between">
+                  <span>1. Điền từ tiếng Anh bạn nghe được:</span>
+                  <span id="audio-en-hint" class="text-[10px] font-semibold text-slate-400"></span>
+                </label>
+                <input 
+                  type="text" 
+                  id="audio-input-en" 
+                  autocomplete="off" 
+                  autocorrect="off" 
+                  autocapitalize="off" 
+                  spellcheck="false"
+                  placeholder="Gõ từ tiếng Anh nghe được..."
+                  class="w-full px-4 py-3 text-sm sm:text-base font-bold text-slate-800 bg-slate-50 border-2 border-slate-200 rounded-2xl focus:border-blue-500 focus:bg-white focus:outline-none transition shadow-2xs"
+                  onkeydown="handleAudioEnKeyDown(event)"
+                />
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">
+                  2. Điền nghĩa tiếng Việt tương ứng:
+                </label>
+                <input 
+                  type="text" 
+                  id="audio-input-vi" 
+                  autocomplete="off" 
+                  autocorrect="off" 
+                  autocapitalize="off" 
+                  spellcheck="false"
+                  placeholder="Gõ nghĩa tiếng Việt của từ này..."
+                  class="w-full px-4 py-3 text-sm sm:text-base font-bold text-slate-800 bg-slate-50 border-2 border-slate-200 rounded-2xl focus:border-blue-500 focus:bg-white focus:outline-none transition shadow-2xs"
+                  onkeydown="handleAudioViKeyDown(event)"
+                />
+              </div>
+
+              <!-- Feedback Result Box (Shows after check/skip) -->
+              <div id="audio-feedback-box" class="hidden p-4 rounded-2xl text-left text-xs sm:text-sm font-semibold border transition font-sans">
+                <!-- Dynamically populated -->
+              </div>
+
+              <!-- Action Buttons: Check / Skip / Prev -->
+              <div class="flex items-center gap-2 pt-2">
+                <button id="audio-btn-prev" onclick="prevAudioQuestion()" class="px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-slate-700 text-xs font-bold transition flex items-center gap-1 active:scale-95 cursor-pointer">
+                  ⬅ Trước
+                </button>
+                <button id="audio-btn-skip" onclick="skipAudioQuestion()" class="px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-slate-600 text-xs font-bold transition flex-1 active:scale-95 cursor-pointer">
+                  🏳️ Xem đáp án
+                </button>
+                <button id="audio-btn-submit" onclick="handleAudioAction()" class="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold transition flex-1 shadow-sm shadow-blue-200 active:scale-95 cursor-pointer">
+                  Kiểm tra ↵
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- SUBPANE 2: FULL SENTENCE DICTATION -->
+          <div id="audio-subpane-sentence" class="hidden bg-white p-5 sm:p-7 rounded-3xl shadow-xs border border-slate-200 text-center space-y-4">
+            <div class="flex items-center justify-between pb-3 border-b border-slate-100">
+              <span class="text-[11px] font-extrabold px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 flex items-center gap-1">
+                🗣️ Nghe Chép Chính Tả Cả Câu (Dictation)
+              </span>
+              <span id="audio-sentence-topic-badge" class="text-[10px] font-bold text-slate-500 bg-slate-100 px-2.5 py-0.5 rounded-md">
+                Câu ví dụ
+              </span>
+            </div>
+
+            <div class="py-2">
+              <span class="text-[11px] font-bold text-slate-400 uppercase tracking-wider block mb-2.5">
+                Nghe cả câu và chép lại để bắt nối âm / nuốt âm:
+              </span>
+              <div class="flex flex-wrap items-center justify-center gap-2">
+                <button onclick="speakAudioSentence(1.0)" class="px-4 py-2.5 rounded-2xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-white font-extrabold text-xs sm:text-sm shadow-md shadow-emerald-100 flex items-center gap-1.5 active:scale-95 transition cursor-pointer">
+                  <span>🔊</span><span>Nghe câu (1.0x)</span>
+                </button>
+                <button onclick="speakAudioSentence(0.75)" class="px-3.5 py-2.5 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs border border-slate-200 flex items-center gap-1 active:scale-95 transition cursor-pointer">
+                  <span>🐢</span><span>Chậm (0.75x)</span>
+                </button>
+                <button onclick="speakAudioSentence(1.15)" class="px-3.5 py-2.5 rounded-2xl bg-amber-50 hover:bg-amber-100 text-amber-800 font-bold text-xs border border-amber-200 flex items-center gap-1 active:scale-95 transition cursor-pointer">
+                  <span>⚡</span><span>Nhanh (1.15x)</span>
+                </button>
+              </div>
+              <div class="mt-3 flex items-center justify-center gap-2">
+                <button id="audio-sentence-hint-btn" onclick="toggleSentenceMaskHint()" class="px-3 py-1.5 rounded-xl text-[11px] font-bold bg-slate-50 hover:bg-slate-100 text-slate-600 border border-slate-200 transition cursor-pointer">
+                  👀 Gợi ý 50% từ
+                </button>
+                <span id="audio-sentence-wordcount" class="text-[11px] font-semibold text-slate-400"></span>
+              </div>
+              <div id="audio-sentence-hint-box" class="hidden mt-2.5 p-3 rounded-2xl bg-amber-50/70 border border-amber-200 text-xs sm:text-sm font-mono font-bold text-amber-900 tracking-wide"></div>
+            </div>
+
+            <div class="space-y-3 text-left">
+              <label for="audio-sentence-input" class="block text-xs font-bold text-slate-700">
+                Gõ lại toàn bộ câu bạn nghe được (Enter để kiểm tra):
               </label>
-              <input 
-                type="text" 
-                id="audio-input-en" 
-                autocomplete="off" 
-                autocorrect="off" 
-                autocapitalize="off" 
+              <textarea
+                id="audio-sentence-input"
+                rows="3"
+                autocomplete="off"
+                autocorrect="off"
+                autocapitalize="off"
                 spellcheck="false"
-                placeholder="Gõ từ tiếng Anh nghe được..."
-                class="w-full px-4 py-3 text-sm sm:text-base font-bold text-slate-800 bg-slate-50 border-2 border-slate-200 rounded-2xl focus:border-blue-500 focus:bg-white focus:outline-none transition shadow-2xs"
-                onkeydown="handleAudioEnKeyDown(event)"
-              />
+                placeholder="Gõ nguyên câu tiếng Anh bạn nghe được..."
+                class="w-full px-4 py-3 text-sm sm:text-base font-bold text-slate-800 bg-slate-50 border-2 border-slate-200 rounded-2xl focus:border-emerald-500 focus:bg-white focus:outline-none transition shadow-2xs resize-none"
+                onkeydown="handleAudioSentenceKeyDown(event)"
+              ></textarea>
+
+              <div id="audio-sentence-feedback" class="hidden p-4 rounded-2xl text-left text-xs sm:text-sm font-semibold border transition"></div>
+
+              <div class="flex items-center gap-2 pt-1">
+                <button onclick="prevAudioSentence()" class="px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-slate-700 text-xs font-bold transition flex items-center gap-1 active:scale-95 cursor-pointer">
+                  ⬅ Trước
+                </button>
+                <button id="audio-sentence-skip-btn" onclick="skipAudioSentence()" class="px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-slate-600 text-xs font-bold transition flex-1 active:scale-95 cursor-pointer">
+                  🏳️ Xem đáp án
+                </button>
+                <button id="audio-sentence-submit-btn" onclick="handleAudioSentenceAction()" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition flex-1 shadow-sm shadow-emerald-200 active:scale-95 cursor-pointer">
+                  Kiểm tra ↵
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- SUBPANE 3: LOCAL PART 1 & 2 AUDIO PLAYER & PART 2 REFLEX -->
+          <div id="audio-subpane-player" class="hidden bg-white p-5 sm:p-6 rounded-3xl shadow-xs border border-slate-200 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-100">
+              <span class="text-[11px] font-extrabold px-2.5 py-1 rounded-full bg-blue-50 text-blue-700 border border-blue-200">
+                🎵 Trình Luyện File Audio Part 1, 2
+              </span>
+              <span id="local-audio-filename" class="text-[11px] font-semibold text-slate-500 truncate max-w-[220px]">
+                Chưa chọn file audio
+              </span>
             </div>
 
-            <div>
-              <label class="block text-xs font-bold text-slate-700 mb-1">
-                2. Điền nghĩa tiếng Việt tương ứng:
-              </label>
-              <input 
-                type="text" 
-                id="audio-input-vi" 
-                autocomplete="off" 
-                autocorrect="off" 
-                autocapitalize="off" 
-                spellcheck="false"
-                placeholder="Gõ nghĩa tiếng Việt của từ này..."
-                class="w-full px-4 py-3 text-sm sm:text-base font-bold text-slate-800 bg-slate-50 border-2 border-slate-200 rounded-2xl focus:border-blue-500 focus:bg-white focus:outline-none transition shadow-2xs"
-                onkeydown="handleAudioViKeyDown(event)"
-              />
+            <!-- File Picker -->
+            <label class="block w-full p-3.5 rounded-2xl border-2 border-dashed border-blue-200 bg-blue-50/50 hover:bg-blue-50 transition cursor-pointer text-center">
+              <input id="local-audio-file-input" type="file" accept="audio/*" class="hidden" onchange="loadLocalAudioFile(event)" />
+              <span class="text-xs sm:text-sm font-extrabold text-blue-700">📂 Chọn file MP3 / WAV Part 1, 2 từ máy bạn</span>
+              <span class="block text-[11px] text-slate-500 mt-0.5">Chạy trực tiếp trên trình duyệt, không cần mạng</span>
+            </label>
+
+            <!-- HTML5 Audio Element -->
+            <audio id="local-part12-audio" controls class="w-full rounded-xl"></audio>
+
+            <!-- Quick Seek & Speed Controls -->
+            <div class="space-y-2.5 bg-slate-50 p-3.5 rounded-2xl border border-slate-200">
+              <div class="flex flex-wrap items-center gap-1.5">
+                <button id="local-audio-play-btn" onclick="toggleLocalAudioPlay()" class="px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-extrabold transition cursor-pointer">
+                  ▶ Phát / Space
+                </button>
+                <button onclick="seekLocalAudio(-3)" class="px-2.5 py-2 rounded-xl bg-white hover:bg-slate-100 border border-slate-200 text-slate-700 text-xs font-bold transition cursor-pointer">
+                  ⏪ -3s
+                </button>
+                <button onclick="seekLocalAudio(-5)" class="px-2.5 py-2 rounded-xl bg-white hover:bg-slate-100 border border-slate-200 text-slate-700 text-xs font-bold transition cursor-pointer">
+                  ⏪ -5s
+                </button>
+                <button onclick="seekLocalAudio(5)" class="px-2.5 py-2 rounded-xl bg-white hover:bg-slate-100 border border-slate-200 text-slate-700 text-xs font-bold transition cursor-pointer">
+                  ⏩ +5s
+                </button>
+                <div class="ml-auto flex items-center gap-1">
+                  <button onclick="setLocalAudioRate(0.75)" data-rate="0.75" class="local-rate-btn px-2 py-1.5 rounded-lg text-[11px] font-bold bg-white border border-slate-200 text-slate-600 hover:bg-slate-100 cursor-pointer">0.75x</button>
+                  <button onclick="setLocalAudioRate(0.85)" data-rate="0.85" class="local-rate-btn px-2 py-1.5 rounded-lg text-[11px] font-bold bg-white border border-slate-200 text-slate-600 hover:bg-slate-100 cursor-pointer">0.85x</button>
+                  <button onclick="setLocalAudioRate(1.0)" data-rate="1" class="local-rate-btn px-2 py-1.5 rounded-lg text-[11px] font-extrabold bg-indigo-600 border border-indigo-600 text-white cursor-pointer">1.0x</button>
+                  <button onclick="setLocalAudioRate(1.15)" data-rate="1.15" class="local-rate-btn px-2 py-1.5 rounded-lg text-[11px] font-bold bg-white border border-slate-200 text-slate-600 hover:bg-slate-100 cursor-pointer">1.15x</button>
+                </div>
+              </div>
+
+              <!-- A-B Loop Bar -->
+              <div class="flex flex-wrap items-center gap-2 pt-2 border-t border-slate-200/80 text-xs">
+                <span class="font-bold text-slate-600">🔁 Lặp đoạn A–B:</span>
+                <button onclick="setAudioLoopPoint('A')" class="px-2.5 py-1 rounded-lg bg-white hover:bg-emerald-50 border border-slate-200 text-emerald-700 font-bold cursor-pointer">
+                  Đặt A (<span id="audio-loop-a-label">--:--</span>)
+                </button>
+                <button onclick="setAudioLoopPoint('B')" class="px-2.5 py-1 rounded-lg bg-white hover:bg-emerald-50 border border-slate-200 text-emerald-700 font-bold cursor-pointer">
+                  Đặt B (<span id="audio-loop-b-label">--:--</span>)
+                </button>
+                <button onclick="clearAudioLoop()" class="px-2.5 py-1 rounded-lg bg-white hover:bg-rose-50 border border-slate-200 text-rose-600 font-bold cursor-pointer">
+                  ✖ Tắt A-B
+                </button>
+                <span id="audio-loop-status" class="ml-auto text-[11px] font-bold text-slate-400">Chưa bật</span>
+              </div>
             </div>
 
-            <!-- Feedback Result Box (Shows after check/skip) -->
-            <div id="audio-feedback-box" class="hidden p-4 rounded-2xl text-left text-xs sm:text-sm font-semibold border transition font-sans">
-              <!-- Dynamically populated -->
+            <!-- Part 2 First-Word Reflex & Scratchpad -->
+            <div class="space-y-2 text-left">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-extrabold text-slate-700">🎯 Bắt chữ đầu câu Part 2 &amp; Nháp chính tả:</span>
+                <button onclick="document.getElementById('local-audio-notes').value = ''" class="text-[11px] font-bold text-slate-400 hover:text-rose-500 cursor-pointer">Xóa nháp</button>
+              </div>
+              <div class="flex flex-wrap gap-1.5">
+                <button onclick="insertPart2Tag('Who (Ai)')" class="px-2.5 py-1 rounded-lg bg-purple-50 hover:bg-purple-100 text-purple-700 border border-purple-200 text-[11px] font-bold cursor-pointer">Who</button>
+                <button onclick="insertPart2Tag('Where (Ở đâu)')" class="px-2.5 py-1 rounded-lg bg-purple-50 hover:bg-purple-100 text-purple-700 border border-purple-200 text-[11px] font-bold cursor-pointer">Where</button>
+                <button onclick="insertPart2Tag('When (Khi nào)')" class="px-2.5 py-1 rounded-lg bg-purple-50 hover:bg-purple-100 text-purple-700 border border-purple-200 text-[11px] font-bold cursor-pointer">When</button>
+                <button onclick="insertPart2Tag('Why (Tại sao)')" class="px-2.5 py-1 rounded-lg bg-purple-50 hover:bg-purple-100 text-purple-700 border border-purple-200 text-[11px] font-bold cursor-pointer">Why</button>
+                <button onclick="insertPart2Tag('How (Như thế nào)')" class="px-2.5 py-1 rounded-lg bg-purple-50 hover:bg-purple-100 text-purple-700 border border-purple-200 text-[11px] font-bold cursor-pointer">How</button>
+                <button onclick="insertPart2Tag('Yes/No (Do/Did/Can/Is)')" class="px-2.5 py-1 rounded-lg bg-blue-50 hover:bg-blue-100 text-blue-700 border border-blue-200 text-[11px] font-bold cursor-pointer">Yes/No</button>
+                <button onclick="insertPart2Tag('⚠️ Bẫy lặp từ!')" class="px-2.5 py-1 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 text-[11px] font-bold cursor-pointer">⚠️ Bẫy lặp từ</button>
+              </div>
+              <textarea
+                id="local-audio-notes"
+                rows="3"
+                placeholder="Bấm nhanh nút từ để hỏi ở trên khi vừa nghe câu Part 2, hoặc chép lại câu bạn nghe được..."
+                class="w-full px-3.5 py-2.5 text-xs sm:text-sm font-medium text-slate-800 bg-slate-50 border border-slate-200 rounded-2xl focus:border-blue-500 focus:bg-white focus:outline-none"
+              ></textarea>
             </div>
 
-            <!-- Action Buttons: Check / Skip / Prev -->
-            <div class="flex items-center gap-2 pt-2">
-              <button id="audio-btn-prev" onclick="prevAudioQuestion()" class="px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-slate-700 text-xs font-bold transition flex items-center gap-1 active:scale-95 cursor-pointer">
-                ⬅ Trước
-              </button>
-              <button id="audio-btn-skip" onclick="skipAudioQuestion()" class="px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-slate-600 text-xs font-bold transition flex-1 active:scale-95 cursor-pointer">
-                🏳️ Xem đáp án
-              </button>
-              <button id="audio-btn-submit" onclick="handleAudioAction()" class="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold transition flex-1 shadow-sm shadow-blue-200 active:scale-95 cursor-pointer">
-                Kiểm tra ↵
-              </button>
+            <!-- Timestamp Bookmarks -->
+            <div class="space-y-2 pt-2 border-t border-slate-100 text-left">
+              <div class="flex items-center gap-2">
+                <input
+                  id="audio-bookmark-note"
+                  type="text"
+                  placeholder="Ghi chú mốc khó (VD: Câu 12 nối âm / Who...)"
+                  class="flex-1 px-3 py-2 text-xs font-semibold bg-slate-50 border border-slate-200 rounded-xl focus:border-blue-500 focus:bg-white focus:outline-none"
+                />
+                <button onclick="saveAudioBookmark()" class="px-3.5 py-2 rounded-xl bg-amber-500 hover:bg-amber-600 text-white text-xs font-extrabold transition cursor-pointer shrink-0">
+                  🔖 Lưu mốc
+                </button>
+              </div>
+              <div id="audio-bookmarks-list" class="space-y-1.5 max-h-44 overflow-y-auto">
+                <p class="text-[11px] text-slate-400 italic">Chưa có mốc thời gian nào được lưu.</p>
+              </div>
             </div>
           </div>
 
@@ -1366,8 +1578,8 @@
 
 
   <!-- ================= JAVASCRIPT LOGIC ================= -->
-  <script src="toeic_course_data.js?v=38"></script>
-  <script src="toeic_grammar_data.js?v=38"></script>
+  <script src="toeic_course_data.js?v=39"></script>
+  <script src="toeic_grammar_data.js?v=39"></script>
   <script>
     /* =========================================================================
        1. DATASETS TOEIC (MỤC TIÊU 450+, 600+, COLLOCATIONS PART 5)
@@ -2518,6 +2730,577 @@ let currentSynonymItem = null;
       document.getElementById('stat-wrong').textContent = globalState.enWrong;
     }
 
+    // =========================================================================
+    // 15-MINUTE LISTENING STUDIO (TIMER, SENTENCE DICTATION & LOCAL AUDIO PLAYER)
+    // =========================================================================
+    let audioSubMode = 'word'; // 'word' | 'sentence' | 'player'
+    const AUDIO_SPRINT_TOTAL = 15 * 60;
+    let audioSprintSeconds = AUDIO_SPRINT_TOTAL;
+    let audioSprintInterval = null;
+    let audioSprintLastStage = 1;
+    let audioSentenceAnswered = false;
+    let audioSentenceHintVisible = false;
+    let localAudioObjectUrl = null;
+    let localAudioFileName = '';
+    let audioLoopA = null;
+    let audioLoopB = null;
+    const AUDIO_BOOKMARKS_STORAGE_KEY = 'studymaster_audio_bookmarks';
+
+    function escapeAudioHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function formatAudioClock(sec) {
+      const s = Math.max(0, Math.floor(Number(sec) || 0));
+      const mins = Math.floor(s / 60);
+      const rem = s % 60;
+      return `${String(mins).padStart(2, '0')}:${String(rem).padStart(2, '0')}`;
+    }
+
+    function updateAudioSprintUI() {
+      const displayEl = document.getElementById('audio-sprint-display');
+      const stageEl = document.getElementById('audio-sprint-stage');
+      const fillEl = document.getElementById('audio-sprint-progress-fill');
+      const toggleBtn = document.getElementById('audio-sprint-toggle-btn');
+      if (!displayEl || !stageEl || !fillEl || !toggleBtn) return;
+
+      displayEl.textContent = formatAudioClock(audioSprintSeconds);
+      const elapsed = AUDIO_SPRINT_TOTAL - audioSprintSeconds;
+      const pct = Math.min(100, Math.max(0, (elapsed / AUDIO_SPRINT_TOTAL) * 100));
+      fillEl.style.width = `${pct.toFixed(1)}%`;
+
+      if (audioSprintSeconds <= 0) {
+        stageEl.textContent = '🎉 Hoàn thành xuất sắc 15 phút hôm nay!';
+        toggleBtn.textContent = '▶ Luyện tiếp 15p';
+        return;
+      }
+
+      let currentStage = 1;
+      if (elapsed >= 600) {
+        currentStage = 3;
+        stageEl.textContent = 'Chặng 3/3: File Audio Part 1-2 (5p)';
+      } else if (elapsed >= 300) {
+        currentStage = 2;
+        stageEl.textContent = 'Chặng 2/3: Nghe Cả Câu (5p)';
+      } else {
+        currentStage = 1;
+        stageEl.textContent = 'Chặng 1/3: Nghe Từ Vựng (5p)';
+      }
+
+      if (audioSprintInterval && currentStage !== audioSprintLastStage) {
+        audioSprintLastStage = currentStage;
+        playTone('correct');
+      } else {
+        audioSprintLastStage = currentStage;
+      }
+
+      toggleBtn.textContent = audioSprintInterval ? '⏸ Tạm dừng' : '▶ Bắt đầu 15p';
+    }
+
+    function toggleAudioSprintTimer() {
+      if (audioSprintInterval) {
+        clearInterval(audioSprintInterval);
+        audioSprintInterval = null;
+        updateAudioSprintUI();
+        return;
+      }
+      if (audioSprintSeconds <= 0) {
+        audioSprintSeconds = AUDIO_SPRINT_TOTAL;
+        audioSprintLastStage = 1;
+      }
+      audioSprintInterval = setInterval(() => {
+        if (audioSprintSeconds > 0) {
+          audioSprintSeconds--;
+          updateAudioSprintUI();
+          if (audioSprintSeconds === 0) {
+            clearInterval(audioSprintInterval);
+            audioSprintInterval = null;
+            playTone('correct');
+            updateAudioSprintUI();
+          }
+        }
+      }, 1000);
+      updateAudioSprintUI();
+    }
+
+    function resetAudioSprintTimer() {
+      if (audioSprintInterval) {
+        clearInterval(audioSprintInterval);
+        audioSprintInterval = null;
+      }
+      audioSprintSeconds = AUDIO_SPRINT_TOTAL;
+      audioSprintLastStage = 1;
+      updateAudioSprintUI();
+    }
+
+    function switchAudioSubMode(mode) {
+      if (!['word', 'sentence', 'player'].includes(mode)) return;
+      audioSubMode = mode;
+
+      if (mode !== 'player') {
+        const audioEl = document.getElementById('local-part12-audio');
+        if (audioEl && !audioEl.paused) audioEl.pause();
+      }
+
+      ['word', 'sentence', 'player'].forEach(key => {
+        const btn = document.getElementById(`audio-tab-${key}`);
+        const pane = document.getElementById(`audio-subpane-${key}`);
+        if (btn) {
+          btn.className = key === mode
+            ? 'audio-subtab-btn px-2.5 py-2.5 rounded-xl text-xs font-extrabold bg-indigo-600 text-white shadow-xs transition cursor-pointer flex items-center justify-center gap-1'
+            : 'audio-subtab-btn px-2.5 py-2.5 rounded-xl text-xs font-bold text-slate-600 hover:bg-slate-100 transition cursor-pointer flex items-center justify-center gap-1';
+        }
+        if (pane) {
+          pane.classList.toggle('hidden', key !== mode);
+        }
+      });
+
+      if (mode === 'word') {
+        renderEnAudioOnly();
+      } else if (mode === 'sentence') {
+        renderAudioSentenceDictation();
+      } else {
+        renderAudioBookmarks();
+      }
+    }
+
+    function getActiveAudioSentence() {
+      if (!currentEnWord) return '';
+      return (currentEnWord.sentence || currentEnWord.en || '').trim();
+    }
+
+    function speakAudioSentence(rate = 1.0) {
+      const sentence = getActiveAudioSentence();
+      if (!sentence) return;
+      speakText(sentence, 'en-US', rate);
+    }
+
+    function buildSentenceMaskText(sentence) {
+      const tokens = sentence.split(/\s+/).filter(Boolean);
+      const masked = tokens.map((tok, idx) => {
+        const clean = tok.replace(/[^a-zA-Z0-9'-]/g, '');
+        if (idx % 2 === 0 || clean.length <= 2) return tok;
+        const firstChar = clean[0] || '';
+        const hiddenLen = Math.max(1, clean.length - 1);
+        return `${firstChar}${'_'.repeat(hiddenLen)}`;
+      }).join(' ');
+      const clue = currentEnWord ? `${currentEnWord.en} (${currentEnWord.vi})` : '';
+      return `Gợi ý: ${masked}${clue ? `\nTừ khóa: ${clue}` : ''}`;
+    }
+
+    function toggleSentenceMaskHint() {
+      const box = document.getElementById('audio-sentence-hint-box');
+      const btn = document.getElementById('audio-sentence-hint-btn');
+      if (!box || !btn) return;
+      audioSentenceHintVisible = !audioSentenceHintVisible;
+      if (audioSentenceHintVisible) {
+        box.textContent = buildSentenceMaskText(getActiveAudioSentence());
+        box.classList.remove('hidden');
+        btn.textContent = '🙈 Ẩn gợi ý';
+      } else {
+        box.classList.add('hidden');
+        btn.textContent = '👀 Gợi ý 50% từ';
+      }
+    }
+
+    function buildSentenceWordDiffHtml(targetSentence, userInput) {
+      const targetRaw = targetSentence.split(/\s+/).filter(Boolean);
+      const targetClean = targetRaw.map(tok => cleanTypingString(tok) || tok.toLowerCase());
+      const userClean = cleanTypingString(userInput).split(/\s+/).filter(Boolean);
+
+      const m = targetClean.length;
+      const n = userClean.length;
+      const dp = Array.from({ length: m + 1 }, () => Array(n + 1).fill(0));
+      for (let i = m - 1; i >= 0; i--) {
+        for (let j = n - 1; j >= 0; j--) {
+          if (targetClean[i] === userClean[j]) {
+            dp[i][j] = 1 + dp[i + 1][j + 1];
+          } else {
+            dp[i][j] = Math.max(dp[i + 1][j], dp[i][j + 1]);
+          }
+        }
+      }
+
+      const matched = new Array(m).fill(false);
+      let i = 0, j = 0;
+      while (i < m && j < n) {
+        if (targetClean[i] === userClean[j]) {
+          matched[i] = true;
+          i++;
+          j++;
+        } else if (dp[i + 1][j] >= dp[i][j + 1]) {
+          i++;
+        } else {
+          j++;
+        }
+      }
+
+      return targetRaw.map((rawWord, idx) => {
+        if (matched[idx]) {
+          return `<span class="inline-block px-1.5 py-0.5 rounded-lg bg-emerald-100 text-emerald-800 font-bold mr-1 mb-1">${escapeAudioHtml(rawWord)}</span>`;
+        }
+        return `<span class="inline-block px-1.5 py-0.5 rounded-lg bg-rose-100 text-rose-700 font-bold underline decoration-rose-400 mr-1 mb-1">${escapeAudioHtml(rawWord)}</span>`;
+      }).join('');
+    }
+
+    function renderAudioSentenceDictation() {
+      if (!currentEnWord) return;
+      audioSentenceAnswered = false;
+      audioSentenceHintVisible = false;
+
+      const sentence = getActiveAudioSentence();
+      const words = cleanTypingString(sentence).split(/\s+/).filter(Boolean);
+
+      const badge = document.getElementById('audio-sentence-topic-badge');
+      const countEl = document.getElementById('audio-sentence-wordcount');
+      const hintBox = document.getElementById('audio-sentence-hint-box');
+      const hintBtn = document.getElementById('audio-sentence-hint-btn');
+      const inputEl = document.getElementById('audio-sentence-input');
+      const fbEl = document.getElementById('audio-sentence-feedback');
+      const submitBtn = document.getElementById('audio-sentence-submit-btn');
+      const skipBtn = document.getElementById('audio-sentence-skip-btn');
+
+      if (badge) badge.textContent = currentEnWord.pos || 'Câu ví dụ';
+      if (countEl) countEl.textContent = `Độ dài: ${words.length} từ`;
+      if (hintBox) {
+        hintBox.classList.add('hidden');
+        hintBox.textContent = '';
+      }
+      if (hintBtn) hintBtn.textContent = '👀 Gợi ý 50% từ';
+
+      if (inputEl) {
+        inputEl.value = '';
+        inputEl.className = 'w-full px-4 py-3 text-sm sm:text-base font-bold text-slate-800 bg-slate-50 border-2 border-slate-200 rounded-2xl focus:border-emerald-500 focus:bg-white focus:outline-none transition shadow-2xs resize-none';
+        inputEl.disabled = false;
+        setTimeout(() => inputEl.focus(), 60);
+      }
+      if (fbEl) {
+        fbEl.classList.add('hidden');
+        fbEl.innerHTML = '';
+      }
+      if (submitBtn) {
+        submitBtn.textContent = 'Kiểm tra ↵';
+        submitBtn.className = 'px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition flex-1 shadow-sm shadow-emerald-200 active:scale-95 cursor-pointer';
+      }
+      if (skipBtn) skipBtn.disabled = false;
+
+      setTimeout(() => speakAudioSentence(1.0), 150);
+    }
+
+    function checkAudioSentenceAnswer() {
+      if (!currentEnWord || audioSentenceAnswered) return;
+      const inputEl = document.getElementById('audio-sentence-input');
+      const fbEl = document.getElementById('audio-sentence-feedback');
+      const submitBtn = document.getElementById('audio-sentence-submit-btn');
+      const skipBtn = document.getElementById('audio-sentence-skip-btn');
+      if (!inputEl || !fbEl) return;
+
+      const userVal = inputEl.value.trim();
+      const targetSentence = getActiveAudioSentence();
+      const normUser = cleanTypingString(userVal);
+      const normTarget = cleanTypingString(targetSentence);
+      const isCorrect = normUser.length > 0 && normUser === normTarget;
+
+      audioSentenceAnswered = true;
+      if (skipBtn) skipBtn.disabled = true;
+
+      if (isCorrect) {
+        globalState.enCorrect++;
+        playTone('correct');
+        inputEl.classList.remove('border-slate-200', 'bg-slate-50');
+        inputEl.classList.add('border-emerald-500', 'bg-emerald-50', 'text-emerald-900');
+        fbEl.className = 'p-4 rounded-2xl text-left text-xs sm:text-sm font-semibold border bg-emerald-50 border-emerald-200 text-emerald-900 space-y-2';
+      } else {
+        globalState.enWrong++;
+        if (!globalState.enMistakes.some(m => m.en === currentEnWord.en)) {
+          globalState.enMistakes.push(currentEnWord);
+        }
+        playTone('wrong');
+        inputEl.classList.remove('border-slate-200', 'bg-slate-50');
+        inputEl.classList.add('border-rose-500', 'bg-rose-50', 'text-rose-900');
+        fbEl.className = 'p-4 rounded-2xl text-left text-xs sm:text-sm font-semibold border bg-rose-50 border-rose-200 text-rose-900 space-y-2';
+      }
+
+      const diffHtml = buildSentenceWordDiffHtml(targetSentence, userVal);
+      fbEl.innerHTML = `
+        <div class="flex items-center justify-between">
+          <span class="font-extrabold">${isCorrect ? '✓ Chuẩn xác từng từ!' : '✗ Đối chiếu nối âm & từ còn thiếu (đỏ):'}</span>
+          <button onclick="speakAudioSentence(0.75)" class="text-[11px] font-bold px-2 py-0.5 rounded-lg bg-white border border-slate-200 text-slate-700 hover:bg-slate-50 cursor-pointer">🐢 Nghe lại chậm</button>
+        </div>
+        <div class="leading-relaxed pt-1">${diffHtml}</div>
+        <div class="text-xs font-medium text-slate-600 pt-1 border-t border-slate-200/70">
+          💡 Từ trọng tâm: <strong>${escapeAudioHtml(currentEnWord.en)}</strong> — ${escapeAudioHtml(currentEnWord.vi)}
+        </div>
+      `;
+      fbEl.classList.remove('hidden');
+
+      document.getElementById('stat-correct').textContent = globalState.enCorrect;
+      document.getElementById('stat-wrong').textContent = globalState.enWrong;
+      if (typeof updateStreakUI === 'function') updateStreakUI('en');
+
+      if (submitBtn) {
+        submitBtn.textContent = 'Câu tiếp ➔';
+        submitBtn.className = 'px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold transition flex-1 shadow-sm shadow-blue-200 active:scale-95 cursor-pointer';
+      }
+    }
+
+    function skipAudioSentence() {
+      if (!currentEnWord || audioSentenceAnswered) return;
+      audioSentenceAnswered = true;
+      globalState.enWrong++;
+      if (!globalState.enMistakes.some(m => m.en === currentEnWord.en)) {
+        globalState.enMistakes.push(currentEnWord);
+      }
+      playTone('wrong');
+      document.getElementById('stat-wrong').textContent = globalState.enWrong;
+
+      const targetSentence = getActiveAudioSentence();
+      const fbEl = document.getElementById('audio-sentence-feedback');
+      const submitBtn = document.getElementById('audio-sentence-submit-btn');
+      const skipBtn = document.getElementById('audio-sentence-skip-btn');
+      if (skipBtn) skipBtn.disabled = true;
+
+      if (fbEl) {
+        fbEl.className = 'p-4 rounded-2xl text-left text-xs sm:text-sm font-semibold border bg-amber-50 border-amber-200 text-amber-900 space-y-1.5';
+        fbEl.innerHTML = `
+          <div class="font-extrabold">🏳️ Đáp án đầy đủ:</div>
+          <div class="text-slate-900 font-bold leading-relaxed">${escapeAudioHtml(targetSentence)}</div>
+          <div class="text-xs font-medium text-slate-600 pt-1 border-t border-amber-200/70">
+            💡 Từ trọng tâm: <strong>${escapeAudioHtml(currentEnWord.en)}</strong> — ${escapeAudioHtml(currentEnWord.vi)}
+          </div>
+        `;
+        fbEl.classList.remove('hidden');
+      }
+      if (submitBtn) {
+        submitBtn.textContent = 'Câu tiếp ➔';
+        submitBtn.className = 'px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold transition flex-1 shadow-sm shadow-blue-200 active:scale-95 cursor-pointer';
+      }
+      speakAudioSentence(0.85);
+    }
+
+    function handleAudioSentenceAction() {
+      if (audioSentenceAnswered) {
+        nextEnQuestion();
+      } else {
+        checkAudioSentenceAnswer();
+      }
+    }
+
+    function handleAudioSentenceKeyDown(event) {
+      if (event.key === 'Enter' && !event.shiftKey) {
+        event.preventDefault();
+        handleAudioSentenceAction();
+      }
+    }
+
+    function prevAudioSentence() {
+      prevEnQuestion();
+    }
+
+    // ---- LOCAL AUDIO PLAYER FOR CLASSROOM PART 1 & 2 MP3 ----
+    function loadLocalAudioFile(event) {
+      const file = event.target && event.target.files ? event.target.files[0] : null;
+      const audioEl = document.getElementById('local-part12-audio');
+      const nameEl = document.getElementById('local-audio-filename');
+      if (!file || !audioEl) return;
+
+      if (localAudioObjectUrl) {
+        URL.revokeObjectURL(localAudioObjectUrl);
+      }
+      localAudioObjectUrl = URL.createObjectURL(file);
+      localAudioFileName = file.name;
+      audioEl.src = localAudioObjectUrl;
+      audioEl.playbackRate = 1.0;
+      if (nameEl) nameEl.textContent = file.name;
+      clearAudioLoop();
+      setLocalAudioRate(1.0);
+      renderAudioBookmarks();
+    }
+
+    function toggleLocalAudioPlay() {
+      const audioEl = document.getElementById('local-part12-audio');
+      if (!audioEl || !audioEl.src) return;
+      if (audioEl.paused) {
+        audioEl.play().catch(() => {});
+      } else {
+        audioEl.pause();
+      }
+    }
+
+    function seekLocalAudio(deltaSeconds) {
+      const audioEl = document.getElementById('local-part12-audio');
+      if (!audioEl || !audioEl.src) return;
+      const nextTime = Math.max(0, Math.min(audioEl.duration || Infinity, audioEl.currentTime + deltaSeconds));
+      audioEl.currentTime = nextTime;
+    }
+
+    function setLocalAudioRate(rate) {
+      const audioEl = document.getElementById('local-part12-audio');
+      if (audioEl) audioEl.playbackRate = rate;
+      document.querySelectorAll('.local-rate-btn').forEach(btn => {
+        const btnRate = parseFloat(btn.getAttribute('data-rate'));
+        const active = Math.abs(btnRate - rate) < 0.01;
+        btn.className = active
+          ? 'local-rate-btn px-2 py-1.5 rounded-lg text-[11px] font-extrabold bg-indigo-600 border border-indigo-600 text-white cursor-pointer'
+          : 'local-rate-btn px-2 py-1.5 rounded-lg text-[11px] font-bold bg-white border border-slate-200 text-slate-600 hover:bg-slate-100 cursor-pointer';
+      });
+    }
+
+    function updateAudioLoopUI() {
+      const aEl = document.getElementById('audio-loop-a-label');
+      const bEl = document.getElementById('audio-loop-b-label');
+      const statusEl = document.getElementById('audio-loop-status');
+      if (aEl) aEl.textContent = audioLoopA !== null ? formatAudioClock(audioLoopA) : '--:--';
+      if (bEl) bEl.textContent = audioLoopB !== null ? formatAudioClock(audioLoopB) : '--:--';
+      if (statusEl) {
+        if (audioLoopA !== null && audioLoopB !== null && audioLoopB > audioLoopA) {
+          statusEl.textContent = `🔁 Đang lặp ${formatAudioClock(audioLoopA)} → ${formatAudioClock(audioLoopB)}`;
+          statusEl.className = 'ml-auto text-[11px] font-extrabold text-emerald-700';
+        } else if (audioLoopA !== null) {
+          statusEl.textContent = 'Hãy bấm Đặt B để khóa vòng lặp';
+          statusEl.className = 'ml-auto text-[11px] font-bold text-amber-600';
+        } else {
+          statusEl.textContent = 'Chưa bật';
+          statusEl.className = 'ml-auto text-[11px] font-bold text-slate-400';
+        }
+      }
+    }
+
+    function setAudioLoopPoint(point) {
+      const audioEl = document.getElementById('local-part12-audio');
+      if (!audioEl || !audioEl.src) return;
+      const t = audioEl.currentTime;
+      if (point === 'A') {
+        audioLoopA = t;
+        if (audioLoopB !== null && audioLoopB <= audioLoopA) {
+          audioLoopB = null;
+        }
+      } else {
+        if (audioLoopA === null) {
+          audioLoopA = Math.max(0, t - 4);
+        }
+        if (t <= audioLoopA) {
+          audioLoopB = audioLoopA + 2;
+        } else {
+          audioLoopB = t;
+        }
+        audioEl.currentTime = audioLoopA;
+        if (audioEl.paused) audioEl.play().catch(() => {});
+      }
+      updateAudioLoopUI();
+    }
+
+    function clearAudioLoop() {
+      audioLoopA = null;
+      audioLoopB = null;
+      updateAudioLoopUI();
+    }
+
+    function insertPart2Tag(tagText) {
+      const notesEl = document.getElementById('local-audio-notes');
+      const audioEl = document.getElementById('local-part12-audio');
+      if (!notesEl) return;
+      const stamp = audioEl && audioEl.src ? `[${formatAudioClock(audioEl.currentTime)}] ` : '';
+      const prefix = notesEl.value && !notesEl.value.endsWith('\n') ? '\n' : '';
+      notesEl.value += `${prefix}${stamp}${tagText}: `;
+      notesEl.focus();
+    }
+
+    function getStoredAudioBookmarks() {
+      try {
+        const raw = localStorage.getItem(AUDIO_BOOKMARKS_STORAGE_KEY);
+        const parsed = raw ? JSON.parse(raw) : [];
+        return Array.isArray(parsed) ? parsed : [];
+      } catch (e) {
+        return [];
+      }
+    }
+
+    function saveAudioBookmark() {
+      const audioEl = document.getElementById('local-part12-audio');
+      const noteInput = document.getElementById('audio-bookmark-note');
+      if (!audioEl) return;
+      const timeSec = Math.floor(audioEl.currentTime || 0);
+      const note = noteInput ? noteInput.value.trim() : '';
+      const list = getStoredAudioBookmarks();
+      list.unshift({
+        id: Date.now(),
+        fileName: localAudioFileName || 'Audio Part 1-2',
+        time: timeSec,
+        label: note || `Đoạn cần nghe lại (${formatAudioClock(timeSec)})`
+      });
+      localStorage.setItem(AUDIO_BOOKMARKS_STORAGE_KEY, JSON.stringify(list.slice(0, 30)));
+      if (noteInput) noteInput.value = '';
+      renderAudioBookmarks();
+    }
+
+    function jumpToAudioBookmark(timeSec) {
+      const audioEl = document.getElementById('local-part12-audio');
+      if (!audioEl || !audioEl.src) return;
+      audioEl.currentTime = Math.max(0, Number(timeSec) || 0);
+      audioEl.play().catch(() => {});
+    }
+
+    function deleteAudioBookmark(id) {
+      const nextList = getStoredAudioBookmarks().filter(item => item.id !== id);
+      localStorage.setItem(AUDIO_BOOKMARKS_STORAGE_KEY, JSON.stringify(nextList));
+      renderAudioBookmarks();
+    }
+
+    function renderAudioBookmarks() {
+      const container = document.getElementById('audio-bookmarks-list');
+      if (!container) return;
+      const list = getStoredAudioBookmarks();
+      if (list.length === 0) {
+        container.innerHTML = '<p class="text-[11px] text-slate-400 italic">Chưa có mốc thời gian nào được lưu.</p>';
+        return;
+      }
+      container.innerHTML = list.map(bm => `
+        <div class="flex items-center justify-between gap-2 px-3 py-2 rounded-xl bg-slate-50 border border-slate-200/80 text-xs">
+          <button onclick="jumpToAudioBookmark(${bm.time})" class="flex items-center gap-2 text-left flex-1 min-w-0 hover:text-indigo-700 cursor-pointer">
+            <span class="px-2 py-0.5 rounded-md bg-indigo-100 text-indigo-700 font-extrabold tabular-nums shrink-0">${formatAudioClock(bm.time)}</span>
+            <span class="font-bold text-slate-700 truncate">${escapeAudioHtml(bm.label)}</span>
+            <span class="text-[10px] text-slate-400 truncate hidden sm:inline">(${escapeAudioHtml(bm.fileName)})</span>
+          </button>
+          <button onclick="deleteAudioBookmark(${bm.id})" class="text-slate-400 hover:text-rose-600 px-1.5 font-bold cursor-pointer" title="Xóa mốc">✕</button>
+        </div>
+      `).join('');
+    }
+
+    (function initListeningStudioBindings() {
+      const audioEl = document.getElementById('local-part12-audio');
+      if (audioEl) {
+        audioEl.addEventListener('timeupdate', () => {
+          if (audioLoopA !== null && audioLoopB !== null && audioLoopB > audioLoopA) {
+            if (audioEl.currentTime >= audioLoopB) {
+              audioEl.currentTime = audioLoopA;
+            }
+          }
+        });
+        const syncPlayBtn = () => {
+          const btn = document.getElementById('local-audio-play-btn');
+          if (btn) btn.textContent = audioEl.paused ? '▶ Phát / Space' : '⏸ Tạm dừng / Space';
+        };
+        audioEl.addEventListener('play', syncPlayBtn);
+        audioEl.addEventListener('pause', syncPlayBtn);
+      }
+      document.addEventListener('keydown', (e) => {
+        if (e.code !== 'Space') return;
+        const viewAudio = document.getElementById('view-audio');
+        if (!viewAudio || viewAudio.classList.contains('hidden')) return;
+        if (audioSubMode !== 'player') return;
+        const tag = (e.target && e.target.tagName) ? e.target.tagName.toUpperCase() : '';
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+        e.preventDefault();
+        toggleLocalAudioPlay();
+      });
+    })();
+
     // AUDIO DICTATION & MEANING RECALL (LUYỆN TAI NGHE: CHÉP TỪ & ĐIỀN NGHĨA)
     let audioIsAnswered = false;
 
@@ -2527,6 +3310,14 @@ let currentSynonymItem = null;
     }
 
     function renderEnAudioOnly() {
+      if (audioSubMode === 'sentence') {
+        renderAudioSentenceDictation();
+        return;
+      }
+      if (audioSubMode === 'player') {
+        renderAudioBookmarks();
+        return;
+      }
       if (!currentEnWord) return;
       audioIsAnswered = false;
 
