@@ -1366,8 +1366,8 @@
 
 
   <!-- ================= JAVASCRIPT LOGIC ================= -->
-  <script src="toeic_course_data.js?v=37"></script>
-  <script src="toeic_grammar_data.js?v=37"></script>
+  <script src="toeic_course_data.js?v=38"></script>
+  <script src="toeic_grammar_data.js?v=38"></script>
   <script>
     /* =========================================================================
        1. DATASETS TOEIC (MỤC TIÊU 450+, 600+, COLLOCATIONS PART 5)
@@ -2311,8 +2311,20 @@ let currentSynonymItem = null;
     }
 
     function restartCurrentEnMode(sourceList = null) {
+      if (globalState.currentEnTab === 'typing') {
+        startTypingQuiz(sourceList);
+        return;
+      }
       if (globalState.currentEnTab === 'synonym') {
         startSynonymQuiz(sourceList);
+        return;
+      }
+      if (globalState.currentEnTab === 'gapfill') {
+        startGapFillQuiz(sourceList);
+        return;
+      }
+      if (globalState.currentEnTab === 'collocation') {
+        startCollocQuiz(sourceList);
         return;
       }
       const deck = getCurrentEnDeck();
@@ -2761,8 +2773,11 @@ let currentSynonymItem = null;
     }
 
     // COLLOCATIONS PART 5 (20 CÂU THỬ THÁCH CHUỖI)
-    function startCollocQuiz() {
-      globalState.collocStudyList = shuffleArray([...TOEIC_COLLOCATIONS]).slice(0, DAILY_STREAK_TARGET);
+    function startCollocQuiz(sourceList = null) {
+      const pool = (Array.isArray(sourceList) && sourceList.length > 0)
+        ? [...sourceList]
+        : shuffleArray([...TOEIC_COLLOCATIONS]).slice(0, DAILY_STREAK_TARGET);
+      globalState.collocStudyList = shuffleArray(pool);
       globalState.collocIndex = 0;
       globalState.enCorrect = 0;
       globalState.enWrong = 0;
@@ -2771,7 +2786,9 @@ let currentSynonymItem = null;
 
       document.getElementById('en-summary-card').classList.add('hidden');
       document.getElementById('view-collocation').classList.remove('hidden');
-      document.getElementById('en-active-deck-badge').textContent = "Part 5 Cụm Từ";
+      document.getElementById('en-active-deck-badge').textContent = (Array.isArray(sourceList) && sourceList.length > 0)
+        ? "Part 5 Cụm Từ (Ôn từ sai)"
+        : "Part 5 Cụm Từ";
 
       updateStreakUI('en');
       renderCurrentColloc();
@@ -2836,6 +2853,8 @@ let currentSynonymItem = null;
         feedback.innerHTML = `✓ Chính xác! <strong>${correct}</strong><br><span class="text-xs text-emerald-700 font-normal mt-1 block">📌 <strong>Nghĩa & Cụm từ:</strong> ${hint || fullMeaning}</span>`;
       } else {
         globalState.enWrong++;
+        const wrongItem = globalState.collocStudyList[globalState.collocIndex];
+        if (wrongItem) globalState.enMistakes.push(wrongItem);
         playTone('wrong');
         btn.classList.remove('border-slate-200', 'bg-white');
         btn.classList.add('border-rose-500', 'bg-rose-50', 'text-rose-900');
@@ -2941,15 +2960,17 @@ let currentSynonymItem = null;
     let currentTypingItem = null;
     let typingIsAnswered = false;
 
-    function startTypingQuiz() {
+    function startTypingQuiz(sourceList = null) {
       const deck = getCurrentEnDeck();
-      if (!deck || deck.words.length === 0) {
+      const isRetryMistakes = Array.isArray(sourceList) && sourceList.length > 0;
+      const wordsPool = isRetryMistakes ? sourceList : (deck ? deck.words : []);
+      if (!wordsPool || wordsPool.length === 0) {
         switchTabEn('manage');
         return;
       }
 
-      // Luyện gõ toàn bộ các từ trong bài học
-      globalState.typingList = shuffleArray([...deck.words]);
+      // Luyện gõ toàn bộ các từ trong bài học (hoặc danh sách từ sai)
+      globalState.typingList = shuffleArray([...wordsPool]);
       globalState.typingIndex = 0;
       globalState.typingCorrect = 0;
       globalState.typingWrong = 0;
@@ -2964,7 +2985,9 @@ let currentSynonymItem = null;
 
       const badgeElem = document.getElementById('en-active-deck-badge');
       if (badgeElem && deck) {
-        badgeElem.innerHTML = `${deck.icon || '📘'} ${deck.name} (Luyện gõ)`;
+        badgeElem.innerHTML = isRetryMistakes
+          ? `${deck.icon || '📘'} ${deck.name} (Ôn từ sai)`
+          : `${deck.icon || '📘'} ${deck.name} (Luyện gõ)`;
       }
 
       updateStreakUI('en');
@@ -3688,17 +3711,22 @@ let currentSynonymItem = null;
       return map;
     }
 
-    function startGapFillQuiz() {
+    function startGapFillQuiz(sourceList = null) {
       const deck = getCurrentEnDeck();
-      let pool = (deck && deck.exercises && deck.exercises.length > 0) ? [...deck.exercises] : [];
+      const isRetryMistakes = Array.isArray(sourceList) && sourceList.length > 0;
+      let pool = isRetryMistakes
+        ? [...sourceList]
+        : ((deck && deck.exercises && deck.exercises.length > 0) ? [...deck.exercises] : []);
 
-      if (pool.length === 0) {
+      if (!isRetryMistakes && pool.length === 0) {
         globalState.enDecks.forEach(d => {
           if (d.exercises && d.exercises.length > 0) pool.push(...d.exercises);
         });
       }
 
-      globalState.gapFillList = shuffleArray(pool).slice(0, DAILY_STREAK_TARGET);
+      globalState.gapFillList = isRetryMistakes
+        ? shuffleArray(pool)
+        : shuffleArray(pool).slice(0, DAILY_STREAK_TARGET);
       globalState.gapFillIndex = 0;
       globalState.gapFillCorrect = 0;
       globalState.gapFillWrong = 0;
@@ -3714,7 +3742,9 @@ let currentSynonymItem = null;
 
       const badgeElem = document.getElementById('en-active-deck-badge');
       if (badgeElem && deck) {
-        badgeElem.innerHTML = `${deck.icon || '📘'} ${deck.name} (Điền từ)`;
+        badgeElem.innerHTML = isRetryMistakes
+          ? `${deck.icon || '📘'} ${deck.name} (Ôn câu sai)`
+          : `${deck.icon || '📘'} ${deck.name} (Điền từ)`;
       }
 
       updateStreakUI('en');
@@ -4089,7 +4119,19 @@ let currentSynonymItem = null;
       }
     }
 
+    function getUniqueMistakeItems(arr) {
+      const seen = new Map();
+      (arr || []).forEach(item => {
+        if (!item) return;
+        const key = item.id || item.en || item.sentence || JSON.stringify(item);
+        if (!seen.has(key)) seen.set(key, item);
+      });
+      return Array.from(seen.values());
+    }
+
     function showEnSummary() {
+      typingIsAnswered = false;
+      synonymIsAnswered = false;
       document.getElementById(`view-${globalState.currentEnTab}`).classList.add('hidden');
       const summaryModal = document.getElementById('en-summary-card');
       summaryModal.classList.remove('hidden');
@@ -4152,16 +4194,19 @@ let currentSynonymItem = null;
       });
 
       const mistakeBtn = document.getElementById('summary-btn-mistakes');
-      if (globalState.enMistakes.length > 0) {
+      const rawMistakes = (globalState.currentEnTab === 'gapfill') ? globalState.gapFillMistakes : globalState.enMistakes;
+      const uniqueMistakes = getUniqueMistakeItems(rawMistakes);
+      if (uniqueMistakes.length > 0) {
         mistakeBtn.classList.remove('hidden');
-        document.getElementById('summary-mistakes-badge').textContent = Array.from(new Set(globalState.enMistakes)).length;
+        document.getElementById('summary-mistakes-badge').textContent = uniqueMistakes.length;
       } else {
         mistakeBtn.classList.add('hidden');
       }
     }
 
     function studyEnMistakesOnly() {
-      const uniqueMistakes = Array.from(new Set(globalState.enMistakes));
+      const rawMistakes = (globalState.currentEnTab === 'gapfill') ? globalState.gapFillMistakes : globalState.enMistakes;
+      const uniqueMistakes = getUniqueMistakeItems(rawMistakes);
       restartCurrentEnMode(uniqueMistakes);
     }
 
@@ -5396,9 +5441,12 @@ let currentSynonymItem = null;
     function setupKeyboardListeners() {
       window.addEventListener('keydown', (e) => {
         if (e.key === 'Enter' && globalState.currentEnTab === 'typing' && typingIsAnswered) {
-          e.preventDefault();
-          nextTypingQuestion();
-          return;
+          const typingView = document.getElementById('view-typing');
+          if (typingView && !typingView.classList.contains('hidden')) {
+            e.preventDefault();
+            nextTypingQuestion();
+            return;
+          }
         }
 
         const active = document.activeElement;
