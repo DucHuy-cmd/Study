@@ -1804,6 +1804,96 @@ var TOEIC_GRAMMAR_DATA = {
       `
     },
     {
+      id: "topic_chien_luoc_cau_lien_ket",
+      category: "gioi_lien_tu",
+      categoryLabel: "📕 Giới từ & Liên từ",
+      icon: "🔗",
+      title: "5. Chiến Lược Câu Liên Kết: 21 Trạng Từ Liên Kết & Phân Biệt 3 Loại",
+      badge: "Câu Liên Kết • Mục 3a & 3b",
+      contentHtml: `
+        <div class="space-y-4 text-xs sm:text-sm text-slate-700 leading-relaxed">
+          <div class="p-3.5 bg-gradient-to-r from-indigo-600 to-purple-600 rounded-2xl text-white shadow-sm">
+            <h5 class="font-black text-sm sm:text-base">3a. Bảng 21 Trạng Từ Liên Kết Thường Xuất Hiện (Học Thuộc)</h5>
+            <p class="text-[11px] text-indigo-100 mt-0.5">Bấm vào tab Từ vựng &rarr; chọn bài <strong>"🔗 Trạng Từ Liên Kết Thường Xuất Hiện (21 Từ)"</strong> để ôn Flashcard, Nghe &amp; Gõ từ.</p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 text-xs">
+            <div class="p-3 bg-blue-50/80 rounded-2xl border border-blue-200 space-y-1">
+              <div class="font-black text-blue-900 pb-1 border-b border-blue-200">➡️ VÌ VẬY (Kết quả)</div>
+              <ul class="space-y-0.5 font-semibold text-slate-800">
+                <li>• <strong>Therefore</strong></li>
+                <li>• <strong>Thus</strong></li>
+                <li>• <strong>As a result</strong></li>
+                <li>• <strong>Consequently</strong></li>
+              </ul>
+            </div>
+            <div class="p-3 bg-rose-50/80 rounded-2xl border border-rose-200 space-y-1">
+              <div class="font-black text-rose-900 pb-1 border-b border-rose-200">⚖️ TUY NHIÊN (Tương phản)</div>
+              <ul class="space-y-0.5 font-semibold text-slate-800">
+                <li>• <strong>However</strong></li>
+                <li>• <strong>In contrast</strong></li>
+                <li>• <strong>On the other hand</strong></li>
+                <li>• <strong>Nevertheless</strong></li>
+              </ul>
+            </div>
+            <div class="p-3 bg-emerald-50/80 rounded-2xl border border-emerald-200 space-y-1">
+              <div class="font-black text-emerald-900 pb-1 border-b border-emerald-200">➕ HƠN NỮA (Bổ sung)</div>
+              <ul class="space-y-0.5 font-semibold text-slate-800">
+                <li>• <strong>Besides</strong></li>
+                <li>• <strong>Furthermore</strong></li>
+                <li>• <strong>Moreover</strong></li>
+                <li>• <strong>In addition</strong></li>
+              </ul>
+            </div>
+            <div class="p-3 bg-amber-50/80 rounded-2xl border border-amber-200 space-y-1">
+              <div class="font-black text-amber-950 pb-1 border-b border-amber-200">🎯 9 TỪ ĐẶC BIỆT HAY GẶP</div>
+              <ul class="space-y-0.5 text-slate-800">
+                <li>• <strong>Likewise</strong>: <em>tương tự vậy</em></li>
+                <li>• <strong>If so</strong>: <em>nếu đúng vậy</em></li>
+                <li>• <strong>Otherwise</strong>: <em>nếu không thì</em></li>
+                <li>• <strong>Instead</strong>: <em>thay vào đó</em></li>
+                <li>• <strong>For instance</strong>: <em>ví dụ như</em></li>
+                <li>• <strong>Then</strong>: <em>sau đó</em></li>
+                <li>• <strong>Meanwhile</strong>: <em>trong khi đó</em></li>
+                <li>• <strong>Namely</strong>: <em>cụ thể là</em></li>
+                <li>• <strong>In short</strong>: <em>tóm lại</em></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="p-3.5 bg-slate-50 rounded-2xl border border-slate-200 space-y-2.5 text-xs">
+            <h5 class="font-extrabold text-slate-900">3b. Phân Biệt Trạng Từ Liên Kết — Liên Từ — Giới Từ (Rất Hay Bẫy!)</h5>
+            <div class="space-y-2">
+              <div class="p-2.5 bg-white rounded-xl border border-indigo-200">
+                <div class="flex items-center justify-between mb-1">
+                  <strong class="text-indigo-700">1. Trạng từ liên kết</strong>
+                  <span class="px-2 py-0.5 rounded bg-indigo-100 text-indigo-800 font-mono font-bold">Adv, + S + V</span>
+                </div>
+                <p class="italic text-slate-800">The weather conditions were poor. <strong>However,</strong> the construction was completed on schedule.</p>
+                <p class="text-[11px] text-slate-500 mt-1">➔ Thường đứng một mình trước câu (sau dấu chấm <code>.</code> hoặc chấm phẩy <code>;</code> và có dấu phẩy <code>,</code> phía sau) để nối logic với câu trước.</p>
+              </div>
+              <div class="p-2.5 bg-white rounded-xl border border-emerald-200">
+                <div class="flex items-center justify-between mb-1">
+                  <strong class="text-emerald-700">2. Liên từ</strong>
+                  <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 font-mono font-bold">Liên từ + S + V, S + V</span>
+                </div>
+                <p class="italic text-slate-800"><strong>Although</strong> the weather conditions were poor, the construction was completed on schedule.</p>
+                <p class="text-[11px] text-slate-500 mt-1">➔ Nối hai mệnh đề lại trong cùng 1 câu; ngay sau liên từ là một mệnh đề (S + V).</p>
+              </div>
+              <div class="p-2.5 bg-white rounded-xl border border-amber-200">
+                <div class="flex items-center justify-between mb-1">
+                  <strong class="text-amber-700">3. Giới từ</strong>
+                  <span class="px-2 py-0.5 rounded bg-amber-100 text-amber-800 font-mono font-bold">Giới từ + NP / V-ing</span>
+                </div>
+                <p class="italic text-slate-800"><strong>Despite</strong> the poor weather conditions, the construction was completed on schedule.</p>
+                <p class="text-[11px] text-slate-500 mt-1">➔ Sau giới từ là danh từ / cụm danh từ (NP) hoặc V-ing, không phải mệnh đề S+V.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      `
+    },
+    {
       id: "topic_5_4_dong_tu_hoa_hop",
       category: "dong_tu_thi",
       categoryLabel: "⏳ Động từ & Thì (5.4)",
@@ -3092,9 +3182,89 @@ var TOEIC_GRAMMAR_DATA = {
       topic: "Trạng từ liên kết",
       question: "Hai từ 'Moreover' và 'Furthermore' mang nghĩa gì?",
       correctAnswer: "hơn thế nữa",
-      acceptableAnswers: ["hơn thế nữa", "hon the nua", "thêm vào đó", "them vao do", "ngoài ra"],
-      hint: "Quan hệ bổ sung: h... t... n...",
-      explanation: "Moreover / Furthermore mang nghĩa 'hơn thế nữa' (dùng để bổ sung thêm ý)."
+      acceptableAnswers: ["hơn thế nữa", "hon the nua", "hơn nữa", "hon nua", "thêm vào đó", "them vao do", "ngoài ra"],
+      hint: "Quan hệ bổ sung: h... n...",
+      explanation: "Moreover / Furthermore / Besides / In addition đều thuộc nhóm 'hơn nữa' (bổ sung thêm ý)."
+    },
+    {
+      id: "gq_79",
+      category: "gioi_lien_tu",
+      topic: "Trạng từ liên kết",
+      question: "Trạng từ liên kết 'Meanwhile' mang nghĩa là gì?",
+      correctAnswer: "trong khi đó",
+      acceptableAnswers: ["trong khi đó", "trong khi do", "trong lúc đó", "trong luc do"],
+      hint: "t... k... đ...",
+      explanation: "Meanwhile = trong khi đó (diễn tả hai việc xảy ra song song)."
+    },
+    {
+      id: "gq_80",
+      category: "gioi_lien_tu",
+      topic: "Trạng từ liên kết",
+      question: "Trạng từ liên kết 'Otherwise' mang nghĩa là gì?",
+      correctAnswer: "nếu không thì",
+      acceptableAnswers: ["nếu không thì", "neu khong thi", "không thì", "khong thi", "k0 thi", "ko thi"],
+      hint: "n... k... t...",
+      explanation: "Otherwise = nếu không thì (cảnh báo điều kiện ngược lại)."
+    },
+    {
+      id: "gq_81",
+      category: "gioi_lien_tu",
+      topic: "Trạng từ liên kết",
+      question: "Trạng từ liên kết 'Instead' mang nghĩa là gì?",
+      correctAnswer: "thay vào đó",
+      acceptableAnswers: ["thay vào đó", "thay vao do", "thay vì thế", "thay vi the"],
+      hint: "t... v... đ...",
+      explanation: "Instead = thay vào đó."
+    },
+    {
+      id: "gq_82",
+      category: "gioi_lien_tu",
+      topic: "Trạng từ liên kết",
+      question: "Cụm trạng từ liên kết 'For instance' mang nghĩa là gì?",
+      correctAnswer: "ví dụ như",
+      acceptableAnswers: ["ví dụ như", "vi du nhu", "ví dụ", "vi du", "chẳng hạn như", "chang han nhu"],
+      hint: "v... d... n...",
+      explanation: "For instance = For example = ví dụ như."
+    },
+    {
+      id: "gq_83",
+      category: "gioi_lien_tu",
+      topic: "Trạng từ liên kết",
+      question: "Trạng từ liên kết 'Namely' mang nghĩa là gì?",
+      correctAnswer: "cụ thể là",
+      acceptableAnswers: ["cụ thể là", "cu the la", "tức là", "tuc la"],
+      hint: "c... t... l...",
+      explanation: "Namely = cụ thể là (dùng để liệt kê chính xác đối tượng vừa nhắc)."
+    },
+    {
+      id: "gq_84",
+      category: "gioi_lien_tu",
+      topic: "Trạng từ liên kết",
+      question: "Trạng từ liên kết 'Likewise' mang nghĩa là gì?",
+      correctAnswer: "tương tự vậy",
+      acceptableAnswers: ["tương tự vậy", "tuong tu vay", "tương tự", "tuong tu", "tương tự như vậy"],
+      hint: "t... t... v...",
+      explanation: "Likewise = tương tự vậy."
+    },
+    {
+      id: "gq_85",
+      category: "gioi_lien_tu",
+      topic: "Trạng từ liên kết",
+      question: "Cụm 'If so' và 'In short' lần lượt mang nghĩa gì? (viết cách nhau bằng dấu phẩy)",
+      correctAnswer: "nếu đúng vậy, tóm lại",
+      acceptableAnswers: ["nếu đúng vậy, tóm lại", "neu dung vay, tom lai", "nếu vậy, tóm lại", "neu vay, tom lai"],
+      hint: "nếu đ... v..., t... l...",
+      explanation: "If so = nếu đúng vậy | In short = tóm lại."
+    },
+    {
+      id: "gq_86",
+      category: "gioi_lien_tu",
+      topic: "Trạng từ liên kết",
+      question: "Trong dạng câu 'The weather conditions were poor. ______, the construction was completed on schedule.' chọn loại từ gì (Trạng từ liên kết / Liên từ / Giới từ)?",
+      correctAnswer: "trạng từ liên kết",
+      acceptableAnswers: ["trạng từ liên kết", "trang tu lien ket", "adv"],
+      hint: "Đứng đầu câu mới và ngay sau nó có dấu phẩy (,)",
+      explanation: "Ô trống đứng một mình trước mệnh đề và theo sau bởi dấu phẩy (Adv,) để nối ý với câu trước ➔ chọn Trạng từ liên kết (However)."
     }
   ],
 

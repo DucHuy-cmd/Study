@@ -28183,6 +28183,250 @@ var TOEIC_COURSE_DECKS = [
     "exercises": [],
     "word_count": 20,
     "exercise_count": 0
+  },
+  {
+    "id": "deck_p5_trang_tu_lien_ket",
+    "category": "part5",
+    "category_name": "📝 Ngữ Pháp & Từ Loại Part 5",
+    "name": "🔗 Trạng Từ Liên Kết Thường Xuất Hiện (21 Từ)",
+    "icon": "🔗",
+    "desc": "Chiến lược câu liên kết (Phần 3a): 21 trạng từ liên kết thường xuất hiện trong TOEIC (Vì vậy, Tuy nhiên, Hơn nữa, Tương tự vậy, Nếu không thì...)",
+    "words": [
+      {
+        "id": "deck_p5_trang_tu_lien_ket_w0",
+        "en": "Therefore",
+        "ipa": "/ˈðer.fɔːr/",
+        "pos": "Trạng từ liên kết (Conj. Adv)",
+        "vi": "Vì vậy",
+        "sentence": "The printer broke down; therefore, we could not print the contracts.",
+        "related": "Thus, As a result, Consequently",
+        "deck_id": "deck_p5_trang_tu_lien_ket",
+        "deck_name": "🔗 Trạng Từ Liên Kết Thường Xuất Hiện (21 Từ)"
+      },
+      {
+        "id": "deck_p5_trang_tu_lien_ket_w1",
+        "en": "Thus",
+        "ipa": "/ðʌs/",
+        "pos": "Trạng từ liên kết (Conj. Adv)",
+        "vi": "Vì vậy / Do đó",
+        "sentence": "Sales increased rapidly; thus, the company expanded its team.",
+        "related": "Therefore, As a result, Consequently",
+        "deck_id": "deck_p5_trang_tu_lien_ket",
+        "deck_name": "🔗 Trạng Từ Liên Kết Thường Xuất Hiện (21 Từ)"
+      },
+      {
+        "id": "deck_p5_trang_tu_lien_ket_w2",
+        "en": "As a result",
+        "ipa": "/æz ə rɪˈzʌlt/",
+        "pos": "Trạng từ liên kết (Conj. Adv)",
+        "vi": "Vì vậy (Kết quả là)",
+        "sentence": "He missed the deadline. As a result, the project was delayed.",
+        "related": "Therefore, Thus, Consequently",
+        "deck_id": "deck_p5_trang_tu_lien_ket",
+        "deck_name": "🔗 Trạng Từ Liên Kết Thường Xuất Hiện (21 Từ)"
+      },
+      {
+        "id": "deck_p5_trang_tu_lien_ket_w3",
+        "en": "Consequently",
+        "ipa": "/ˈkɒn.sə.kwənt.li/",
+        "pos": "Trạng từ liên kết (Conj. Adv)",
+        "vi": "Vì vậy (Hệ quả là)",
+        "sentence": "The budget was cut; consequently, several events were canceled.",
+        "related": "Therefore, Thus, As a result",
+        "deck_id": "deck_p5_trang_tu_lien_ket",
+        "deck_name": "🔗 Trạng Từ Liên Kết Thường Xuất Hiện (21 Từ)"
+      },
+      {
+        "id": "deck_p5_trang_tu_lien_ket_w4",
+        "en": "However",
+        "ipa": "/haʊˈev.ər/",
+        "pos": "Trạng từ liên kết (Conj. Adv)",
+        "vi": "Tuy nhiên",
+        "sentence": "The weather conditions were poor. However, the construction was completed on schedule.",
+        "related": "In contrast, On the other hand, Nevertheless",
+        "deck_id": "deck_p5_trang_tu_lien_ket",
+        "deck_name": "🔗 Trạng Từ Liên Kết Thường Xuất Hiện (21 Từ)"
+      },
+      {
+        "id": "deck_p5_trang_tu_lien_ket_w5",
+        "en": "In contrast",
+        "ipa": "/ɪn ˈkɒn.trɑːst/",
+        "pos": "Trạng từ liên kết (Conj. Adv)",
+        "vi": "Tuy nhiên (Trái lại)",
+        "sentence": "City living is fast-paced. In contrast, rural life is much quieter.",
+        "related": "However, On the other hand, Nevertheless",
+        "deck_id": "deck_p5_trang_tu_lien_ket",
+        "deck_name": "🔗 Trạng Từ Liên Kết Thường Xuất Hiện (21 Từ)"
+      },
+      {
+        "id": "deck_p5_trang_tu_lien_ket_w6",
+        "en": "On the other hand",
+        "ipa": "/ɒn ði ˈʌð.ər hænd/",
+        "pos": "Trạng từ liên kết (Conj. Adv)",
+        "vi": "Tuy nhiên (Mặt khác)",
+        "sentence": "The hotel is expensive. On the other hand, its service is outstanding.",
+        "related": "However, In contrast, Nevertheless",
+        "deck_id": "deck_p5_trang_tu_lien_ket",
+        "deck_name": "🔗 Trạng Từ Liên Kết Thường Xuất Hiện (21 Từ)"
+      },
+      {
+        "id": "deck_p5_trang_tu_lien_ket_w7",
+        "en": "Nevertheless",
+        "ipa": "/ˌnev.ər.ðəˈles/",
+        "pos": "Trạng từ liên kết (Conj. Adv)",
+        "vi": "Tuy nhiên (Tuy thế)",
+        "sentence": "The exam was difficult. Nevertheless, most students passed.",
+        "related": "However, In contrast, On the other hand",
+        "deck_id": "deck_p5_trang_tu_lien_ket",
+        "deck_name": "🔗 Trạng Từ Liên Kết Thường Xuất Hiện (21 Từ)"
+      },
+      {
+        "id": "deck_p5_trang_tu_lien_ket_w8",
+        "en": "Besides",
+        "ipa": "/bɪˈsaɪdz/",
+        "pos": "Trạng từ liên kết (Conj. Adv)",
+        "vi": "Hơn nữa (Bên cạnh đó)",
+        "sentence": "The office is spacious. Besides, it is close to the subway station.",
+        "related": "Furthermore, Moreover, In addition",
+        "deck_id": "deck_p5_trang_tu_lien_ket",
+        "deck_name": "🔗 Trạng Từ Liên Kết Thường Xuất Hiện (21 Từ)"
+      },
+      {
+        "id": "deck_p5_trang_tu_lien_ket_w9",
+        "en": "Furthermore",
+        "ipa": "/ˌfɜːr.ðəˈmɔːr/",
+        "pos": "Trạng từ liên kết (Conj. Adv)",
+        "vi": "Hơn nữa (Vả lại)",
+        "sentence": "She is qualified for the job; furthermore, she speaks three languages.",
+        "related": "Besides, Moreover, In addition",
+        "deck_id": "deck_p5_trang_tu_lien_ket",
+        "deck_name": "🔗 Trạng Từ Liên Kết Thường Xuất Hiện (21 Từ)"
+      },
+      {
+        "id": "deck_p5_trang_tu_lien_ket_w10",
+        "en": "Moreover",
+        "ipa": "/mɔːrˈoʊ.vər/",
+        "pos": "Trạng từ liên kết (Conj. Adv)",
+        "vi": "Hơn nữa",
+        "sentence": "The plan reduces costs. Moreover, it improves overall efficiency.",
+        "related": "Besides, Furthermore, In addition",
+        "deck_id": "deck_p5_trang_tu_lien_ket",
+        "deck_name": "🔗 Trạng Từ Liên Kết Thường Xuất Hiện (21 Từ)"
+      },
+      {
+        "id": "deck_p5_trang_tu_lien_ket_w11",
+        "en": "In addition",
+        "ipa": "/ɪn əˈdɪʃ.ən/",
+        "pos": "Trạng từ liên kết (Conj. Adv)",
+        "vi": "Hơn nữa (Thêm vào đó)",
+        "sentence": "All participants receive a manual. In addition, lunch will be provided.",
+        "related": "Besides, Furthermore, Moreover",
+        "deck_id": "deck_p5_trang_tu_lien_ket",
+        "deck_name": "🔗 Trạng Từ Liên Kết Thường Xuất Hiện (21 Từ)"
+      },
+      {
+        "id": "deck_p5_trang_tu_lien_ket_w12",
+        "en": "Likewise",
+        "ipa": "/ˈlaɪk.waɪz/",
+        "pos": "Trạng từ liên kết (Conj. Adv)",
+        "vi": "Tương tự vậy",
+        "sentence": "The sales team exceeded its goal. Likewise, the marketing team performed well.",
+        "related": "Similarly",
+        "deck_id": "deck_p5_trang_tu_lien_ket",
+        "deck_name": "🔗 Trạng Từ Liên Kết Thường Xuất Hiện (21 Từ)"
+      },
+      {
+        "id": "deck_p5_trang_tu_lien_ket_w13",
+        "en": "If so",
+        "ipa": "/ɪf soʊ/",
+        "pos": "Trạng từ liên kết (Conj. Adv)",
+        "vi": "Nếu đúng vậy",
+        "sentence": "Are you planning to attend the seminar? If so, please register by Friday.",
+        "related": "",
+        "deck_id": "deck_p5_trang_tu_lien_ket",
+        "deck_name": "🔗 Trạng Từ Liên Kết Thường Xuất Hiện (21 Từ)"
+      },
+      {
+        "id": "deck_p5_trang_tu_lien_ket_w14",
+        "en": "Otherwise",
+        "ipa": "/ˈʌð.ər.waɪz/",
+        "pos": "Trạng từ liên kết (Conj. Adv)",
+        "vi": "Nếu không thì",
+        "sentence": "You must submit the form today; otherwise, your application will be rejected.",
+        "related": "Or else",
+        "deck_id": "deck_p5_trang_tu_lien_ket",
+        "deck_name": "🔗 Trạng Từ Liên Kết Thường Xuất Hiện (21 Từ)"
+      },
+      {
+        "id": "deck_p5_trang_tu_lien_ket_w15",
+        "en": "Instead",
+        "ipa": "/ɪnˈsted/",
+        "pos": "Trạng từ liên kết (Conj. Adv)",
+        "vi": "Thay vào đó",
+        "sentence": "We did not take the train. Instead, we drove to the conference.",
+        "related": "Rather",
+        "deck_id": "deck_p5_trang_tu_lien_ket",
+        "deck_name": "🔗 Trạng Từ Liên Kết Thường Xuất Hiện (21 Từ)"
+      },
+      {
+        "id": "deck_p5_trang_tu_lien_ket_w16",
+        "en": "For instance",
+        "ipa": "/fɔːr ˈɪn.stəns/",
+        "pos": "Trạng từ liên kết (Conj. Adv)",
+        "vi": "Ví dụ như",
+        "sentence": "Many benefits are offered; for instance, employees get free gym access.",
+        "related": "For example",
+        "deck_id": "deck_p5_trang_tu_lien_ket",
+        "deck_name": "🔗 Trạng Từ Liên Kết Thường Xuất Hiện (21 Từ)"
+      },
+      {
+        "id": "deck_p5_trang_tu_lien_ket_w17",
+        "en": "Then",
+        "ipa": "/ðen/",
+        "pos": "Trạng từ liên kết (Conj. Adv)",
+        "vi": "Sau đó",
+        "sentence": "Sign in at the front desk. Then, wait for the coordinator to call you.",
+        "related": "Next, Afterward",
+        "deck_id": "deck_p5_trang_tu_lien_ket",
+        "deck_name": "🔗 Trạng Từ Liên Kết Thường Xuất Hiện (21 Từ)"
+      },
+      {
+        "id": "deck_p5_trang_tu_lien_ket_w18",
+        "en": "Meanwhile",
+        "ipa": "/ˈmiːn.waɪl/",
+        "pos": "Trạng từ liên kết (Conj. Adv)",
+        "vi": "Trong khi đó",
+        "sentence": "The technician repaired the server; meanwhile, the staff worked offline.",
+        "related": "In the meantime",
+        "deck_id": "deck_p5_trang_tu_lien_ket",
+        "deck_name": "🔗 Trạng Từ Liên Kết Thường Xuất Hiện (21 Từ)"
+      },
+      {
+        "id": "deck_p5_trang_tu_lien_ket_w19",
+        "en": "Namely",
+        "ipa": "/ˈneɪm.li/",
+        "pos": "Trạng từ liên kết (Conj. Adv)",
+        "vi": "Cụ thể là",
+        "sentence": "Two branches exceeded expectations, namely the Hanoi and Da Nang offices.",
+        "related": "Specifically",
+        "deck_id": "deck_p5_trang_tu_lien_ket",
+        "deck_name": "🔗 Trạng Từ Liên Kết Thường Xuất Hiện (21 Từ)"
+      },
+      {
+        "id": "deck_p5_trang_tu_lien_ket_w20",
+        "en": "In short",
+        "ipa": "/ɪn ʃɔːrt/",
+        "pos": "Trạng từ liên kết (Conj. Adv)",
+        "vi": "Tóm lại",
+        "sentence": "Costs dropped and revenue climbed. In short, it was a record year.",
+        "related": "In summary, In brief",
+        "deck_id": "deck_p5_trang_tu_lien_ket",
+        "deck_name": "🔗 Trạng Từ Liên Kết Thường Xuất Hiện (21 Từ)"
+      }
+    ],
+    "exercises": [],
+    "word_count": 21,
+    "exercise_count": 0
   }
 ];
 

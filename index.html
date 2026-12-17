@@ -1578,8 +1578,8 @@
 
 
   <!-- ================= JAVASCRIPT LOGIC ================= -->
-  <script src="toeic_course_data.js?v=39"></script>
-  <script src="toeic_grammar_data.js?v=39"></script>
+  <script src="toeic_course_data.js?v=40"></script>
+  <script src="toeic_grammar_data.js?v=40"></script>
   <script>
     /* =========================================================================
        1. DATASETS TOEIC (MỤC TIÊU 450+, 600+, COLLOCATIONS PART 5)
@@ -2639,7 +2639,18 @@ let currentSynonymItem = null;
         if (audioBtn) audioBtn.classList.add('hidden');
         if (subIpa) subIpa.textContent = '';
 
-        const distractors = shuffleArray(otherWords).slice(0, 3).map(w => w.en);
+        const seenEn = new Set([String(correctAns || '').toLowerCase().trim()]);
+        const curViNorm = String(currentEnWord.vi || '').split(/[\(\/]/)[0].trim().toLowerCase();
+        const distractors = [];
+        for (const w of shuffleArray(otherWords)) {
+          const candEn = String(w.en || '').trim();
+          const candViNorm = String(w.vi || '').split(/[\(\/]/)[0].trim().toLowerCase();
+          if (!candEn || seenEn.has(candEn.toLowerCase())) continue;
+          if (curViNorm && candViNorm === curViNorm) continue;
+          seenEn.add(candEn.toLowerCase());
+          distractors.push(candEn);
+          if (distractors.length === 3) break;
+        }
         options = shuffleArray([correctAns, ...distractors]);
       } else {
         // Default: 'en_to_vi'
@@ -2651,7 +2662,15 @@ let currentSynonymItem = null;
         if (audioBtn) audioBtn.classList.remove('hidden');
         if (subIpa) subIpa.textContent = currentEnWord.ipa || '';
 
-        const distractors = shuffleArray(otherWords).slice(0, 3).map(w => w.vi);
+        const seenVi = new Set([String(correctAns || '').toLowerCase().trim()]);
+        const distractors = [];
+        for (const w of shuffleArray(otherWords)) {
+          const candVi = String(w.vi || '').trim();
+          if (!candVi || seenVi.has(candVi.toLowerCase())) continue;
+          seenVi.add(candVi.toLowerCase());
+          distractors.push(candVi);
+          if (distractors.length === 3) break;
+        }
         options = shuffleArray([correctAns, ...distractors]);
       }
 
